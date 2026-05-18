@@ -1,0 +1,502 @@
+{
+  "ANIM-00-ATOMIC-PHYSICS-TIMELINE": {
+    "scene": "Anim00AtomicPhysicsTimeline",
+    "slug": "anim-00-atomic-physics-timeline",
+    "title": "Atomic physics timeline",
+    "template": "timeline",
+    "note": "A compressed historical timeline highlighting only the landmarks needed for the curriculum.",
+    "mp4": "/docs-assets/animations/anim-00-atomic-physics-timeline.mp4",
+    "webm": "/docs-assets/animations/anim-00-atomic-physics-timeline.webm",
+    "thumbnail": "/docs-assets/animations/anim-00-atomic-physics-timeline.png"
+  },
+  "ANIM-00-SCATTERING-RATE": {
+    "scene": "Anim00ScatteringRate",
+    "slug": "anim-00-scattering-rate",
+    "title": "Scattering rate vs detuning",
+    "template": "scattering_rate",
+    "note": "Uses the standard two-level Lorentzian saturation shape, shown qualitatively.",
+    "mp4": "/docs-assets/animations/anim-00-scattering-rate.mp4",
+    "webm": "/docs-assets/animations/anim-00-scattering-rate.webm",
+    "thumbnail": "/docs-assets/animations/anim-00-scattering-rate.png"
+  },
+  "ANIM-00-DOPPLER-COOLING": {
+    "scene": "Anim00DopplerCooling",
+    "slug": "anim-00-doppler-cooling",
+    "title": "Doppler cooling",
+    "template": "doppler_cooling",
+    "note": "Shows one dimension of Doppler cooling with red-detuned counter-propagating beams.",
+    "mp4": "/docs-assets/animations/anim-00-doppler-cooling.mp4",
+    "webm": "/docs-assets/animations/anim-00-doppler-cooling.webm",
+    "thumbnail": "/docs-assets/animations/anim-00-doppler-cooling.png"
+  },
+  "ANIM-00-RB87-LEVELS": {
+    "scene": "Anim00Rb87Levels",
+    "slug": "anim-00-rb87-levels",
+    "title": "Rb-87 D2 levels",
+    "template": "rb87_levels",
+    "note": "Simplified hyperfine diagram; individual magnetic sublevels are intentionally omitted.",
+    "mp4": "/docs-assets/animations/anim-00-rb87-levels.mp4",
+    "webm": "/docs-assets/animations/anim-00-rb87-levels.webm",
+    "thumbnail": "/docs-assets/animations/anim-00-rb87-levels.png"
+  },
+  "ANIM-01-LASING-CHAIN": {
+    "scene": "Anim01LasingChain",
+    "slug": "anim-01-lasing-chain",
+    "title": "Lasing chain",
+    "template": "lasing_chain",
+    "note": "Conceptual gain and resonator feedback diagram, not a rate-equation simulation.",
+    "mp4": "/docs-assets/animations/anim-01-lasing-chain.mp4",
+    "webm": "/docs-assets/animations/anim-01-lasing-chain.webm",
+    "thumbnail": "/docs-assets/animations/anim-01-lasing-chain.png"
+  },
+  "ANIM-01-INTERNAL-ECL-FEEDBACK": {
+    "scene": "Anim01InternalEclFeedback",
+    "slug": "anim-01-internal-ecl-feedback",
+    "title": "Integrated ECL feedback",
+    "template": "ecl_feedback",
+    "note": "Shows a wavelength-selective internal feedback path without a piezo actuator.",
+    "mp4": "/docs-assets/animations/anim-01-internal-ecl-feedback.mp4",
+    "webm": "/docs-assets/animations/anim-01-internal-ecl-feedback.webm",
+    "thumbnail": "/docs-assets/animations/anim-01-internal-ecl-feedback.png"
+  },
+  "ANIM-01-MODE-COMPETITION": {
+    "scene": "Anim01ModeCompetition",
+    "slug": "anim-01-mode-competition",
+    "title": "Mode competition",
+    "template": "mode_competition",
+    "note": "Gain envelope, cavity modes, and feedback peak are schematic; one mode hop is emphasized.",
+    "mp4": "/docs-assets/animations/anim-01-mode-competition.mp4",
+    "webm": "/docs-assets/animations/anim-01-mode-competition.webm",
+    "thumbnail": "/docs-assets/animations/anim-01-mode-competition.png"
+  },
+  "ANIM-01-CURRENT-TEMP-TUNING": {
+    "scene": "Anim01CurrentTempTuning",
+    "slug": "anim-01-current-temp-tuning",
+    "title": "Current and temperature tuning",
+    "template": "current_temp",
+    "note": "Qualitative tuning curves with one mode-hop discontinuity.",
+    "mp4": "/docs-assets/animations/anim-01-current-temp-tuning.mp4",
+    "webm": "/docs-assets/animations/anim-01-current-temp-tuning.webm",
+    "thumbnail": "/docs-assets/animations/anim-01-current-temp-tuning.png"
+  },
+  "ANIM-01-TUNING-MAP": {
+    "scene": "Anim01TuningMap",
+    "slug": "anim-01-tuning-map",
+    "title": "Current-temperature map",
+    "template": "tuning_map",
+    "note": "Stable regions and mode-hop boundaries are schematic rather than device-specific.",
+    "mp4": "/docs-assets/animations/anim-01-tuning-map.mp4",
+    "webm": "/docs-assets/animations/anim-01-tuning-map.webm",
+    "thumbnail": "/docs-assets/animations/anim-01-tuning-map.png"
+  },
+  "ANIM-02-ABSORPTION-BEER-LAMBERT": {
+    "scene": "Anim02AbsorptionBeerLambert",
+    "slug": "anim-02-absorption-beer-lambert",
+    "title": "Beer-Lambert absorption",
+    "template": "absorption_cell",
+    "note": "Vapor-cell transmission and absorption trace are qualitative.",
+    "mp4": "/docs-assets/animations/anim-02-absorption-beer-lambert.mp4",
+    "webm": "/docs-assets/animations/anim-02-absorption-beer-lambert.webm",
+    "thumbnail": "/docs-assets/animations/anim-02-absorption-beer-lambert.png"
+  },
+  "ANIM-02-LINE-BROADENING": {
+    "scene": "Anim02LineBroadening",
+    "slug": "anim-02-line-broadening",
+    "title": "Line broadening",
+    "template": "line_broadening",
+    "note": "Natural, Doppler, and collisional contributions are shown as layered schematic linewidths.",
+    "mp4": "/docs-assets/animations/anim-02-line-broadening.mp4",
+    "webm": "/docs-assets/animations/anim-02-line-broadening.webm",
+    "thumbnail": "/docs-assets/animations/anim-02-line-broadening.png"
+  },
+  "ANIM-02-PUMP-PROBE-VELOCITY-CLASSES": {
+    "scene": "Anim02PumpProbeVelocityClasses",
+    "slug": "anim-02-pump-probe-velocity-classes",
+    "title": "Pump-probe velocity classes",
+    "template": "pump_probe",
+    "note": "Velocity classes are shown as representative atoms rather than a continuous Maxwell distribution.",
+    "mp4": "/docs-assets/animations/anim-02-pump-probe-velocity-classes.mp4",
+    "webm": "/docs-assets/animations/anim-02-pump-probe-velocity-classes.webm",
+    "thumbnail": "/docs-assets/animations/anim-02-pump-probe-velocity-classes.png"
+  },
+  "ANIM-02-CROSSOVER-RESONANCES": {
+    "scene": "Anim02CrossoverResonances",
+    "slug": "anim-02-crossover-resonances",
+    "title": "Crossover resonances",
+    "template": "crossover",
+    "note": "Shows a moving velocity class producing a resonance midway between two true transitions.",
+    "mp4": "/docs-assets/animations/anim-02-crossover-resonances.mp4",
+    "webm": "/docs-assets/animations/anim-02-crossover-resonances.webm",
+    "thumbnail": "/docs-assets/animations/anim-02-crossover-resonances.png"
+  },
+  "ANIM-02-DOUBLE-PASS-ALIGNMENT": {
+    "scene": "Anim02DoublePassAlignment",
+    "slug": "anim-02-double-pass-alignment",
+    "title": "Double-pass alignment",
+    "template": "double_pass",
+    "note": "Compares a well-overlapped retro beam with a return beam that only crosses once.",
+    "mp4": "/docs-assets/animations/anim-02-double-pass-alignment.mp4",
+    "webm": "/docs-assets/animations/anim-02-double-pass-alignment.webm",
+    "thumbnail": "/docs-assets/animations/anim-02-double-pass-alignment.png"
+  },
+  "ANIM-02-SIGNAL-BUILDUP": {
+    "scene": "Anim02SignalBuildup",
+    "slug": "anim-02-signal-buildup",
+    "title": "Saturated absorption signal buildup",
+    "template": "signal_buildup",
+    "note": "Narrow features are drawn on top of a broad Doppler envelope when the pump is enabled.",
+    "mp4": "/docs-assets/animations/anim-02-signal-buildup.mp4",
+    "webm": "/docs-assets/animations/anim-02-signal-buildup.webm",
+    "thumbnail": "/docs-assets/animations/anim-02-signal-buildup.png"
+  },
+  "ANIM-03-SIDEBANDS": {
+    "scene": "Anim03Sidebands",
+    "slug": "anim-03-sidebands",
+    "title": "FM sidebands",
+    "template": "sidebands",
+    "note": "Carrier and first-order sidebands are shown; higher orders are omitted.",
+    "mp4": "/docs-assets/animations/anim-03-sidebands.mp4",
+    "webm": "/docs-assets/animations/anim-03-sidebands.webm",
+    "thumbnail": "/docs-assets/animations/anim-03-sidebands.png"
+  },
+  "ANIM-03-LOCKIN-MIXING": {
+    "scene": "Anim03LockinMixing",
+    "slug": "anim-03-lockin-mixing",
+    "title": "Lock-in mixing",
+    "template": "lockin_mixing",
+    "note": "Mixer output is decomposed into high-frequency ripple and low-pass output schematically.",
+    "mp4": "/docs-assets/animations/anim-03-lockin-mixing.mp4",
+    "webm": "/docs-assets/animations/anim-03-lockin-mixing.webm",
+    "thumbnail": "/docs-assets/animations/anim-03-lockin-mixing.png"
+  },
+  "ANIM-03-ERROR-SIGNAL": {
+    "scene": "Anim03ErrorSignal",
+    "slug": "anim-03-error-signal",
+    "title": "Error signal",
+    "template": "error_signal",
+    "note": "Dither-to-error conversion is shown around one absorption feature.",
+    "mp4": "/docs-assets/animations/anim-03-error-signal.mp4",
+    "webm": "/docs-assets/animations/anim-03-error-signal.webm",
+    "thumbnail": "/docs-assets/animations/anim-03-error-signal.png"
+  },
+  "ANIM-03-FEEDBACK-LOOP": {
+    "scene": "Anim03FeedbackLoop",
+    "slug": "anim-03-feedback-loop",
+    "title": "Laser feedback loop",
+    "template": "feedback_loop",
+    "note": "Feedback blocks are conceptual and do not assume a particular servo implementation.",
+    "mp4": "/docs-assets/animations/anim-03-feedback-loop.mp4",
+    "webm": "/docs-assets/animations/anim-03-feedback-loop.webm",
+    "thumbnail": "/docs-assets/animations/anim-03-feedback-loop.png"
+  },
+  "ANIM-03-PHASE-ROTATION": {
+    "scene": "Anim03PhaseRotation",
+    "slug": "anim-03-phase-rotation",
+    "title": "Demodulation phase",
+    "template": "phase_rotation",
+    "note": "I/Q vector rotation is shown geometrically with a selected useful phase.",
+    "mp4": "/docs-assets/animations/anim-03-phase-rotation.mp4",
+    "webm": "/docs-assets/animations/anim-03-phase-rotation.webm",
+    "thumbnail": "/docs-assets/animations/anim-03-phase-rotation.png"
+  },
+  "ANIM-04-GAUSSIAN-MODE-MATCH": {
+    "scene": "Anim04GaussianModeMatch",
+    "slug": "anim-04-gaussian-mode-match",
+    "title": "Gaussian mode match",
+    "template": "gaussian_match",
+    "note": "Mode overlap is represented by beam waist size and position matching.",
+    "mp4": "/docs-assets/animations/anim-04-gaussian-mode-match.mp4",
+    "webm": "/docs-assets/animations/anim-04-gaussian-mode-match.webm",
+    "thumbnail": "/docs-assets/animations/anim-04-gaussian-mode-match.png"
+  },
+  "ANIM-04-PBS-WAVEPLATE-POWER": {
+    "scene": "Anim04PbsWaveplatePower",
+    "slug": "anim-04-pbs-waveplate-power",
+    "title": "HWP plus PBS power split",
+    "template": "pbs_waveplate",
+    "note": "Uses the qualitative Malus-law tradeoff between transmitted and reflected powers.",
+    "mp4": "/docs-assets/animations/anim-04-pbs-waveplate-power.mp4",
+    "webm": "/docs-assets/animations/anim-04-pbs-waveplate-power.webm",
+    "thumbnail": "/docs-assets/animations/anim-04-pbs-waveplate-power.png"
+  },
+  "ANIM-04-PM-FIBER-AXES": {
+    "scene": "Anim04PmFiberAxes",
+    "slug": "anim-04-pm-fiber-axes",
+    "title": "PM fiber axes",
+    "template": "pm_axes",
+    "note": "Shows projection onto slow and fast axes; beat length physics is not simulated.",
+    "mp4": "/docs-assets/animations/anim-04-pm-fiber-axes.mp4",
+    "webm": "/docs-assets/animations/anim-04-pm-fiber-axes.webm",
+    "thumbnail": "/docs-assets/animations/anim-04-pm-fiber-axes.png"
+  },
+  "ANIM-04-FIBER-ALIGNMENT-PARAMETERS": {
+    "scene": "Anim04FiberAlignmentParameters",
+    "slug": "anim-04-fiber-alignment-parameters",
+    "title": "Fiber alignment parameters",
+    "template": "fiber_alignment",
+    "note": "Four common coupling errors are shown as overlap reductions.",
+    "mp4": "/docs-assets/animations/anim-04-fiber-alignment-parameters.mp4",
+    "webm": "/docs-assets/animations/anim-04-fiber-alignment-parameters.webm",
+    "thumbnail": "/docs-assets/animations/anim-04-fiber-alignment-parameters.png"
+  },
+  "ANIM-04-HILL-CLIMB-COUPLING": {
+    "scene": "Anim04HillClimbCoupling",
+    "slug": "anim-04-hill-climb-coupling",
+    "title": "Hill-climb coupling",
+    "template": "hill_climb",
+    "note": "Coupling landscape is a smooth two-dimensional Gaussian peak.",
+    "mp4": "/docs-assets/animations/anim-04-hill-climb-coupling.mp4",
+    "webm": "/docs-assets/animations/anim-04-hill-climb-coupling.webm",
+    "thumbnail": "/docs-assets/animations/anim-04-hill-climb-coupling.png"
+  },
+  "ANIM-05-COLLISION-LIFETIME": {
+    "scene": "Anim05CollisionLifetime",
+    "slug": "anim-05-collision-lifetime",
+    "title": "Collision-limited lifetime",
+    "template": "collision_lifetime",
+    "note": "Background gas density and trap survival are shown qualitatively.",
+    "mp4": "/docs-assets/animations/anim-05-collision-lifetime.mp4",
+    "webm": "/docs-assets/animations/anim-05-collision-lifetime.webm",
+    "thumbnail": "/docs-assets/animations/anim-05-collision-lifetime.png"
+  },
+  "ANIM-05-VACUUM-RANGES": {
+    "scene": "Anim05VacuumRanges",
+    "slug": "anim-05-vacuum-ranges",
+    "title": "Vacuum pressure ranges",
+    "template": "vacuum_ranges",
+    "note": "Particle density and mean free path are represented across an order-of-magnitude pressure axis.",
+    "mp4": "/docs-assets/animations/anim-05-vacuum-ranges.mp4",
+    "webm": "/docs-assets/animations/anim-05-vacuum-ranges.webm",
+    "thumbnail": "/docs-assets/animations/anim-05-vacuum-ranges.png"
+  },
+  "ANIM-05-PUMPING-STAGES": {
+    "scene": "Anim05PumpingStages",
+    "slug": "anim-05-pumping-stages",
+    "title": "Pumping stages",
+    "template": "pumping_stages",
+    "note": "Pump handoff pressures are approximate and intended for teaching.",
+    "mp4": "/docs-assets/animations/anim-05-pumping-stages.mp4",
+    "webm": "/docs-assets/animations/anim-05-pumping-stages.webm",
+    "thumbnail": "/docs-assets/animations/anim-05-pumping-stages.png"
+  },
+  "ANIM-05-ION-PUMP": {
+    "scene": "Anim05IonPump",
+    "slug": "anim-05-ion-pump",
+    "title": "Ion pump",
+    "template": "ion_pump",
+    "note": "Simplified Penning ion pump with ionization, sputtering, and burial/gettering.",
+    "mp4": "/docs-assets/animations/anim-05-ion-pump.mp4",
+    "webm": "/docs-assets/animations/anim-05-ion-pump.webm",
+    "thumbnail": "/docs-assets/animations/anim-05-ion-pump.png"
+  },
+  "ANIM-05-OUTGASSING-BAKEOUT": {
+    "scene": "Anim05OutgassingBakeout",
+    "slug": "anim-05-outgassing-bakeout",
+    "title": "Outgassing and bake-out",
+    "template": "bakeout",
+    "note": "Bake-out pressure response is schematic, not a chamber-specific model.",
+    "mp4": "/docs-assets/animations/anim-05-outgassing-bakeout.mp4",
+    "webm": "/docs-assets/animations/anim-05-outgassing-bakeout.webm",
+    "thumbnail": "/docs-assets/animations/anim-05-outgassing-bakeout.png"
+  },
+  "ANIM-05-PUMPDOWN-CURVE": {
+    "scene": "Anim05PumpdownCurve",
+    "slug": "anim-05-pumpdown-curve",
+    "title": "Pumpdown curve",
+    "template": "pumpdown_curve",
+    "note": "Log-pressure curve shows stage transitions and a bake-out bump qualitatively.",
+    "mp4": "/docs-assets/animations/anim-05-pumpdown-curve.mp4",
+    "webm": "/docs-assets/animations/anim-05-pumpdown-curve.webm",
+    "thumbnail": "/docs-assets/animations/anim-05-pumpdown-curve.png"
+  },
+  "ANIM-06-SCATTERING-FORCE": {
+    "scene": "Anim06ScatteringForce",
+    "slug": "anim-06-scattering-force",
+    "title": "Scattering force",
+    "template": "scattering_force",
+    "note": "Absorption has directed momentum; spontaneous emission is randomized.",
+    "mp4": "/docs-assets/animations/anim-06-scattering-force.mp4",
+    "webm": "/docs-assets/animations/anim-06-scattering-force.webm",
+    "thumbnail": "/docs-assets/animations/anim-06-scattering-force.png"
+  },
+  "ANIM-06-OPTICAL-MOLASSES": {
+    "scene": "Anim06OpticalMolasses",
+    "slug": "anim-06-optical-molasses",
+    "title": "Optical molasses",
+    "template": "doppler_cooling",
+    "note": "One-dimensional molasses view with a velocity-dependent damping force.",
+    "mp4": "/docs-assets/animations/anim-06-optical-molasses.mp4",
+    "webm": "/docs-assets/animations/anim-06-optical-molasses.webm",
+    "thumbnail": "/docs-assets/animations/anim-06-optical-molasses.png"
+  },
+  "ANIM-06-ZEEMAN-RESTORING-FORCE": {
+    "scene": "Anim06ZeemanRestoringForce",
+    "slug": "anim-06-zeeman-restoring-force",
+    "title": "Zeeman restoring force",
+    "template": "zeeman_restoring",
+    "note": "Magnetic sublevel shifts and circular polarization are shown schematically.",
+    "mp4": "/docs-assets/animations/anim-06-zeeman-restoring-force.mp4",
+    "webm": "/docs-assets/animations/anim-06-zeeman-restoring-force.webm",
+    "thumbnail": "/docs-assets/animations/anim-06-zeeman-restoring-force.png"
+  },
+  "ANIM-06-REPUMP-CYCLE": {
+    "scene": "Anim06RepumpCycle",
+    "slug": "anim-06-repump-cycle",
+    "title": "Repump cycle",
+    "template": "repump_cycle",
+    "note": "Simplified cooling cycle with one dark hyperfine state.",
+    "mp4": "/docs-assets/animations/anim-06-repump-cycle.mp4",
+    "webm": "/docs-assets/animations/anim-06-repump-cycle.webm",
+    "thumbnail": "/docs-assets/animations/anim-06-repump-cycle.png"
+  },
+  "ANIM-06-MOT-LOADING": {
+    "scene": "Anim06MotLoading",
+    "slug": "anim-06-mot-loading",
+    "title": "MOT loading",
+    "template": "mot_loading",
+    "note": "Atoms from vapor slow and accumulate at the beam overlap and field zero.",
+    "mp4": "/docs-assets/animations/anim-06-mot-loading.mp4",
+    "webm": "/docs-assets/animations/anim-06-mot-loading.webm",
+    "thumbnail": "/docs-assets/animations/anim-06-mot-loading.png"
+  },
+  "ANIM-06-MONOLITHIC-LAUNCH-FEED": {
+    "scene": "Anim06MonolithicLaunchFeed",
+    "slug": "anim-06-monolithic-launch-feed",
+    "title": "Monolithic MOT launch feed",
+    "template": "monolithic_feed",
+    "note": "Beam-launch splitter is represented as a compact optical block.",
+    "mp4": "/docs-assets/animations/anim-06-monolithic-launch-feed.mp4",
+    "webm": "/docs-assets/animations/anim-06-monolithic-launch-feed.webm",
+    "thumbnail": "/docs-assets/animations/anim-06-monolithic-launch-feed.png"
+  },
+  "ANIM-07-SATURATION-INTENSITY": {
+    "scene": "Anim07SaturationIntensity",
+    "slug": "anim-07-saturation-intensity",
+    "title": "Saturation intensity",
+    "template": "saturation_intensity",
+    "note": "Fixed power is redistributed over changing beam waist.",
+    "mp4": "/docs-assets/animations/anim-07-saturation-intensity.mp4",
+    "webm": "/docs-assets/animations/anim-07-saturation-intensity.webm",
+    "thumbnail": "/docs-assets/animations/anim-07-saturation-intensity.png"
+  },
+  "ANIM-07-BEAM-EXPANDER": {
+    "scene": "Anim07BeamExpander",
+    "slug": "anim-07-beam-expander",
+    "title": "Beam expander",
+    "template": "beam_expander",
+    "note": "Two-lens telescope drawn in paraxial optics style.",
+    "mp4": "/docs-assets/animations/anim-07-beam-expander.mp4",
+    "webm": "/docs-assets/animations/anim-07-beam-expander.webm",
+    "thumbnail": "/docs-assets/animations/anim-07-beam-expander.png"
+  },
+  "ANIM-07-CIRCULAR-POLARIZATION-HANDEDNESS": {
+    "scene": "Anim07CircularPolarizationHandedness",
+    "slug": "anim-07-circular-polarization-handedness",
+    "title": "Circular polarization handedness",
+    "template": "circular_handedness",
+    "note": "Field rotation is defined relative to propagation direction.",
+    "mp4": "/docs-assets/animations/anim-07-circular-polarization-handedness.mp4",
+    "webm": "/docs-assets/animations/anim-07-circular-polarization-handedness.webm",
+    "thumbnail": "/docs-assets/animations/anim-07-circular-polarization-handedness.png"
+  },
+  "ANIM-07-FIELD-POLARIZATION-MATCH": {
+    "scene": "Anim07FieldPolarizationMatch",
+    "slug": "anim-07-field-polarization-match",
+    "title": "Field and polarization match",
+    "template": "field_polarization_match",
+    "note": "Restoring versus anti-restoring cases are shown side by side.",
+    "mp4": "/docs-assets/animations/anim-07-field-polarization-match.mp4",
+    "webm": "/docs-assets/animations/anim-07-field-polarization-match.webm",
+    "thumbnail": "/docs-assets/animations/anim-07-field-polarization-match.png"
+  },
+  "ANIM-07-BEAM-WAIST-MEASUREMENT": {
+    "scene": "Anim07BeamWaistMeasurement",
+    "slug": "anim-07-beam-waist-measurement",
+    "title": "Beam waist measurement",
+    "template": "waist_measurement",
+    "note": "Beam image and fit are schematic, with a visible waist estimate.",
+    "mp4": "/docs-assets/animations/anim-07-beam-waist-measurement.mp4",
+    "webm": "/docs-assets/animations/anim-07-beam-waist-measurement.webm",
+    "thumbnail": "/docs-assets/animations/anim-07-beam-waist-measurement.png"
+  },
+  "ANIM-07-POLARIZATION-CHECKOUT": {
+    "scene": "Anim07PolarizationCheckout",
+    "slug": "anim-07-polarization-checkout",
+    "title": "Polarization checkout",
+    "template": "polarization_checkout",
+    "note": "Analyzer traces distinguish linear, elliptical, and circular polarization.",
+    "mp4": "/docs-assets/animations/anim-07-polarization-checkout.mp4",
+    "webm": "/docs-assets/animations/anim-07-polarization-checkout.webm",
+    "thumbnail": "/docs-assets/animations/anim-07-polarization-checkout.png"
+  },
+  "ANIM-08-GAUSSIAN-FIT": {
+    "scene": "Anim08GaussianFit",
+    "slug": "anim-08-gaussian-fit",
+    "title": "Cloud Gaussian fit",
+    "template": "gaussian_fit",
+    "note": "Synthetic atom image is background-subtracted and fit with a Gaussian profile.",
+    "mp4": "/docs-assets/animations/anim-08-gaussian-fit.mp4",
+    "webm": "/docs-assets/animations/anim-08-gaussian-fit.webm",
+    "thumbnail": "/docs-assets/animations/anim-08-gaussian-fit.png"
+  },
+  "ANIM-08-TIME-OF-FLIGHT": {
+    "scene": "Anim08TimeOfFlight",
+    "slug": "anim-08-time-of-flight",
+    "title": "Time of flight",
+    "template": "time_of_flight",
+    "note": "Cold and hot clouds expand at different schematic rates after release.",
+    "mp4": "/docs-assets/animations/anim-08-time-of-flight.mp4",
+    "webm": "/docs-assets/animations/anim-08-time-of-flight.webm",
+    "thumbnail": "/docs-assets/animations/anim-08-time-of-flight.png"
+  },
+  "ANIM-08-BEC-COOLING-PATH": {
+    "scene": "Anim08BecCoolingPath",
+    "slug": "anim-08-bec-cooling-path",
+    "title": "BEC cooling path",
+    "template": "bec_path",
+    "note": "Cooling path is conceptual, not a quantitative phase-space-density plot.",
+    "mp4": "/docs-assets/animations/anim-08-bec-cooling-path.mp4",
+    "webm": "/docs-assets/animations/anim-08-bec-cooling-path.webm",
+    "thumbnail": "/docs-assets/animations/anim-08-bec-cooling-path.png"
+  },
+  "ANIM-08-ATOM-ARRAYS": {
+    "scene": "Anim08AtomArrays",
+    "slug": "anim-08-atom-arrays",
+    "title": "Atom arrays",
+    "template": "atom_arrays",
+    "note": "Tweezers are loaded from a MOT and rearranged into a defect-free grid.",
+    "mp4": "/docs-assets/animations/anim-08-atom-arrays.mp4",
+    "webm": "/docs-assets/animations/anim-08-atom-arrays.webm",
+    "thumbnail": "/docs-assets/animations/anim-08-atom-arrays.png"
+  },
+  "ANIM-08-YB-FIFTH-FORCE": {
+    "scene": "Anim08YbFifthForce",
+    "slug": "anim-08-yb-fifth-force",
+    "title": "Yb isotope-shift nonlinearity",
+    "template": "yb_fifth_force",
+    "note": "King plot deviation is exaggerated for visibility and labeled as conceptual.",
+    "mp4": "/docs-assets/animations/anim-08-yb-fifth-force.mp4",
+    "webm": "/docs-assets/animations/anim-08-yb-fifth-force.webm",
+    "thumbnail": "/docs-assets/animations/anim-08-yb-fifth-force.png"
+  },
+  "ANIM-08-TIMING-SEQUENCE": {
+    "scene": "Anim08TimingSequence",
+    "slug": "anim-08-timing-sequence",
+    "title": "Timing sequence",
+    "template": "timing_sequence",
+    "note": "Timing traces show relative order and overlap, not hardware-specific timings.",
+    "mp4": "/docs-assets/animations/anim-08-timing-sequence.mp4",
+    "webm": "/docs-assets/animations/anim-08-timing-sequence.webm",
+    "thumbnail": "/docs-assets/animations/anim-08-timing-sequence.png"
+  },
+  "ANIM-08-FIT-WORKFLOW": {
+    "scene": "Anim08FitWorkflow",
+    "slug": "anim-08-fit-workflow",
+    "title": "Temperature fit workflow",
+    "template": "fit_workflow",
+    "note": "Sigma-squared versus time-squared slope is shown as the temperature observable.",
+    "mp4": "/docs-assets/animations/anim-08-fit-workflow.mp4",
+    "webm": "/docs-assets/animations/anim-08-fit-workflow.webm",
+    "thumbnail": "/docs-assets/animations/anim-08-fit-workflow.png"
+  }
+}

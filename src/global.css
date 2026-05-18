@@ -1,0 +1,114 @@
+@font-face {
+  font-family: 'Geist';
+  src: url('/assets/fonts/geist-regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist';
+  src: url('/assets/fonts/geist-medium.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist';
+  src: url('/assets/fonts/geist-semibold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist';
+  src: url('/assets/fonts/geist-bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('/assets/fonts/geist-mono-medium.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  --bg: #181818;
+  --panel: #242424;
+  --panel-soft: #202020;
+  --panel-strong: #2f2f2f;
+  --line: rgba(245, 242, 235, 0.13);
+  --line-strong: rgba(245, 242, 235, 0.26);
+  --text: #babbb7;
+  --text-strong: #fffaf3;
+  --text-dim: rgba(245, 242, 235, 0.34);
+  --rose: #702646;
+  --crimson: #89161a;
+  --orange: #d8491d;
+  --highlight: var(--crimson);
+  color: var(--text);
+  background: var(--bg);
+  font-family: 'Geist', Inter, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  overflow-x: hidden;
+  color: var(--text);
+  background: var(--bg);
+}
+
+body::selection {
+  color: var(--text-strong);
+  background: var(--highlight);
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  border: 0;
+  color: inherit;
+  background: transparent;
+}
+
+img,
+svg,
+iframe {
+  display: block;
+}
+
+strong {
+  font-weight: 700;
+  color: var(--text-strong);
+}
