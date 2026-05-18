@@ -36,7 +36,8 @@ Create a Cloudflare Pages project connected to this repository.
 - Build output directory: `dist`
 - Root directory: leave blank unless this repository becomes a monorepo
 - Production branch: `main`
+- Deploy command: leave blank. Cloudflare Pages deploys the `dist` output automatically after the build.
 
 After the first deployment, add `docs.open-quantum.org` as a custom domain on the Pages project. If `open-quantum.org` is already managed in Cloudflare, Cloudflare can create the needed DNS record during the custom-domain flow.
 
-The `public/_redirects` file keeps deep documentation URLs working as client-side routes on Cloudflare Pages.
+Cloudflare Pages' default single-page app routing serves `index.html` for deep documentation URLs, so no `_redirects` file is needed.
