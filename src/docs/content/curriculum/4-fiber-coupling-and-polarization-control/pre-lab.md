@@ -71,6 +71,46 @@ The coupling efficiency can be understood as an overlap integral between the inc
 
 For two perfectly aligned Gaussian modes, coupling is high when the waist sizes and waist locations match. Lateral offset, angular tilt, and wavefront curvature mismatch all reduce overlap. This is why a fiber coupler often has both steering mirrors upstream and fine translation at the coupler. Upstream mirrors primarily control beam position and angle; lenses control waist size and location.
 
+## Reference Optics: Two-Lens Diode-to-Fiber Coupling
+
+The mode-matching picture above is general. On the OpenQuantum reference platform it is implemented with a matched pair of mounted aspheric lenses — referred to as **CM230** (near the laser diode) and **CM240** (near the fiber port) — that split the job of "capture the diode's divergent output" from "focus into the fiber's small mode" into two stages.
+
+**Collimating the diode (CM230).** The bare diode emits from a small, point-like facet with a large, asymmetric divergence (on the reference hardware, roughly 8&#176; &#215; 32&#176; half-angle, a 4:1 ellipse). To collimate a diverging point source, the lens sits one focal length from the source:
+
+$$
+d = f
+$$
+
+CM230 uses a **short** focal length (on the order of 4.5 mm) specifically because two things need to be true at once: the lens numerical aperture must satisfy $$\text{NA}_\text{lens} \geq \sin\theta_\text{half-angle}$$ to capture the wide-angle wings of the beam without clipping them, and the resulting collimated beam diameter, $$D \approx 2f\tan\theta$$, needs to stay small enough for downstream 1" optics. A longer focal length would fail both constraints.
+
+**Focusing into the fiber (CM240).** The second lens works with an already-collimated, lower-divergence beam and focuses it down to match the fiber's acceptance — a PM fiber near 780 nm has a much lower NA (roughly 0.12) and a small mode-field diameter than the raw diode output. For a collimated beam of waist $$w$$ through a lens of focal length $$f$$, the resulting focus is approximately
+
+$$
+w_0' \approx \frac{f\lambda}{\pi w}
+$$
+
+CM240 uses a **longer** focal length (on the order of 8.0 mm) chosen so this focused spot matches the fiber's mode-field diameter.
+
+**Why aspheric, not spherical.** At the NA needed to capture the diode's wide emission cone, a spherical lens introduces spherical aberration: outer rays focus short of paraxial rays, distorting the wavefront. An asphere placed off its focal-length working distance reproduces the same failure. This is the direct mechanism behind a practical symptom: a collimating lens placed at the wrong distance from the diode does not just look "a bit soft," it produces a visibly non-Gaussian output mode.
+
+**Coupling efficiency as mode overlap.** As stated generally above, coupling efficiency is an overlap integral between the incoming mode and the fiber mode:
+
+$$
+\eta = \frac{\left|\int E_\text{beam}\,E_\text{fiber}^{*}\,dA\right|^2}{\int|E_\text{beam}|^2\,dA \int|E_\text{fiber}|^2\,dA}
+$$
+
+In practice this reduces to two knobs matching the two lenses' jobs: **mode-size matching** (waist vs. mode-field diameter, set by CM240's focal length) and **angular/lateral alignment** (set by the steering mirrors before the coupler) — which is why the lab's optimization procedure is iterative rather than a single calculation: "the number should always be going up."
+
+**Sanity check.** Because both lenses operate near their own focal-length working distance, the pair behaves like a simple beam expander, with focal-length ratio setting the magnification between the near-diode and near-fiber beam sizes:
+
+$$
+M \approx \frac{f_{\text{CM240}}}{f_{\text{CM230}}} \approx \frac{8.0\text{ mm}}{4.5\text{ mm}} \approx 1.8\times
+$$
+
+The beam should look visibly larger and less divergent after CM240 than right after CM230 — a quick visual check that both lenses are doing their intended job.
+
+*(The focal lengths and NAs above are reference values for the C230/C240 aspheric lens family; confirm the exact part suffix on your BOM, since it sets coating and mount but not the core focal length or NA.)*
+
 ## Pre-Lab Questions
 
 1. Why does a single-mode fiber reject most misaligned beams?

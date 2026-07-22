@@ -129,9 +129,9 @@ Cooling does not violate energy conservation. The atom loses kinetic energy beca
 
 Rubidium is a friendly atom for teaching and prototyping neutral-atom experiments. It has a high enough vapor pressure to produce atoms at modest temperatures, strong optical transitions near 780 nm, and diode-laser technology at that wavelength is accessible. It also has well-documented spectroscopy data and a long experimental history.
 
-This course focuses on rubidium-87. The cooling light is near the D2 line, primarily addressing the $$5^2S_{1/2}, F=2 \to 5^2P_{3/2}, F'=3$$ transition. A second optical frequency, called the repump, prevents atoms from accumulating in the $$F=1$$ ground hyperfine state where the cooling light no longer interacts strongly.
+This course focuses on rubidium-85. The cooling light is near the D2 line, primarily addressing the $$5^2S_{1/2}, F=3 \to 5^2P_{3/2}, F'=4$$ cycling transition. A second optical frequency, called the repump, prevents atoms from accumulating in the $$F=2$$ ground hyperfine state where the cooling light no longer interacts strongly.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-00-RB87-LEVELS</code><span>Simplified rubidium-87 D2 hyperfine diagram with cooling and repump transitions highlighted.</span></div>
+<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-00-RB87-LEVELS</code><span>Simplified hyperfine diagram, shown here for rubidium-87 for illustration only — the OpenQuantum reference platform runs rubidium-85, with the F=3 &#8594; F'=4 cycling transition and F=2 &#8594; F'=3 repump. A matching rubidium-85 diagram is not yet available.</span></div>
 
 ## What To Remember Before Lab
 
@@ -147,4 +147,4 @@ Students do not need to memorize every equation before the optical-table work be
 
 * Christopher Foot, *Atomic Physics*
 * Harold Metcalf and Peter van der Straten, *Laser Cooling and Trapping*
-* Daniel Steck, rubidium-87 and rubidium-85 alkali data
+* Daniel Steck, [rubidium-85 alkali data](https://steck.us/alkalidata/rubidium85numbers.pdf) (the isotope used on the OpenQuantum reference platform) and [rubidium-87 alkali data](https://steck.us/alkalidata/rubidium87numbers.pdf)

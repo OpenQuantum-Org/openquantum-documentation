@@ -22,6 +22,10 @@ Couple the locked laser into a polarization-maintaining fiber, align the input p
 * Linear polarizer or analyzer for extinction measurement
 * Optional camera or beam profiler
 
+### Reference Hardware and Targets
+
+The OpenQuantum reference platform's fiber coupler uses a two-lens pair (CM230 near the diode, CM240 near the fiber port — see the pre-lab's "Reference Optics" section for why two different focal lengths are used) feeding a 1&#215;3 fiber splitter. Reference coupling-efficiency targets: **~53.2% expected, &#8805;40% minimum acceptable**. Downstream, each of the three MOT beam arms needs **&#8805;3 mW after splitter losses** for a working MOT — use these as sanity checks on whether a given coupling result is workable, not just "better than before." The PM fiber connector's key must align to the polarization of the light entering it (vertical, in the reference build, matching the spectroscopy path) — a correct-looking mechanical connection with the key rotated 90&#176; off will still couple power while failing to maintain polarization.
+
 ## Procedure
 
 ### 1. Prepare Input Polarization

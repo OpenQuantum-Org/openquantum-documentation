@@ -68,6 +68,20 @@ Bake-out must be controlled. Temperature gradients can stress viewports. Compone
 
 Two different problems can look similar on a pressure gauge: a real leak and outgassing. A real leak admits new gas from outside the chamber. Outgassing releases molecules already on or in chamber materials. Bake-out helps with outgassing but does not fix a bad seal. A leak check, rate-of-rise test, or response to local probing may be needed to distinguish them.
 
+## Reference Bakeout Schedule and Cleanliness Protocol
+
+The generic guidance above ("ramp slowly, hold, and cool slowly") corresponds to a concrete schedule on the OpenQuantum reference platform, useful as a starting point:
+
+| Phase | Target temp | Rate / Duration | Notes |
+| --- | --- | --- | --- |
+| Ramp up | 200&#176;C | &#8804; 0.5&#176;C/min | Do not rush; thermal shock can crack the glass cell |
+| Soak | 200&#176;C | 72 hours | Pump continuously; monitor pressure throughout |
+| Ramp down | Room temp | &#8804; 0.5&#176;C/min | Do not rush; thermal shock can crack the glass cell |
+
+Thermocouple placement is not a minor detail: it must sit directly against the heater tape and read as the **hottest** component in the assembly, or the temperature controller can overheat and damage the chamber before the controller "sees" the real peak temperature.
+
+On cleanliness: the reference build's vacuum-facing parts arrive pre-cleaned from the manufacturer to a standard beyond what manual cleaning can reproduce — cleaning them again is a contamination risk, not a precaution. If contamination is suspected, the approved solvent sequence is Acetone (or Methanol) &#8594; IPA &#8594; DI water, 5 minutes of sonication per solvent, using clean nitrile gloves throughout. Flanges are tightened in a star pattern (opposite bolts in sequence, not adjacent ones) for an even, leak-free seal.
+
 ## Safety and Fragility
 
 Vacuum chambers can be damaged by surprisingly ordinary mistakes:

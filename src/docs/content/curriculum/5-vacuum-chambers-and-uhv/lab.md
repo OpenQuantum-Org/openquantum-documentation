@@ -47,7 +47,7 @@ If the chamber includes a rubidium dispenser, install it according to the wiring
 
 Install gaskets carefully. Bring flanges together evenly. Tighten bolts gradually in a star pattern using the specified torque or instructor procedure. Uneven tightening can leak or damage hardware. Record which flanges were opened, which gaskets were replaced, and who checked each seal.
 
-For copper-gasket seals, the knife edges deform the gasket to make a metal seal. Reusing a crushed gasket is usually not acceptable for UHV service. Bolts should be tightened in small increments around the flange so the gasket compresses evenly.
+For copper-gasket seals, the knife edges deform the gasket to make a metal seal. Reusing a crushed gasket is usually not acceptable for UHV service. Bolts should be tightened in small increments around the flange so the gasket compresses evenly. On the reference platform, the angle valve is torqued to 7 Nm — use the manufacturer's spec for any given valve or flange rather than tightening by feel.
 
 ### 6. Pump Down In Stages
 
@@ -61,11 +61,15 @@ If the system allows a rate-of-rise test, isolate the chamber from active pumpin
 
 Plan the bake before applying heat. Identify temperature limits for viewports, feedthroughs, dispenser, magnets, adhesives, cables, and nearby optics. Place thermocouples where they measure relevant temperatures. Ramp slowly, hold, and cool slowly. Keep pumps running and log pressure throughout.
 
+Reference schedule (see pre-lab): ramp to 200&#176;C at &#8804;0.5&#176;C/min, soak at 200&#176;C for 72 hours, ramp down at &#8804;0.5&#176;C/min. Remove permanent magnets and any external power supply from the ion pump before starting the bake. The thermocouple must read as the hottest point in the assembly — if it is loose or misplaced, the controller can overheat and damage the chamber.
+
 During bake-out, pressure often rises as water and other molecules leave surfaces. That pressure rise is expected if pumps can handle the gas load. What matters is the pressure after cooling and continued pumping. A successful bake usually improves the final pressure and the rate at which the chamber recovers after small disturbances.
 
 ### 8. Transition To Ion Pump
 
 When pressure is low enough and instructor approval is given, start the ion pump according to its controller procedure. Record voltage, current, and pressure behavior. A high ion-pump current can indicate too much gas load.
+
+As a reference checkpoint: verify the chamber reaches below 10⁻⁸ Torr before starting the ion pump — this can take several hours after the roughing/turbo stage first reaches this range, and the ion pump should not be started if pressure remains above this level for more than 24 hours (a persistent stall at this stage usually indicates a leak or contamination, not a slow pump).
 
 The ion pump current is itself a diagnostic. It is not a calibrated pressure gauge for every gas mixture, but changes in current can indicate changes in gas load. Compare ion-pump current with other gauges when available.
 

@@ -33,6 +33,14 @@ Record detuning convention clearly. For example, specify whether a positive volt
 
 Measure optical power after the PM fiber. Check polarization state if the launch rig requires a defined input polarization. Record fiber output power and compare it with the power budget needed for the MOT beams.
 
+If an optical isolator is present in the chain before the fiber, verify it: rotate it for maximum forward transmission (some clipping loss at the aperture is expected), then check backward rejection by reversing it and measuring transmitted power in both directions. Isolation in dB is
+
+$$
+\text{Isolation (dB)} = 10\log_{10}\left(\frac{P_\text{forward}}{P_\text{backward}}\right)
+$$
+
+A reference dual-stage isolator should achieve roughly 60 dB. Inserting or adjusting the isolator can shift upstream alignment slightly — re-check the spectroscopy retro-reflection if needed.
+
 ### 3. Couple Into The Beam-Launch Rig
 
 Connect or align the PM fiber output to the monolithic launch input. Use the prescribed alignment controls only. Optimize coupled power into the launch rig without changing the upstream laser lock. If the rig has multiple outputs, measure each output power and note imbalance.

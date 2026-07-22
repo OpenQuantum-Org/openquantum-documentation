@@ -21,6 +21,10 @@ Generate a frequency-modulated absorption signal, demodulate it to produce a zer
 * Oscilloscope with at least two channels
 * Optional frequency counter, wavemeter, or diagnostic photodiode
 
+### Reference Hardware
+
+On the OpenQuantum reference platform, this loop runs on a RedPitaya FPGA via the Linien locking software, and locks a microwave-generated sideband to the F=2 &#8594; F'=3 repump feature rather than the carrier directly (see the pre-lab's "Reference Implementation" section). Reference operating parameters, as a starting point rather than a fixed prescription: modulation frequency 3 MHz, modulation amplitude 0.6 Vpp, sweep speed 59 Hz, 1st-order filter 18000 Hz, 2nd-order filter 9000 Hz. Starting PID gains: P = 900, I = 30, D = 0 (a Ziegler&#8211;Nichols starting point, per Step 5 below) — tune from there using the loop's own noise-analysis tool.
+
 ## Procedure
 
 ### 1. Recover Saturated Absorption

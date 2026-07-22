@@ -23,3 +23,7 @@ By the end of this section, students should be able to:
 ## Practical Endpoint
 
 The endpoint is a laser that can stay fixed to a chosen rubidium spectroscopy feature long enough to feed the downstream fiber and MOT alignment work. Students should document both the locked signal and the failure modes they observed while tuning the loop.
+
+## Reference Hardware
+
+The OpenQuantum reference platform runs the feedback loop on a **RedPitaya FPGA board** using the open-source **Linien** locking software (modulation, demodulation, PID, and lock-point selection all run on the FPGA and are configured through the Linien GUI). The pre-lab's "Reference Implementation" section works through how this platform locks to a microwave-generated sideband rather than the carrier directly — worth reading closely before the lab, since it changes what "the lock point" means in practice.

@@ -13,6 +13,7 @@ Before powering the laser:
 * Confirm the current limit and temperature range with the instructor.
 * Never view the beam directly or through alignment tools that are not rated for the wavelength and power.
 * Keep the laser disabled while changing mounts, cables, or beam-path hardware.
+* If the diode is ever removed from its mount, wear an ESD wrist strap — the reference diode (Photodigm TO-8 DBR) is static-sensitive and can be permanently damaged by handling without one.
 
 ## Apparatus
 

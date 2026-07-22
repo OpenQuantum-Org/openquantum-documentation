@@ -12,6 +12,8 @@ $$
 
 where $$I_\text{sat}$$ is the saturation intensity for the transition. When $$s$$ is too low, scattering is weak and capture suffers. When $$s$$ is high, scattering increases but power broadening and imbalances can matter. The lab goal is not maximum possible intensity; it is a balanced MOT beam configuration that captures atoms reliably.
 
+For the rubidium-85 cycling transition (F=3 &#8594; F'=4) with &#963;&#8314; polarization, $$I_\text{sat} = 1.67\text{ mW/cm}^2$$ — use this as the reference value for the saturation-parameter calculation below. Note that only correctly circularly polarized light drives this force efficiently; if a beam has significant elliptical polarization, the *effective* intensity for cooling is lower than the measured power alone suggests.
+
 <div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-07-SATURATION-INTENSITY</code><span>Changing beam waist at fixed power changes intensity, saturation parameter, and approximate MOT capture behavior.</span></div>
 
 For a Gaussian beam with power $$P$$ and 1/e^2 radius $$w$$, the peak intensity is
@@ -63,6 +65,12 @@ B_i \approx b_i x_i,
 $$
 
 where $$b_i$$ is the field gradient along an axis. Maxwell's equation $$\nabla\cdot B=0$$ means the gradients along different axes are related. In a common coil geometry, the axial gradient is twice the radial gradient in magnitude with opposite sign. This matters when comparing trap stiffness along different directions.
+
+## Reference Coil Winding and Field Target
+
+The quadrupole coils themselves are wound, not purchased pre-made, and their spec has no other home in this curriculum, so it belongs here alongside field-polarity matching. Reference winding spec: **100 turns of 22 AWG polyimide-insulated magnet wire per coil**, wired in series in the anti-Helmholtz sense (conventional current, + &#8594; &#8722;, traveling counter-clockwise in both coils as viewed from the trapped atoms). Because the two coils must be as close to identical as possible, measure the DC resistance of each after winding — a mismatch greater than 200 m&#937; indicates a winding error, uneven turns, or a broken wire, and should be fixed before the coils are mounted.
+
+Reference field-gradient target: **10&#8211;15 G/cm**, achieved with roughly 1 A through the reference coil geometry. A simple field-direction check before trusting any beam-polarity result: a compass held near the cell center should show field lines converging toward the coil planes from both sides in the anti-Helmholtz condition; uniform, parallel field lines indicate the coils are wired Helmholtz instead, and will not trap.
 
 ## Pre-Lab Questions
 

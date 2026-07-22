@@ -23,3 +23,7 @@ By the end of this section, students should be able to:
 ## Hardware Assumption
 
 This module assumes a prebuilt or instructor-prepared ECL module with internal wavelength-selective feedback, current control, and temperature control. It does not assume a piezo actuator. If a local hardware version includes piezo tuning, instructors can add it as an extension after the main current-temperature workflow.
+
+### Reference Hardware
+
+The OpenQuantum reference platform uses a **Photodigm TO-8 DBR diode**, 780 nm, with a diverging elliptical output (approximately 8° × 32° half-angle, a 4:1 aspect ratio). Because the wavelength-selective feedback is built into the diode package, this matches the "integrated ECL module" assumption above rather than a from-scratch Littrow build. The diode is electrostatic-discharge sensitive and will be permanently damaged by a static shock or mishandling — an ESD wrist strap is required whenever it is out of its mount. When installing the diode: use a small dab of thermal paste between the can and the mount for thermal stability, align the tab on the can with the reference mark on the mount, and do not overtighten the retaining collar.

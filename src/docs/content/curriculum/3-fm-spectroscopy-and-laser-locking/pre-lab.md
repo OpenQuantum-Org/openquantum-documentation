@@ -58,6 +58,36 @@ Too little gain gives a weak lock that drifts away. Too much gain can oscillate.
 
 The servo can be understood as a filter between the error signal and the actuator. Proportional gain reacts to present error. Integral action corrects long-term offsets but can wind up if the laser is far from the lock. Derivative or lead compensation can improve stability in some loops but also amplifies noise if used carelessly. In this course, the important concept is loop sign and bandwidth: the correction must push the laser toward the zero crossing, and the loop must not try to correct faster than the actuator and measurement can respond.
 
+## Reference Implementation: Sideband Locking on the OpenQuantum Platform
+
+The generic picture above modulates the laser's own frequency and locks the carrier directly. The OpenQuantum reference platform does something more indirect: it locks a **microwave-generated sideband** to the repump transition, and the carrier's frequency is a *consequence* of that lock rather than the thing being locked directly. Working through why clarifies what "lock point" and "detuning" actually mean on this hardware.
+
+**Sideband generation.** A microwave voltage-controlled oscillator (VCO), free-running near $$\Omega_0 \approx 2\pi \times 2.915\text{ GHz}$$, phase-modulates the diode's optical output. Modeling the field under this modulation and expanding with the Jacobi&#8211;Anger identity:
+
+$$
+E(t) = E_0\exp\!\big[i\omega_c t + i\beta\sin(\Omega_0 t)\big] = E_0\sum_n J_n(\beta)\,e^{i(\omega_c+n\Omega_0)t}
+$$
+
+gives a carrier ($$n=0$$) near the rubidium-85 F=3 &#8594; F'=4 cycling transition, and an $$n=1$$ sideband offset by $$\Omega_0$$ that lands near the F=2 &#8594; F'=3 repump transition. It is this sideband — not the carrier — that spectroscopy and locking act on.
+
+**The 3 MHz dither modulates the microwave tuning, not the light directly.** Rather than dithering the laser frequency itself, the reference lock dithers the VCO's own tuning input:
+
+$$
+\Omega(t) = \Omega_0 + \delta\Omega\cos(\omega_d t), \qquad \omega_d = 2\pi \times 3\text{ MHz}
+$$
+
+This makes the $$n=1$$ sideband's optical frequency wobble across the repump feature at 3 MHz — the same FM-spectroscopy idea covered above, just applied to a synthesized sideband instead of to the whole laser.
+
+**Demodulation still extracts a slope.** Taylor-expanding the photodetector response $$S(\delta)$$ around the sideband's mean detuning $$\delta_0$$ produces a term oscillating at $$\omega_d$$ with amplitude proportional to $$S'(\delta_0)$$. Lock-in demodulation at 3 MHz extracts exactly this dispersive error signal — and rejects any carrier-side contribution, since dithering $$\Omega_0$$ does not move the carrier line at all.
+
+**Closing the loop locks the carrier through the fixed offset.** The servo holds
+
+$$
+\omega_c + \Omega_0 = \nu(F{=}2\to F'{=}3) \quad\Longrightarrow\quad \omega_c = \nu(F{=}2\to F'{=}3) - \Omega_0
+$$
+
+The atomic transition frequency is fixed by nature, but $$\Omega_0$$ — the VCO's center frequency, set by the front-panel repump-frequency knob — is a free electronic parameter. Turning that knob changes $$\Omega_0$$, and the loop responds by re-settling the carrier at a new frequency, changing its detuning from the F=3 &#8594; F'=4 cycling transition without ever unlocking or re-finding a different atomic feature. This is the mechanism behind sweeping the repump-frequency knob to search for the correct cooling detuning during MOT acquisition (Module 7).
+
 ## Pre-Lab Questions
 
 1. Why does a feedback loop need a signed error signal?

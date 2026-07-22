@@ -22,6 +22,10 @@ Build and observe rubidium saturated absorption spectroscopy. Students should se
 * Oscilloscope or data-acquisition device
 * Function generator or laser scan control, depending on hardware
 
+### Reference Hardware
+
+The OpenQuantum reference platform uses this light path: **half-wave plate &#8594; polarizing beam splitter &#8594; quarter-wave plate &#8594; rubidium vapor cell &#8594; counter-propagating mirror &#8594; quarter-wave plate &#8594; photodetector**. The half-wave plate before the beam splitter sets the pump/probe power split — rotate for maximum power on the main beam path, then back off a few degrees until roughly 1 mW reaches the spectroscopy arm. Start the photodetector gain at its minimum setting; a railed (saturated) signal near the top of its range is a common early failure mode, not an alignment problem.
+
 ## Procedure
 
 ### 1. Align Ordinary Absorption
@@ -67,6 +71,8 @@ Save a trace with visible Doppler envelope and Doppler-free features. Label the 
 ### 6. Estimate A Frequency Scale
 
 If the trace contains identifiable hyperfine or cross-over features, use known frequency spacings supplied by the instructor to estimate the scan's frequency axis. This does not require a perfect calibration. A rough megahertz-per-volt or megahertz-per-sample scale is enough to help choose modulation depth and lock point in Module 3.
+
+On the reference platform (rubidium-85), the cooling cycling transition F=3 &#8594; F'=4 is the third peak from the left within the rubidium-85 group — a useful anchor for identifying which feature is which before attempting to lock in Module 3.
 
 ## Deliverables
 
