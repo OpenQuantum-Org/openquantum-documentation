@@ -23,9 +23,9 @@ These documents are organized into two primary categories: **blueprints** and **
 
 Our **blueprints** will contain links to all files relevant to the fabrication and construction of a [magneto-optical trap](https://en.wikipedia.org/wiki/Magneto-optical_trap) for rubidium. This consists of three subsystems:
 
-1. Laser Locking - the components that enable the generation and control of a laser beam that is 'locked' to the resonant frequency of the 5S1/2 -> 5P3/2 "cooling transition" of rubidium-85.
-2. Ultrahigh Vacuum - the components that enable a stable, clean environment in which rubidium vapor can then be cooled & trapped.
-3. Magneto-Optical Trap - the remaining components and control software that enable the use of the previous two subsystems to generate a stable ultracold gas.
+1. Control Box - the electronics and control system (Red Pitaya-based) that drives and coordinates the laser and trapping hardware.
+2. Laser System - the laser driver PCB and mount that generate and stabilize the cooling-transition beam.
+3. Optomechanics & Vacuum - the vacuum chamber and optomechanical hardware that trap and cool the rubidium vapor.
 
 Each subsection of the documentation contains all relevant CAD files, bills of materials, electronic schematics, driver firmware, and control software necessary, along with descriptions of usage for each component.
 
