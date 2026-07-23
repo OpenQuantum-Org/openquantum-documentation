@@ -4,17 +4,9 @@
 
 ## Blueprints
 
-* [Full System CAD](blueprints/full-system-cad.md)
-* [Printables](blueprints/printables/README.md)
-  * [Vapor Cell Holder](blueprints/printables/vapor-cell-holder.md)
-  * [Chamber Holder?](blueprints/printables/chamber-holder.md)
-* [Machinables](blueprints/machinables/README.md)
-  * [Optomechanical Rig](blueprints/machinables/optomechanical-rig.md)
-  * [Laser Mount](blueprints/machinables/laser-mount.md)
-* [Electronics](blueprints/electronics/README.md)
-  * [Laser Board](blueprints/electronics/laser-board.md)
-  * [Motherboard](blueprints/electronics/motherboard.md)
-* [Software](blueprints/software.md)
+* [Control Box](blueprints/control-box.md)
+* [Laser System](blueprints/laser-system.md)
+* [Optomechanics & Vacuum](blueprints/optomechanics-vacuum.md)
 
 ## Curriculum
 
