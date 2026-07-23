@@ -2,14 +2,32 @@
 
 ## Why This Matters
 
-A magneto-optical trap only works when the laser frequency is close to an atomic resonance and remains close while the experiment runs. A generic laser diode can produce plenty of optical power near 780 nm, but its free-running spectrum is usually too broad, too unstable, and too poorly controlled for laser cooling.
+A magneto-optical trap only works when the laser frequency is close to an atomic resonance and remains close while the experiment runs. A generic laser diode can produce plenty of optical power near 780 nm, but its free-running spectrum is usually too broad, too unstable, and too poorly controlled for laser cooling. Understanding why requires starting with what a laser actually is.
 
-A DBR (distributed Bragg reflector) diode solves this by building wavelength-selective feedback directly into the chip: a Bragg grating — a periodic corrugation in the waveguide — is fabricated right next to the gain region. No external cavity, no free-space alignment. The physics is the same as any laser: the gain chip emits light, a resonator selects which optical frequencies survive, and feedback narrows the output spectrum. The DBR just puts that resonator on-chip instead of on an optical table.
+## What Is A Laser?
+
+**LASER** stands for **L**ight **A**mplification by **S**timulated **E**mission of **R**adiation. Every word is doing work: amplification happens in a gain medium, stimulated emission is the specific mechanism that makes the amplified light coherent (not just brighter), and radiation is the output beam.
+
+Every laser, regardless of type, needs three ingredients:
+
+* A **gain medium with population inversion** — more carriers sitting in an upper energy state than a lower one. This is the opposite of thermal equilibrium, and it's required: without it, a photon passing through is more likely to be absorbed than to stimulate a matching photon, and there's no net amplification.
+* An **optical cavity** — reflective boundaries that send light back through the gain medium repeatedly, so amplification builds up over many passes instead of just one.
+* A way to **couple light out** — one boundary of the cavity is only partially reflective, leaking a usable beam.
 
 <figure class="animation-figure">
 <img src="/docs-assets/animations/anim-01-lasing-chain.png" alt="Stimulated emission, resonator feedback, and the buildup of directional narrowband light" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
 <figcaption>Stimulated emission, resonator feedback, and the buildup of directional narrowband light.</figcaption>
 </figure>
+
+Here's how those three ingredients show up in the actual diode used in this course, not some unrelated textbook laser:
+
+* **Gain medium:** the diode's semiconductor active region — a direct-bandgap III-V material engineered to emit near 780 nm.
+* **Pumping:** forward current across the diode's p-n junction injects electrons and holes into the active region. Above a threshold current, the injected carrier population is large enough to invert the normal (equilibrium) distribution — more electrons ready to recombine and emit than are being absorbed. This is population inversion, achieved electrically instead of by gas discharge or flash lamp.
+* **Cavity:** on a basic Fabry-Perot diode, the chip's own cleaved facets — a refractive-index mismatch at the edge of the crystal — act as partially-reflective mirrors, forming a cavity just hundreds of microns long. On the Photodigm DBR used here specifically, one facet plus an on-chip Bragg grating form the cavity instead of two plain facets.
+* **Stimulated emission cascade:** photons from electron-hole recombination that match the cavity's resonance stimulate further recombination events on each pass between the reflective boundaries, building up coherent, amplified light instead of the random, incoherent photons an LED emits.
+* **Threshold:** below threshold current, spontaneous emission dominates — dim, broad, incoherent, LED-like. Above threshold, stimulated emission takes over and coherent output turns on. This is the same threshold behavior students identify in the lab procedure's turn-on step.
+
+The cavity here is defined by a facet plus a Bragg grating specifically, not just "two mirrors" — that specific choice, not merely having a cavity at all, is what makes this diode narrow-linewidth, covered next.
 
 ## What Makes A Laser Narrow?
 
@@ -74,8 +92,9 @@ Saturated absorption spectroscopy needs a laser that can be scanned across the r
 
 ## Pre-Lab Questions
 
-1. Why is a narrow-linewidth laser useful for laser cooling even though the atom has a finite natural linewidth?
-2. Why can diode current change both optical power and optical frequency?
-3. Why is temperature tuning usually slower than current tuning?
-4. What would a mode hop look like in a scan across an atomic resonance?
-5. What safety rules must be satisfied before the laser is powered?
+1. Why does a laser need population inversion, and how does forward current across the diode's p-n junction produce it?
+2. Why is a narrow-linewidth laser useful for laser cooling even though the atom has a finite natural linewidth?
+3. Why can diode current change both optical power and optical frequency?
+4. Why is temperature tuning usually slower than current tuning?
+5. What would a mode hop look like in a scan across an atomic resonance?
+6. What safety rules must be satisfied before the laser is powered?
