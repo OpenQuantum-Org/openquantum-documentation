@@ -112,18 +112,12 @@ const resolveDocRoute = (href: string, page: DocPage) => {
 }
 
 const resolveImageSrc = (src: string | undefined, page: DocPage) => {
-  if (!src || isExternalHref(src) || src.startsWith('data:')) {
+  if (!src || isExternalHref(src) || src.startsWith('data:') || src.startsWith('/')) {
     return src
   }
 
   const [rawPath, suffix = ''] = src.split(/([?#].*)/)
-  const normalized = normalizeSegments(
-    rawPath.startsWith('/') ? rawPath.replace(/^\/+/, '') : `${currentDirectory(page.path)}/${rawPath}`,
-  )
-
-  if (normalized.startsWith('.gitbook/assets/')) {
-    return `/docs-assets/${encodePath(normalized)}${suffix}`
-  }
+  const normalized = normalizeSegments(`${currentDirectory(page.path)}/${rawPath}`)
 
   return `/docs-assets/${encodePath(normalized)}${suffix}`
 }
