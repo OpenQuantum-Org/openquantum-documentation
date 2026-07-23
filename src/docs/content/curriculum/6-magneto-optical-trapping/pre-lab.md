@@ -18,26 +18,7 @@ $$
 
 where $$\alpha$$ is a damping coefficient set by detuning, intensity, linewidth, and wavevector. Red detuning gives the sign needed for damping. Blue detuning reverses the sign and tends to heat rather than cool.
 
-## From Molasses To A Trap
-
-A MOT adds a magnetic-field gradient and circular polarization. Anti-Helmholtz coils create a quadrupole field: zero field near the center and increasing field away from the center. Zeeman shifts make the atomic transition frequency position-dependent. With the correct circular polarizations, an atom displaced from center scatters more light from the beam pushing it back.
-
-The trap therefore combines:
-
-* velocity damping from Doppler cooling;
-* position-dependent restoring force from Zeeman shifts;
-* optical selection rules from circular polarization;
-* enough optical power and beam size to create a useful capture volume.
-
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-06-ZEEMAN-RESTORING-FORCE</code><span>Quadrupole magnetic field shifting sublevels so the atom scatters more from the beam pointing toward the field zero.</span></div>
-
-Near the center of the trap, the MOT force is often modeled qualitatively as
-
-$$
-F \approx -\kappa x - \alpha v
-$$
-
-where $$-\kappa x$$ is the restoring force and $$-\alpha v$$ is the damping force. This resembles a damped spring, but the "spring" is made from light scattering and Zeeman shifts rather than a mechanical object.
+Molasses alone only damps velocity — turning that damping into a spatially confining trap requires adding a magnetic-field gradient and circular polarization, covered in Module 0's "Molasses to a Trap" section. Review that section before continuing if the anti-Helmholtz quadrupole field, Zeeman-shift restoring force, and the qualitative spring model $$F\approx-\kappa x - \alpha v$$ aren't fresh.
 
 ## Cooling and Repump Light
 

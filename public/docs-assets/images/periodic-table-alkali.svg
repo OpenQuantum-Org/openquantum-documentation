@@ -1,0 +1,36 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alkali metals column of the periodic table, highlighting one valence electron per atom, with rubidium's configuration called out">
+  <rect x="0" y="0" width="800" height="450" fill="#181818"/>
+  <defs>
+    <marker id="ptArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#D8491D"/>
+    </marker>
+  </defs>
+  <text x="60" y="42" fill="#FFFAF3" font-size="20" font-family="sans-serif" font-weight="600">Group 1 — Alkali Metals</text>
+  <text x="60" y="66" fill="#BABBB7" font-size="14" font-family="sans-serif">one valence electron outside a closed shell core</text>
+
+  <rect x="60" y="90" width="90" height="56" rx="6" fill="#242424" stroke="#BABBB7" stroke-width="1.5"/>
+  <text x="105" y="115" fill="#FFFAF3" font-size="18" font-family="sans-serif" text-anchor="middle">H</text>
+  <text x="105" y="134" fill="#BABBB7" font-size="12" font-family="sans-serif" text-anchor="middle">1s¹</text>
+
+  <rect x="60" y="156" width="90" height="56" rx="6" fill="#242424" stroke="#BABBB7" stroke-width="1.5"/>
+  <text x="105" y="181" fill="#FFFAF3" font-size="18" font-family="sans-serif" text-anchor="middle">Li</text>
+  <text x="105" y="200" fill="#BABBB7" font-size="12" font-family="sans-serif" text-anchor="middle">2s¹</text>
+
+  <rect x="60" y="222" width="90" height="56" rx="6" fill="#242424" stroke="#BABBB7" stroke-width="1.5"/>
+  <text x="105" y="247" fill="#FFFAF3" font-size="18" font-family="sans-serif" text-anchor="middle">Na</text>
+  <text x="105" y="266" fill="#BABBB7" font-size="12" font-family="sans-serif" text-anchor="middle">3s¹</text>
+
+  <rect x="60" y="288" width="90" height="56" rx="6" fill="#242424" stroke="#BABBB7" stroke-width="1.5"/>
+  <text x="105" y="313" fill="#FFFAF3" font-size="18" font-family="sans-serif" text-anchor="middle">K</text>
+  <text x="105" y="332" fill="#BABBB7" font-size="12" font-family="sans-serif" text-anchor="middle">4s¹</text>
+
+  <rect x="60" y="354" width="90" height="56" rx="6" fill="#242424" stroke="#D8491D" stroke-width="3"/>
+  <text x="105" y="379" fill="#FFFAF3" font-size="18" font-family="sans-serif" text-anchor="middle" font-weight="700">Rb</text>
+  <text x="105" y="398" fill="#D8491D" font-size="12" font-family="sans-serif" text-anchor="middle" font-weight="600">5s¹</text>
+
+  <line x1="150" y1="382" x2="290" y2="382" stroke="#D8491D" stroke-width="2" marker-end="url(#ptArrow)"/>
+  <text x="300" y="368" fill="#FFFAF3" font-size="16" font-family="sans-serif" font-weight="600">Rubidium: [Kr] 5s¹</text>
+  <text x="300" y="394" fill="#BABBB7" font-size="13" font-family="sans-serif">one lone valence electron</text>
+
+  <text x="300" y="436" fill="#BABBB7" font-size="13" font-family="sans-serif" font-style="italic">Hydrogen-like: one electron, one dominant transition, simple spectrum.</text>
+</svg>

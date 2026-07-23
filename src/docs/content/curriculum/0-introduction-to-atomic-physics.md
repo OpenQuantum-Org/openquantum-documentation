@@ -1,26 +1,32 @@
 ---
 description: >-
-  Background pre-course reading on atomic physics, atom-light interactions, and
-  why neutral atoms can be cooled, trapped, and used as quantum systems.
+  Background pre-course reading on atomic, molecular, and optical (AMO) physics,
+  atom-light interactions, and why neutral atoms can be cooled, trapped, and used
+  as quantum systems.
 ---
 
-# 0 - Introduction to Atomic Physics
+# 0 - Introduction to AMO Physics
 
-This reading prepares students for the hands-on sequence. There is no lab for this unit. The goal is to build enough shared language that the later modules feel like engineering work connected to a physical model, not a collection of optical-table recipes.
+## Atomic, Molecular, and Optical Physics
 
-Atomic physics is the study of how electrons, nuclei, light, and external fields interact in atoms. The field is old enough to sit near the foundations of quantum mechanics, but it is also a modern engineering discipline. Today's cold-atom experiments use lasers, vacuum chambers, magnetic fields, cameras, and feedback loops to make single atoms and atom clouds behave like controllable quantum systems.
+This course sits inside the broader field of AMO physics:
 
-## Why Atomic Physics Matters
+* **A — Atomic:** the structure and dynamics of individual atoms — energy levels, quantum numbers, transitions. Most of this course is built on this pillar.
+* **M — Molecular:** how atoms bond and interact in molecules (molecular spectroscopy, cold chemistry). The third pillar of AMO physics, included here for context — this course does not cover molecular physics.
+* **O — Optical:** how light generates, probes, and controls atomic states — lasers, spectroscopy, feedback control. The other pillar this course is built on.
 
-The early history of atomic physics is also the early history of quantum theory. Spectral lines showed that atoms absorb and emit only specific colors of light. Bohr's hydrogen model explained those lines by proposing quantized electron orbits. Later, Schrodinger, Heisenberg, Dirac, and many others replaced that picture with quantum states, operators, angular momentum, spin, and selection rules.
+## 1. Electron-Photon Interaction
 
-The practical message for this course is simple: atoms are not continuous absorbers. They are frequency-selective systems. A laser that is even slightly too far from an atomic transition may do almost nothing, while a laser near resonance can scatter millions of photons per second. That frequency selectivity is what makes laser cooling possible, but it also makes the experiment demanding.
+### Valence Electrons and the Periodic Table
 
-Over the last several decades, atomic physics became a platform for precision measurement and quantum engineering. Laser cooling and trapping, recognized by the 1997 Nobel Prize in Physics, made it possible to slow atoms from thermal speeds to millikelvin and microkelvin temperatures. Evaporative cooling then enabled Bose-Einstein condensation, recognized by the 2001 Nobel Prize. Optical lattices, atom arrays, atomic clocks, and cold-molecule experiments now use the same basic ideas in more specialized forms.
+<figure class="animation-figure">
+<img src="/docs-assets/images/periodic-table-alkali.svg" alt="Alkali metals column of the periodic table, highlighting one valence electron per atom, with rubidium's configuration called out" style="width:100%;display:block;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>The alkali metals (group 1) each have exactly one valence electron outside a closed-shell core — this is why rubidium's optical spectrum is tractable enough to build a teaching MOT around.</figcaption>
+</figure>
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-00-ATOMIC-PHYSICS-TIMELINE</code><span>Timeline from spectral lines and Bohr model to laser cooling, BEC, optical clocks, and neutral-atom arrays.</span></div>
+An atom's chemistry — and, more importantly for this course, its optical spectrum — is set almost entirely by its valence electrons: the outermost, least-tightly-bound electrons in an incomplete shell. Rubidium sits in group 1 of the periodic table, the alkali metals: its electron configuration is [Kr] 5s¹, a closed, spherically symmetric core plus one lone valence electron. That single valence electron is why rubidium behaves, to a very good first approximation, like a scaled-up hydrogen atom: one electron, one dominant transition, a comparatively simple optical spectrum. This is precisely why alkali atoms — rubidium, cesium, sodium, potassium — are the workhorses of laser cooling: the physics is close enough to the textbook one-electron atom to be tractable, while still being a real, coolable, trappable atom.
 
-## Quantized Energy Levels
+### Quantized Energy Levels
 
 An isolated atom has a set of allowed internal energy states. When an atom absorbs a photon, the photon energy must match the difference between two allowed states:
 
@@ -30,60 +36,24 @@ $$
 
 where $$E_g$$ and $$E_e$$ are the ground and excited state energies, $$h$$ is Planck's constant, and $$\nu$$ is the optical frequency. Because optical frequencies are hundreds of terahertz, small fractional frequency changes can be physically important. This is why tunable, narrow-linewidth lasers matter.
 
-Real atoms have additional structure beyond a simple two-level model. Electron spin and orbital angular momentum produce fine structure. Nuclear spin couples to electronic angular momentum to produce hyperfine structure. Magnetic fields split levels through the Zeeman effect. Polarization determines which magnetic sublevels can be driven. The complete level diagram can look busy, but most of the course repeatedly uses a few core ideas:
+### Quantum Numbers
 
-* atoms absorb light only near resonant frequencies;
-* optical polarization controls which transitions are allowed;
-* magnetic fields shift atomic energy levels;
-* repeated absorption and spontaneous emission can produce a mechanical force.
+The valence electron's quantum state, and therefore the atom's full level structure, is built up from a stack of quantum numbers — and each one is restricted to a specific set of allowed values, not a free choice:
 
-## Frequency, Wavelength, and Linewidth Scales
+* $$n$$, the principal quantum number: $$n = 1, 2, 3, ...$$. Sets the electron's shell and roughly its energy and orbital size.
+* $$l$$, the orbital angular momentum quantum number: restricted to $$l = 0, 1, ..., n-1$$, labeled by letters $$s, p, d, f, ...$$ for $$l = 0, 1, 2, 3, ...$$. Its projection $$m_l$$ can be any integer from $$-l$$ to $$+l$$.
+* $$s = 1/2$$, the electron's intrinsic spin — fixed for every electron, not a variable — with projection $$m_s = \pm 1/2$$ only.
+* Orbital and spin angular momentum combine into the electron's total angular momentum, $$j = l \pm 1/2$$ — the origin of fine structure.
+* The nucleus itself carries nuclear spin $$I$$, fixed by the isotope (for rubidium-85, $$I = 5/2$$), which couples to $$j$$ to give the atom's total angular momentum $$F$$, ranging over $$|j-I|, ..., j+I$$ in integer steps — the origin of hyperfine structure. Each $$F$$ level splits further into $$2F+1$$ magnetic sublevels $$m_F = -F, ..., +F$$.
 
-Optical frequencies are large. Light near 780 nm has a frequency near 384 THz. Atomic linewidths and laser detunings in this course are typically discussed in megahertz, so the experiment routinely cares about changes at the level of one part in $$10^8$$ or smaller. This is why the optical hardware must be stable even when the table looks mechanically ordinary.
+Applying this to rubidium-85 directly: the ground state ($$5^2S_{1/2}$$, $$j=1/2$$) combined with $$I=5/2$$ gives $$F$$ ranging from $$|1/2-5/2|=2$$ to $$1/2+5/2=3$$ — exactly two allowed values. That is why the ground state splits into **two** hyperfine manifolds, $$F=2$$ and $$F=3$$, several gigahertz apart, rather than one. The excited state ($$5^2P_{3/2}$$, $$j=3/2$$) combined with the same $$I=5/2$$ gives four manifolds, $$F'=1,2,3,4$$ (the prime marks the excited state). A transition label like "F=3 &#8594; F'=4" simply names which ground manifold and which excited manifold a given laser addresses — it is the cycling transition this course locks to. "F=2 &#8594; F'=3" is the repump transition, addressing the *other* ground manifold.
 
-It is useful to distinguish three widths:
+<figure class="animation-figure">
+<img src="/docs-assets/images/rb85-hyperfine-structure.png" alt="Rubidium-85 D2 hyperfine structure diagram showing the 5S1/2 ground state split into F=2 and F=3 manifolds and the 5P3/2 excited state split into F'=1 through F'=4 manifolds, with transition frequencies labeled" style="width:100%;display:block;border:1px solid var(--docs-line);border-radius:8px;background:#FFFAF3;"/>
+<figcaption>The rubidium-85 D2 hyperfine structure (Daniel Steck, rubidium-85 alkali data): two ground manifolds (F=2, F=3) from I=5/2 coupling to J=1/2, and four excited manifolds (F'=1 through F'=4) from I=5/2 coupling to J=3/2. "F=3 &#8594; F'=4" is the cycling transition; "F=2 &#8594; F'=3" is the repump transition.</figcaption>
+</figure>
 
-* **Natural linewidth:** the width associated with the finite excited-state lifetime. For the rubidium D2 line this is on the order of a few megahertz.
-* **Laser linewidth:** the frequency spread of the laser itself. A narrower laser makes it easier to resolve and address atomic structure.
-* **Observed linewidth:** the width measured in a real spectroscopy setup, including Doppler broadening, power broadening, magnetic fields, scan nonlinearity, detector response, and alignment effects.
-
-The lab sequence uses these scales repeatedly. Module 1 makes light narrow and tunable. Module 2 uses atoms to measure where the light is. Module 3 locks the light to an atomic feature. Modules 6 and 7 use detuning from that feature to make a cooling force.
-
-## Atom-Light Interaction
-
-For a useful first model, treat an atom as a ground state $$|g\rangle$$ and an excited state $$|e\rangle$$. A laser near resonance drives population between those states. The detuning is
-
-$$
-\delta = \omega_L - \omega_0
-$$
-
-where $$\omega_L$$ is the laser angular frequency and $$\omega_0$$ is the atomic resonance. Red detuning means $$\delta < 0$$. Blue detuning means $$\delta > 0$$.
-
-The scattering rate for a stationary two-level atom is often written as
-
-$$
-\Gamma_\text{scat} = \frac{\Gamma}{2}\frac{s}{1+s+(2\delta/\Gamma)^2}
-$$
-
-where $$\Gamma$$ is the natural linewidth and $$s=I/I_\text{sat}$$ is the saturation parameter. This equation explains several practical facts that students will see later:
-
-* more intensity increases scattering until the transition saturates;
-* detuning by many linewidths strongly reduces scattering;
-* the natural linewidth sets the scale for how accurately the laser frequency must be controlled.
-
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-00-SCATTERING-RATE</code><span>Scattering rate versus detuning and intensity, showing linewidth, saturation, and why small frequency changes matter.</span></div>
-
-The saturation parameter is not just a formal variable. It connects optical power and beam size to atom-light force. If the same optical power is spread over a larger beam, the intensity drops and so does $$s$$. If the beam is too small, the intensity may be high but the capture volume is small. This tradeoff appears again when the MOT beams are shaped.
-
-## Selection Rules and Polarization
-
-Atomic transitions obey angular-momentum selection rules. The details depend on the quantum numbers of the states, but the practical message is that polarization matters. Linear polarization can be decomposed into circular components, while circularly polarized light drives transitions that change the magnetic quantum number in a particular direction.
-
-In a magnetic field, Zeeman shifts separate the magnetic sublevels. The same laser frequency and polarization can therefore push atoms differently depending on position. The MOT uses this deliberately: the beam that drives atoms back toward the center is made closer to resonance than the beam that pushes them away.
-
-This is why later modules are careful about circular polarization handedness. The handedness must be defined relative to the beam propagation direction and the magnetic-field convention. It is not enough to say that a beam is "circular"; the sign matters.
-
-## Momentum Transfer and Radiation Pressure
+## 2. Momentum Transfer and Radiation Pressure
 
 Photons carry momentum. When an atom absorbs a photon from a laser beam, the atom receives momentum in the beam direction:
 
@@ -91,47 +61,69 @@ $$
 p_\gamma = \hbar k
 $$
 
-The atom later emits a photon spontaneously in a random direction. Over many scattering events the random emission averages to nearly zero momentum, but absorption remains directional. The average force is approximately
+The atom later emits a photon spontaneously in a random direction. Over many scattering events the random emission averages to nearly zero net momentum, but absorption remains directional — so a directional force survives, proportional to the photon-scattering rate $$\Gamma_\text{scat}$$ (photons scattered per second, set by beam intensity and detuning):
 
 $$
 F = \hbar k \Gamma_\text{scat}
 $$
 
-This force is small for one photon, but enormous on atomic scales when repeated millions of times per second. It is the basic radiation-pressure force used in slowing and trapping.
+<figure class="animation-figure">
+<img src="/docs-assets/images/radiation-pressure-fbd.svg" alt="Free body diagram of an atom absorbing one photon from a fixed direction and re-emitting spontaneously in random directions, producing a net force along the absorption axis" style="width:100%;display:block;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Absorption is directional; spontaneous emission is not. Averaged over many scattering events, only the directional part of the momentum transfer survives — that residual is the radiation-pressure force used throughout this course.</figcaption>
+</figure>
 
-## Doppler Cooling
+This force is small for one photon, but enormous on atomic scales when repeated millions of times per second. It is the basic radiation-pressure force used in slowing and trapping atoms — and the same physics, at a very different scale, drives real spacecraft: solar sails like IKAROS (JAXA, 2010) and LightSail 2 (The Planetary Society, 2019) use the same directional momentum transfer from sunlight, spread over a sail many meters across, to propel a spacecraft without carrying any propellant at all.
+
+## 3. Doppler Cooling
 
 Atoms in a room-temperature vapor move quickly. If an atom moves toward a laser beam, the light is Doppler shifted upward in the atom's frame. If it moves away, the light is shifted downward. With two counter-propagating red-detuned beams, an atom moving in either direction sees the beam opposing its motion shifted closer to resonance. It scatters more photons from the opposing beam and slows down.
 
 This velocity-dependent force is called optical molasses. It damps motion, but by itself it does not confine atoms to one place. A molasses can cool atoms, but it does not create a restoring force that pushes them back toward the center.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-00-DOPPLER-COOLING</code><span>Atom moving between two red-detuned beams; the beam opposing motion becomes closer to resonance and provides damping.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-00-doppler-cooling.png" alt="Optical molasses: an atom between two red-detuned counter-propagating beams, with the beam opposing its motion shifted closer to resonance and scattering more strongly" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Optical molasses: an atom moving between two red-detuned beams; the beam opposing motion becomes closer to resonance and provides damping.</figcaption>
+</figure>
 
-## Zeeman Shifts and Magnetic Fields
+## 4. Molasses to a Trap
 
-Magnetic fields shift atomic energy levels. For low magnetic fields, a useful form is
+Optical molasses cools atoms by damping their velocity, but nothing yet pushes a drifting atom back toward the center. A magneto-optical trap adds two more ingredients on top of Doppler cooling: a magnetic-field gradient and circularly polarized light.
+
+Anti-Helmholtz coils — two coils carrying current in opposite senses — create a quadrupole magnetic field: zero at the center, growing roughly linearly away from it in either direction. In a magnetic field, atomic energy levels shift by
 
 $$
 \Delta E \approx m_F g_F \mu_B B
 $$
 
-where $$m_F$$ labels a magnetic sublevel, $$g_F$$ is the Lande g-factor, $$\mu_B$$ is the Bohr magneton, and $$B$$ is magnetic-field strength. In a quadrupole field from anti-Helmholtz coils, the field is zero near the center and grows with position. That position-dependent shift lets the MOT produce a restoring force.
+where $$m_F$$ labels a magnetic sublevel, $$g_F$$ is the Land&eacute; g-factor, and $$\mu_B$$ is the Bohr magneton. Combined with the position-dependent field of the quadrupole coils, this makes the atomic transition frequency itself position-dependent: an atom displaced from center is detuned differently for the beams along that axis.
 
-The magneto-optical trap combines the Doppler effect, Zeeman shifts, and circularly polarized light. Red-detuned beams provide damping. The magnetic-field gradient makes the atom closer to resonance with the beam that pushes it back toward the center. Circular polarization selects the appropriate transitions.
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-06-zeeman-restoring-force.png" alt="Quadrupole magnetic field shifting sublevels so the atom scatters more from the beam pointing toward the field zero" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Quadrupole magnetic field shifting sublevels so the atom scatters more from the beam pointing toward the field zero.</figcaption>
+</figure>
+
+This is where circular polarization does its job. Atomic transitions obey angular-momentum selection rules: circularly polarized light drives transitions that change the magnetic quantum number $$m_F$$ in a specific direction, and that direction is defined relative to the beam's propagation axis, not some fixed lab convention. With the correct handedness on each beam, an atom displaced from center becomes more resonant with whichever beam points back toward the field zero — so it scatters more light from that beam and gets pushed back. Get the handedness wrong on any axis and the force reverses on that axis instead.
+
+The trap therefore combines:
+
+* velocity damping from Doppler cooling (optical molasses);
+* a position-dependent restoring force from Zeeman shifts in the quadrupole field;
+* optical selection rules from circular polarization, so each beam only pushes the "right" way;
+* enough optical power and beam size for a useful capture volume.
+
+Near the center of the trap, the combined force is often modeled qualitatively as a damped spring:
+
+$$
+F \approx -\kappa x - \alpha v
+$$
+
+where $$-\kappa x$$ is the magnetic restoring force and $$-\alpha v$$ is the Doppler-cooling damping force — except the "spring" is made from light scattering and Zeeman shifts, not a mechanical object.
 
 ## From Thermal Vapor to Cold Atoms
 
 At room temperature, rubidium atoms move at hundreds of meters per second. A MOT captures only the low-velocity tail of that distribution and atoms that can be slowed within the beam volume. The capture process is therefore probabilistic: vapor pressure, beam size, intensity, detuning, magnetic-field gradient, and repump power all affect loading rate.
 
 Cooling does not violate energy conservation. The atom loses kinetic energy because laser photons are preferentially absorbed from the direction opposing motion, while spontaneous emission sends photons in random directions. The scattered light carries away energy and momentum. The final temperature is limited by recoil, linewidth, sub-Doppler mechanisms, magnetic fields, intensity imbalance, and technical noise.
-
-## Why Rubidium?
-
-Rubidium is a friendly atom for teaching and prototyping neutral-atom experiments. It has a high enough vapor pressure to produce atoms at modest temperatures, strong optical transitions near 780 nm, and diode-laser technology at that wavelength is accessible. It also has well-documented spectroscopy data and a long experimental history.
-
-This course focuses on rubidium-85. The cooling light is near the D2 line, primarily addressing the $$5^2S_{1/2}, F=3 \to 5^2P_{3/2}, F'=4$$ cycling transition. A second optical frequency, called the repump, prevents atoms from accumulating in the $$F=2$$ ground hyperfine state where the cooling light no longer interacts strongly.
-
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-00-RB87-LEVELS</code><span>Simplified hyperfine diagram, shown here for rubidium-87 for illustration only — the OpenQuantum reference platform runs rubidium-85, with the F=3 &#8594; F'=4 cycling transition and F=2 &#8594; F'=3 repump. A matching rubidium-85 diagram is not yet available.</span></div>
 
 ## What To Remember Before Lab
 

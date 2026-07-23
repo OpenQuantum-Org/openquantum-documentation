@@ -9,16 +9,6 @@
     "webm": "/docs-assets/animations/anim-00-atomic-physics-timeline.webm",
     "thumbnail": "/docs-assets/animations/anim-00-atomic-physics-timeline.png"
   },
-  "ANIM-00-SCATTERING-RATE": {
-    "scene": "Anim00ScatteringRate",
-    "slug": "anim-00-scattering-rate",
-    "title": "Scattering rate vs detuning",
-    "template": "scattering_rate",
-    "note": "Uses the standard two-level Lorentzian saturation shape, shown qualitatively.",
-    "mp4": "/docs-assets/animations/anim-00-scattering-rate.mp4",
-    "webm": "/docs-assets/animations/anim-00-scattering-rate.webm",
-    "thumbnail": "/docs-assets/animations/anim-00-scattering-rate.png"
-  },
   "ANIM-00-DOPPLER-COOLING": {
     "scene": "Anim00DopplerCooling",
     "slug": "anim-00-doppler-cooling",

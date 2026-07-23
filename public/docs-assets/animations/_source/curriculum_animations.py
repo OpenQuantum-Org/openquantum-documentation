@@ -36,12 +36,6 @@ SPECS: dict[str, AnimationSpec] = {
         "A compressed historical timeline highlighting only the landmarks needed for the curriculum.",
         ("spectra", "Bohr", "QM", "laser cooling", "BEC", "clocks", "arrays"),
     ),
-    "ANIM-00-SCATTERING-RATE": AnimationSpec(
-        "Scattering rate vs detuning",
-        "scattering_rate",
-        "Uses the standard two-level Lorentzian saturation shape, shown qualitatively.",
-        ("low s", "high s", "linewidth", "detuning"),
-    ),
     "ANIM-00-DOPPLER-COOLING": AnimationSpec(
         "Doppler cooling",
         "doppler_cooling",
@@ -510,50 +504,6 @@ class CurriculumAnimation(Scene):
         sweep.add_updater(lambda m: m.move_to(start + RIGHT * length * self.phase.get_value()))
         self.add(sweep)
         self.caption("spectra -> quantum theory -> laser cooling -> quantum devices", DOWN * 3.15, 20, SUBTEXT)
-
-    def template_scattering_rate(self) -> None:
-        origin = LEFT * 5.35 + DOWN * 2.65
-        width = 10.7
-        height = 5.25
-        self.axes("detuning delta / Gamma", "scattering rate / (Gamma/2)", origin=origin, width=width, height=height)
-
-        def rate(delta: float, s_value: float) -> float:
-            return s_value / (1 + s_value + (2 * delta) ** 2)
-
-        def point(delta: float, y: float) -> np.ndarray:
-            return origin + RIGHT * ((delta + 5.0) / 10.0 * width) + UP * (y * height)
-
-        for delta, label in [(-2, "-2"), (0, "0"), (2, "+2")]:
-            x = point(delta, 0)
-            self.add(Line(x + DOWN * 0.07, x + UP * 0.07, color=SUBTEXT).set_stroke(width=1.0, opacity=0.5))
-            self.caption(label, x + DOWN * 0.24, 13, SUBTEXT)
-        self.add(DashedLine(point(0, 0.0), point(0, 0.96), color=SUBTEXT).set_stroke(width=1.4, opacity=0.45))
-        self.caption("resonance", point(0, 0.98) + UP * 0.12, 15, SUBTEXT)
-
-        low_s = 0.12
-        low_curve = curve_from_points([point(d, rate(d, low_s)) for d in np.linspace(-5, 5, 220)], NUTMEG, 3, 0.62)
-        self.add(low_curve)
-        self.caption("low intensity", point(-3.35, rate(-3.35, low_s)) + UP * 0.28, 15, NUTMEG)
-
-        def current_s() -> float:
-            return 0.12 + 7.5 * self.phase.get_value()
-
-        def active_curve() -> VMobject:
-            s_value = current_s()
-            return curve_from_points([point(d, rate(d, s_value)) for d in np.linspace(-5, 5, 240)], CRIMSON, 4.2, 0.96)
-
-        self.add(always_redraw(active_curve))
-        s_label = always_redraw(lambda: text_mob(f"s = I / Isat = {current_s():.1f}", 20, ORANGE).move_to(RIGHT * 3.25 + UP * 2.25))
-        self.add(s_label)
-
-        detuning = -1.55
-        self.add(DashedLine(point(detuning, 0), point(detuning, 0.72), color=ORANGE).set_stroke(width=2, opacity=0.72))
-        operating_dot = always_redraw(lambda: Dot(point(detuning, rate(detuning, current_s())), radius=0.085, color=ORANGE))
-        self.add(operating_dot)
-        self.caption("red detuned cooling light", point(detuning, 0.75) + LEFT * 0.55, 16, ORANGE)
-        self.add(DoubleArrow(point(-0.5, 0.47), point(0.5, 0.47), buff=0, color=SUBTEXT, stroke_width=2.2, max_tip_length_to_length_ratio=0.12))
-        self.caption("natural linewidth scale", point(0, 0.53) + UP * 0.12, 15, SUBTEXT)
-        self.caption("higher intensity raises the rate, then power broadens the line", DOWN * 3.18, 20, SUBTEXT)
 
     def template_doppler_cooling(self) -> None:
         center_y = -0.2

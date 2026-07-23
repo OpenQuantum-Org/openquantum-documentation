@@ -6,15 +6,7 @@ description: >-
 
 # Course Logistics
 
-This page is intentionally written as a template. Replace the placeholder fields with the details for your course, bootcamp, independent study, or lab training sequence.
-
-## Instructors
-
-TBD
-
-## Teaching Assistants
-
-TBD
+This page is intentionally written as a template.
 
 ## Catalog Information
 
@@ -45,7 +37,7 @@ The curriculum is organized around one background reading unit and eight lab mod
 
 | Unit | Topic | Primary outcome |
 | --- | --- | --- |
-| 0 | Introduction to Atomic Physics | Background reading before the hands-on sequence |
+| 0 | Introduction to AMO Physics | Background reading before the hands-on sequence |
 | 1 | Tunable, Narrow-Linewidth Lasers | Assemble and characterize an external-cavity diode laser |
 | 2 | Absorption Spectroscopy | Observe rubidium absorption and saturated-absorption structure |
 | 3 | FM Spectroscopy and Laser Locking | Generate an error signal and close a frequency lock |
