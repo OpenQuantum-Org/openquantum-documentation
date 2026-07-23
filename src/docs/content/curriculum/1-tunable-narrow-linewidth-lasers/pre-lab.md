@@ -4,19 +4,25 @@
 
 A magneto-optical trap only works when the laser frequency is close to an atomic resonance and remains close while the experiment runs. A generic laser diode can produce plenty of optical power near 780 nm, but its free-running spectrum is usually too broad, too unstable, and too poorly controlled for laser cooling.
 
-An external-cavity laser module solves this by adding wavelength-selective feedback. In this course the ECL is treated as an integrated module: students adjust diode current and internal temperature rather than building the grating cavity from individual parts. The physics is still the same. The gain chip emits light, a resonator selects which optical frequencies survive, and feedback narrows the output spectrum.
+A DBR (distributed Bragg reflector) diode solves this by building wavelength-selective feedback directly into the chip: a Bragg grating — a periodic corrugation in the waveguide — is fabricated right next to the gain region. No external cavity, no free-space alignment. The physics is the same as any laser: the gain chip emits light, a resonator selects which optical frequencies survive, and feedback narrows the output spectrum. The DBR just puts that resonator on-chip instead of on an optical table.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-01-LASING-CHAIN</code><span>Stimulated emission, resonator feedback, and the buildup of directional narrowband light.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-01-lasing-chain.png" alt="Stimulated emission, resonator feedback, and the buildup of directional narrowband light" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Stimulated emission, resonator feedback, and the buildup of directional narrowband light.</figcaption>
+</figure>
 
 ## What Makes A Laser Narrow?
 
 Laser light is produced by stimulated emission. If one photon stimulates an excited atom or semiconductor carrier to emit another photon, the emitted photon has the same frequency, phase, direction, and polarization as the first. A resonator reinforces light that matches one of its allowed optical modes and suppresses light that does not.
 
-The ECL module adds wavelength-selective feedback, typically using an internal grating or equivalent dispersive element. Only a narrow range of wavelengths is fed back efficiently. That selected wavelength receives more gain and dominates the output. The result is a laser whose linewidth is much narrower than an ordinary LED or poorly controlled diode.
+A DBR's Bragg grating reflects only wavelengths near $$\lambda \approx 2n_\text{eff}\Lambda$$ (where $$\Lambda$$ is the grating period) with high reflectivity — everything else sees weak feedback. This does two things: it strongly favors one longitudinal mode over all its competitors (clean single-frequency output instead of a multimode or hopping-prone spectrum), and it extends the effective optical path the selected mode experiences, which raises the effective cavity Q for that mode. Since a laser's fundamental linewidth scales inversely with photon lifetime in the cavity, a higher-Q selected mode means a narrower line. This is the same trick an external-cavity laser (ECL) uses — wavelength-selective feedback raising effective cavity Q — just built into the chip instead of a free-space cavity.
 
 Linewidth matters because rubidium transitions are narrow. The natural linewidth of the D2 transition is only a few megahertz. Laser cooling does not require an infinitely narrow laser, but it does require the laser frequency to be well controlled on the scale of atomic linewidths and detunings.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-01-INTERNAL-ECL-FEEDBACK</code><span>Integrated ECL module showing gain chip, internal wavelength-selective feedback, output beam, and narrowed spectrum.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-01-internal-ecl-feedback.png" alt="DBR diode showing gain chip, internal Bragg-grating wavelength-selective feedback, output beam, and narrowed spectrum" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Internal wavelength-selective feedback in a DBR diode: the on-chip Bragg grating narrows the output spectrum, the same role an external cavity's grating plays in an ECL.</figcaption>
+</figure>
 
 ## Cavity Modes and Feedback Selection
 
@@ -30,7 +36,10 @@ where $$m$$ is an integer mode number, $$\lambda$$ is wavelength, $$n$$ is refra
 
 The gain curve of the diode is broad compared with an atomic transition. The wavelength-selective feedback narrows the competition by favoring one region of the gain curve. Good single-mode operation occurs when the gain peak, cavity mode, and feedback-selected wavelength overlap. Mode hops happen when another mode becomes more favorable.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-01-MODE-COMPETITION</code><span>Gain envelope, cavity modes, and feedback peak moving relative to each other until a different mode wins.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-01-mode-competition.png" alt="Gain envelope, cavity modes, and feedback peak moving relative to each other until a different mode wins" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Gain envelope, cavity modes, and feedback peak moving relative to each other until a different mode wins.</figcaption>
+</figure>
 
 ## Current Tuning
 
@@ -54,7 +63,10 @@ The laser does not tune smoothly forever. As current or temperature changes, the
 
 For later modules, students should learn to identify stable operating regions. A good operating point is not merely "near 780 nm"; it is a point where the laser can be scanned across spectroscopy features and then held near a chosen transition.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-01-CURRENT-TEMP-TUNING</code><span>Frequency and power response to current and temperature, including smooth tuning regions and a mode hop.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-01-current-temp-tuning.png" alt="Frequency and power response to current and temperature, including smooth tuning regions and a mode hop" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Frequency and power response to current and temperature, including smooth tuning regions and a mode hop.</figcaption>
+</figure>
 
 ## What The Next Module Needs
 

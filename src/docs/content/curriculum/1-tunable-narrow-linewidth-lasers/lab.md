@@ -2,7 +2,7 @@
 
 ## Objective
 
-Set up and characterize an integrated ECL module using current and temperature tuning. The goal is to identify safe operating conditions, understand the tuning behavior, and prepare the laser for spectroscopy.
+Set up and characterize the Photodigm TO-8 DBR laser diode module using current and temperature tuning. The goal is to identify safe operating conditions, understand the tuning behavior, and prepare the laser for spectroscopy.
 
 ## Safety Check
 
@@ -17,7 +17,7 @@ Before powering the laser:
 
 ## Apparatus
 
-* Integrated ECL module near 780 nm
+* Photodigm TO-8 DBR laser diode module, 780 nm
 * Low-noise current controller
 * Temperature controller
 * Collimator or fiber-coupled output, depending on hardware version
@@ -52,7 +52,10 @@ If a wavemeter or spectrometer is available, plot optical frequency against curr
 
 Choose a safe current and step the temperature across the approved range. Allow the module to settle at each setpoint before recording. Temperature tuning may take minutes, so record timestamps. A useful tuning map includes both the final settled value and notes about drift during settling.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-01-TUNING-MAP</code><span>Current-temperature grid showing stable tuning regions, mode hops, and a chosen spectroscopy starting point.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-01-tuning-map.png" alt="Current-temperature grid showing stable tuning regions, mode hops, and a chosen spectroscopy starting point" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Current-temperature grid showing stable tuning regions, mode hops, and a chosen spectroscopy starting point.</figcaption>
+</figure>
 
 For each temperature point, record whether the power and wavelength are still changing after the controller reaches its setpoint. This separates controller stability from optical stability. If the laser is later used for locking, long thermal drift will appear as a slowly moving lock point or a servo output that walks toward its rail.
 
