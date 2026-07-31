@@ -16,6 +16,7 @@ import {
   type DocNavNode,
   type DocPage,
 } from './docsData'
+import { ErrorSignalExplorer, PidServoSimulator } from './InteractivePlots'
 import './docs.css'
 
 const docsBasePath = () => ''
@@ -274,7 +275,11 @@ export default function DocsApp() {
     img({ alt = '', src, ...props }) {
       return <img {...props} alt={alt} loading="lazy" src={resolveImageSrc(src, currentPage)} />
     },
-  }
+    // Interactive figures. Used from markdown as custom elements, e.g.
+    // <error-signal-explorer></error-signal-explorer>
+    'error-signal-explorer': () => <ErrorSignalExplorer />,
+    'pid-servo-simulator': () => <PidServoSimulator />,
+  } as Components
 
   return (
     <div className="docs-shell">
