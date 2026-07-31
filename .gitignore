@@ -4,3 +4,10 @@ dist
 .wrangler
 *.local
 *.tsbuildinfo
+
+# Local Claude Code settings and scratch notes
+.claude
+prompts.txt
+
+# Separate qmot-manual repository, checked out here for reference
+qmot-manual
