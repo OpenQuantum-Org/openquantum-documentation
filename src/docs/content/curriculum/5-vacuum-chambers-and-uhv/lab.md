@@ -53,7 +53,10 @@ For copper-gasket seals, the knife edges deform the gasket to make a metal seal.
 
 Begin with roughing according to the local pump procedure. Bring the turbo online only when pressure and pump conditions are appropriate. Watch pressure trends rather than single readings. A pressure that stalls, rises unexpectedly, or responds strongly to touching a flange may indicate a leak, virtual leak, or outgassing source.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-05-PUMPDOWN-CURVE</code><span>Pressure versus time showing roughing, turbo crossover, high-vacuum pumping, bake-out response, and ion-pump operation.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-05-pumpdown-curve.png" alt="Pressure versus time showing roughing, turbo crossover, high-vacuum pumping, bake-out response, and ion-pump operation" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Pressure versus time showing roughing, turbo crossover, high-vacuum pumping, bake-out response, and ion-pump operation.</figcaption>
+</figure>
 
 If the system allows a rate-of-rise test, isolate the chamber from active pumping only under instructor supervision and record how pressure changes with time. A fast linear rise may indicate a leak or large gas load. A decreasing slope can indicate outgassing that is gradually depleting. Do not isolate pumps or close valves unless the procedure explicitly permits it.
 
@@ -61,7 +64,7 @@ If the system allows a rate-of-rise test, isolate the chamber from active pumpin
 
 Plan the bake before applying heat. Identify temperature limits for viewports, feedthroughs, dispenser, magnets, adhesives, cables, and nearby optics. Place thermocouples where they measure relevant temperatures. Ramp slowly, hold, and cool slowly. Keep pumps running and log pressure throughout.
 
-Reference schedule (see pre-lab): ramp to 200&#176;C at &#8804;0.5&#176;C/min, soak at 200&#176;C for 72 hours, ramp down at &#8804;0.5&#176;C/min. Remove permanent magnets and any external power supply from the ion pump before starting the bake. The thermocouple must read as the hottest point in the assembly — if it is loose or misplaced, the controller can overheat and damage the chamber.
+Reference schedule (see the module background): ramp to 200&#176;C at &#8804;0.5&#176;C/min, soak at 200&#176;C for 72 hours, ramp down at &#8804;0.5&#176;C/min. Remove permanent magnets and any external power supply from the ion pump before starting the bake. The thermocouple must read as the hottest point in the assembly — if it is loose or misplaced, the controller can overheat and damage the chamber.
 
 During bake-out, pressure often rises as water and other molecules leave surfaces. That pressure rise is expected if pumps can handle the gas load. What matters is the pressure after cooling and continued pumping. A successful bake usually improves the final pressure and the rate at which the chamber recovers after small disturbances.
 

@@ -1,4 +1,31 @@
-# Pre-Lab - Beam-Shaping and Polarization Control
+# 6 - Beam-Shaping and Polarization Control
+
+This module builds the MOT optical system. Locked light from the previous modules is fed into the monolithic beam-launch rig, and the six beams that emerge are then shaped and characterized: waists, powers, balance, and circular polarization. The anti-Helmholtz coil configuration is verified at the same time.
+
+Compared with the earlier fiber module, this is less about getting light into a fiber and more about making sure light emerges from the launch system in the right geometry for atoms. Beam diameter, intensity, balance, overlap, polarization, and magnetic-field polarity all interact. The endpoint is a system that is optically ready to trap; the trapping itself is Module 7.
+
+## Learning Goals
+
+By the end of this section, students should be able to:
+
+* Couple locked light into the monolithic MOT beam-launch rig and verify the optical feed.
+* Calculate intensity and saturation parameter from beam power and waist.
+* Explain why MOT beams are expanded relative to small alignment beams.
+* Measure or estimate beam waists at the trapping region.
+* Produce circular polarization after the final optics and understand handedness relative to beam propagation.
+* Match circular polarization handedness to the anti-Helmholtz quadrupole-field polarity.
+* Verify the anti-Helmholtz coil configuration and record the polarity convention.
+* Identify practical integration risks: insufficient power, wrong fiber input, clipping, poor overlap, and unstable lock.
+
+## Reference Hardware
+
+Two pieces of reference hardware belong in this integration step. First, an **optical isolator** — physically installed after spectroscopy/locking and before the beam is sent onward — protects the locked laser from back-reflections that would otherwise destabilize it; a dual-stage isolator on the reference platform targets roughly 60 dB of isolation. Second, the **control-box signal chain** ties the optical and electronic halves of the system together: photodetector output feeds a bias-tee, which splits into a DC path (slow absorption/offset signal) and an AC path (through an RF amplifier, carrying the modulation sidebands used for the error signal), with the resulting modulation output routed back to the laser board.
+
+## Connection To The Monolithic Beam Launch
+
+In this apparatus, the MOT light is delivered through a monolithic optomechanical beam-launch rig. That changes the lab workflow. Students are not building six independent free-space beam paths from scratch. Instead, they are feeding a designed launch system and verifying that the incoming light has the correct power, mode, polarization preparation, and frequency state for the launch to work.
+
+The launch rig can simplify alignment, but it also makes upstream mistakes matter. Poor fiber coupling, wrong input polarization, insufficient power, bad lock state, or clipping before the launch may appear later as a MOT problem.
 
 ## Why Beam Waist Matters
 
@@ -14,7 +41,10 @@ where $$I_\text{sat}$$ is the saturation intensity for the transition. When $$s$
 
 For the rubidium-85 cycling transition (F=3 &#8594; F'=4) with &#963;&#8314; polarization, $$I_\text{sat} = 1.67\text{ mW/cm}^2$$ — use this as the reference value for the saturation-parameter calculation below. Note that only correctly circularly polarized light drives this force efficiently; if a beam has significant elliptical polarization, the *effective* intensity for cooling is lower than the measured power alone suggests.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-07-SATURATION-INTENSITY</code><span>Changing beam waist at fixed power changes intensity, saturation parameter, and approximate MOT capture behavior.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-07-saturation-intensity.png" alt="Changing beam waist at fixed power changes intensity, saturation parameter, and approximate MOT capture behavior" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Changing beam waist at fixed power changes intensity, saturation parameter, and approximate MOT capture behavior.</figcaption>
+</figure>
 
 For a Gaussian beam with power $$P$$ and 1/e^2 radius $$w$$, the peak intensity is
 
@@ -30,7 +60,10 @@ A Gaussian beam is described by its waist, divergence, and Rayleigh range. In th
 
 Beam-shaping optics, telescopes, and the monolithic launch geometry set the final beam size. Students should measure or estimate the waist rather than assume it from a lens label.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-07-BEAM-EXPANDER</code><span>Two-lens telescope changing Gaussian beam diameter and divergence, with waist location indicated.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-07-beam-expander.png" alt="Two-lens telescope changing Gaussian beam diameter and divergence, with waist location indicated" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Two-lens telescope changing Gaussian beam diameter and divergence, with waist location indicated.</figcaption>
+</figure>
 
 The Rayleigh range is
 
@@ -46,7 +79,10 @@ Circular polarization is required because the MOT force uses optical selection r
 
 Students should avoid saying "this is sigma plus" without also specifying the propagation direction and magnetic-field convention.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-07-CIRCULAR-POLARIZATION-HANDEDNESS</code><span>Electric-field vector rotating relative to propagation direction, showing why handedness must be defined beam by beam.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-07-circular-polarization-handedness.png" alt="Electric-field vector rotating relative to propagation direction, showing why handedness must be defined beam by beam" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Electric-field vector rotating relative to propagation direction, showing why handedness must be defined beam by beam.</figcaption>
+</figure>
 
 A practical circular-polarization check often uses a quarter-wave plate followed by a linear analyzer. If the beam is circular before the analyzer, rotating the analyzer should produce nearly constant transmitted power. Strong sinusoidal modulation indicates residual linear or elliptical polarization.
 
@@ -56,7 +92,10 @@ The anti-Helmholtz coils create a quadrupole magnetic field. Reversing the coil 
 
 This is one of the most important diagnostics in the course. A bright vapor fluorescence signal does not guarantee a trapping force. A real MOT should appear localized near the field zero and respond strongly to coil current, detuning, repump, and polarization.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-07-FIELD-POLARIZATION-MATCH</code><span>Correct and incorrect combinations of quadrupole field polarity and beam circular polarization, showing restoring versus anti-restoring force.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-07-field-polarization-match.png" alt="Correct and incorrect combinations of quadrupole field polarity and beam circular polarization, showing restoring versus anti-restoring force" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Correct and incorrect combinations of quadrupole field polarity and beam circular polarization, showing restoring versus anti-restoring force.</figcaption>
+</figure>
 
 The anti-Helmholtz field is approximately linear near the trap center:
 
@@ -72,10 +111,16 @@ The quadrupole coils themselves are wound, not purchased pre-made, and their spe
 
 Reference field-gradient target: **10&#8211;15 G/cm**, achieved with roughly 1 A through the reference coil geometry. A simple field-direction check before trusting any beam-polarity result: a compass held near the cell center should show field lines converging toward the coil planes from both sides in the anti-Helmholtz condition; uniform, parallel field lines indicate the coils are wired Helmholtz instead, and will not trap.
 
-## Pre-Lab Questions
+## Review Questions
 
 1. How does beam waist affect saturation parameter at fixed power?
 2. Why is a larger beam not always better?
 3. Why must circular polarization handedness be defined relative to propagation direction?
 4. What changes when anti-Helmholtz coil polarity is reversed?
-5. How would you distinguish a real MOT from diffuse vapor fluorescence?
+5. Why can beam power alone be a misleading measure of how well a beam will drive the cooling transition?
+
+## The Lab
+
+The endpoint is a fully characterized MOT optical system: light coupled into the launch rig, six beams with measured waists, powers, and saturation parameters, verified circular polarization, and a confirmed anti-Helmholtz coil configuration — together with a written prediction of the search ranges Module 7 will start from.
+
+**[Open the Lab &#8594;](lab.md)**

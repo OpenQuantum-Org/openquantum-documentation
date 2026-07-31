@@ -294,24 +294,6 @@ SPECS: dict[str, AnimationSpec] = {
         "Cold and hot clouds expand at different schematic rates after release.",
         ("cold", "hot", "release"),
     ),
-    "ANIM-08-BEC-COOLING-PATH": AnimationSpec(
-        "BEC cooling path",
-        "bec_path",
-        "Cooling path is conceptual, not a quantitative phase-space-density plot.",
-        ("vapor", "MOT", "trap", "evap", "BEC"),
-    ),
-    "ANIM-08-ATOM-ARRAYS": AnimationSpec(
-        "Atom arrays",
-        "atom_arrays",
-        "Tweezers are loaded from a MOT and rearranged into a defect-free grid.",
-        ("MOT", "tweezers", "rearrange", "blockade"),
-    ),
-    "ANIM-08-YB-FIFTH-FORCE": AnimationSpec(
-        "Yb isotope-shift nonlinearity",
-        "yb_fifth_force",
-        "King plot deviation is exaggerated for visibility and labeled as conceptual.",
-        ("expected line", "small deviation", "new-force test"),
-    ),
     "ANIM-08-TIMING-SEQUENCE": AnimationSpec(
         "Timing sequence",
         "timing_sequence",
@@ -1203,43 +1185,6 @@ class CurriculumAnimation(Scene):
         self.caption("cold cloud", LEFT * 2.2 + DOWN * 1.4, 18, CRIMSON)
         self.caption("hot cloud", RIGHT * 2.2 + DOWN * 1.4, 18, ORANGE)
         self.caption("release: expansion rate measures temperature", DOWN * 3.0, 18)
-
-    def template_bec_path(self) -> None:
-        pts = [LEFT * 5.3 + UP * 2.0, LEFT * 3.1 + UP * 0.8, LEFT * 0.8 + DOWN * 0.25, RIGHT * 1.9 + DOWN * 1.35, RIGHT * 4.8 + DOWN * 2.05]
-        labs = ["vapor", "MOT", "trap", "evap", "BEC"]
-        self.add(curve_from_points(pts, ORANGE, 4))
-        for p, lab in zip(pts, labs):
-            self.add(Dot(p, radius=0.11, color=CRIMSON if lab == "BEC" else NUTMEG))
-            self.caption(lab, p + UP * 0.42, 18)
-        self.caption("cooler and denser toward quantum degeneracy", DOWN * 3.05, 18)
-
-    def template_atom_arrays(self) -> None:
-        rng = np.random.default_rng(9)
-        atoms = VGroup()
-        starts = [np.array([rng.uniform(-3.5, 0.5), rng.uniform(-1.8, 1.8), 0]) for _ in range(16)]
-        targets = [RIGHT * 2.5 + np.array([(i % 4 - 1.5) * 0.55, (i // 4 - 1.5) * 0.55, 0]) for i in range(16)]
-        for s, t in zip(starts, targets):
-            a = Dot(s, radius=0.075, color=NUTMEG)
-            a.add_updater(lambda m, s=s, t=t: m.move_to(s * (1 - self.phase.get_value()) + t * self.phase.get_value()))
-            atoms.add(a)
-        for t in targets:
-            self.add(Circle(radius=0.16, color=CRIMSON).move_to(t).set_stroke(width=1.5, opacity=0.45))
-        self.add(atoms)
-        self.add(Circle(radius=0.6, color=ORANGE).move_to(RIGHT * 2.5).set_stroke(width=2, opacity=0.35))
-        self.caption("MOT loads tweezers; atoms rearrange into an array", DOWN * 3.0, 18)
-        self.caption("Rydberg blockade radius", RIGHT * 4.6 + UP * 0.95, 16, ORANGE)
-
-    def template_yb_fifth_force(self) -> None:
-        self.axes("isotope shift 1", "isotope shift 2")
-        origin = LEFT * 4.8 + DOWN * 2.45
-        self.add(Line(origin + RIGHT * 0.7 + UP * 0.5, origin + RIGHT * 8.7 + UP * 4.1, color=NUTMEG).set_stroke(width=3))
-        for i in range(6):
-            x = 1.0 + i * 1.35
-            y = 0.55 + i * 0.62 + (0.18 if i == 4 else 0)
-            color = ORANGE if i == 4 else TEXT
-            self.add(Dot(origin + RIGHT * x + UP * y, radius=0.08, color=color))
-        self.caption("expected linear King plot", RIGHT * 2.2 + UP * 2.6, 18, NUTMEG)
-        self.caption("small nonlinearity", RIGHT * 1.8 + UP * 1.0, 18, ORANGE)
 
     def template_timing_sequence(self) -> None:
         labels = ["MOT load", "shutter", "release", "image", "camera"]

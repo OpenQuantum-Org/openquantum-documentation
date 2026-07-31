@@ -28,7 +28,7 @@ An atom's chemistry — and, more importantly for this course, its optical spect
 
 ### Quantized Energy Levels
 
-An isolated atom has a set of allowed internal energy states. When an atom absorbs a photon, the photon energy must match the difference between two allowed states:
+An atom can only absorb a photon if the photon's energy exactly matches the gap between two of the atom's allowed internal energy states. When that happens, an electron jumps from the lower state to the higher one — an excited state simply means one of the atom's electrons is sitting in a higher-energy orbital than it would occupy in the ground configuration. The same gap sets the energy of the photon released if the electron falls back down:
 
 $$
 E_e - E_g = h \nu
@@ -38,13 +38,19 @@ where $$E_g$$ and $$E_e$$ are the ground and excited state energies, $$h$$ is Pl
 
 ### Quantum Numbers
 
-The valence electron's quantum state, and therefore the atom's full level structure, is built up from a stack of quantum numbers — and each one is restricted to a specific set of allowed values, not a free choice:
+An atom's quantum state — and therefore its full level structure — can be described by a set of quantum numbers, where each one is restricted to a specific set of allowed values, not a free choice:
 
-* $$n$$, the principal quantum number: $$n = 1, 2, 3, ...$$. Sets the electron's shell and roughly its energy and orbital size.
-* $$l$$, the orbital angular momentum quantum number: restricted to $$l = 0, 1, ..., n-1$$, labeled by letters $$s, p, d, f, ...$$ for $$l = 0, 1, 2, 3, ...$$. Its projection $$m_l$$ can be any integer from $$-l$$ to $$+l$$.
-* $$s = 1/2$$, the electron's intrinsic spin — fixed for every electron, not a variable — with projection $$m_s = \pm 1/2$$ only.
-* Orbital and spin angular momentum combine into the electron's total angular momentum, $$j = l \pm 1/2$$ — the origin of fine structure.
-* The nucleus itself carries nuclear spin $$I$$, fixed by the isotope (for rubidium-85, $$I = 5/2$$), which couples to $$j$$ to give the atom's total angular momentum $$F$$, ranging over $$|j-I|, ..., j+I$$ in integer steps — the origin of hyperfine structure. Each $$F$$ level splits further into $$2F+1$$ magnetic sublevels $$m_F = -F, ..., +F$$.
+| Symbol | Name | Allowed values |
+| --- | --- | --- |
+| $$n$$ | Principal quantum number | $$n = 1, 2, 3, ...$$ — sets the electron's shell, roughly its energy and orbital size |
+| $$l$$ | Orbital angular momentum | $$l = 0, 1, ..., n-1$$, labeled by letters $$s, p, d, f, ...$$ |
+| $$m_l$$ | Orbital projection | $$m_l = -l, ..., +l$$ |
+| $$s$$ | Electron spin | $$1/2$$ — fixed for every electron, not a variable |
+| $$m_s$$ | Spin projection | $$m_s = \pm 1/2$$ |
+| $$j$$ | Total electronic angular momentum ($$l + s$$) | $$j = l \pm 1/2$$ — the origin of fine structure |
+| $$I$$ | Nuclear spin | fixed by the isotope (rubidium-85: $$I = 5/2$$) |
+| $$F$$ | Total atomic angular momentum ($$j + I$$) | $$F = \lvert j-I\rvert, ..., j+I$$ in integer steps — the origin of hyperfine structure |
+| $$m_F$$ | Magnetic sublevel | $$m_F = -F, ..., +F$$ ($$2F+1$$ sublevels per $$F$$ level) |
 
 The $$j=l\pm1/2$$ split is why rubidium has two D lines. Absorbing a photon promotes the valence electron from the $$l=0$$ ground orbital to an $$l=1$$ excited orbital ($$\Delta l = \pm1$$ for a single photon). Now orbiting, the electron generates its own magnetic field, which its spin then interacts with (spin-orbit coupling) — splitting the excited state into $$5P_{1/2}$$ and $$5P_{3/2}$$. Each is a separate line: **D1** ($$5S_{1/2}\to5P_{1/2}$$, 795 nm) and **D2** ($$5S_{1/2}\to5P_{3/2}$$, 780 nm). This course uses D2 exclusively — the $$F'=1..4$$ manifolds below belong to $$5P_{3/2}$$, not $$5P_{1/2}$$.
 

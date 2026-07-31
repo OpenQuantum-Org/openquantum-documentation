@@ -10,12 +10,6 @@ The scenes are compact teaching diagrams. They intentionally simplify apparatus 
 * Files: `anim-00-atomic-physics-timeline.webm`, `anim-00-atomic-physics-timeline.mp4`, `anim-00-atomic-physics-timeline.png`
 * Assumption: A compressed historical timeline highlighting only the landmarks needed for the curriculum.
 
-## ANIM-00-SCATTERING-RATE
-
-* Scene: `Anim00ScatteringRate`
-* Files: `anim-00-scattering-rate.webm`, `anim-00-scattering-rate.mp4`, `anim-00-scattering-rate.png`
-* Assumption: Uses the standard two-level Lorentzian saturation shape, shown qualitatively.
-
 ## ANIM-00-DOPPLER-COOLING
 
 * Scene: `Anim00DopplerCooling`
@@ -273,24 +267,6 @@ The scenes are compact teaching diagrams. They intentionally simplify apparatus 
 * Scene: `Anim08TimeOfFlight`
 * Files: `anim-08-time-of-flight.webm`, `anim-08-time-of-flight.mp4`, `anim-08-time-of-flight.png`
 * Assumption: Cold and hot clouds expand at different schematic rates after release.
-
-## ANIM-08-BEC-COOLING-PATH
-
-* Scene: `Anim08BecCoolingPath`
-* Files: `anim-08-bec-cooling-path.webm`, `anim-08-bec-cooling-path.mp4`, `anim-08-bec-cooling-path.png`
-* Assumption: Cooling path is conceptual, not a quantitative phase-space-density plot.
-
-## ANIM-08-ATOM-ARRAYS
-
-* Scene: `Anim08AtomArrays`
-* Files: `anim-08-atom-arrays.webm`, `anim-08-atom-arrays.mp4`, `anim-08-atom-arrays.png`
-* Assumption: Tweezers are loaded from a MOT and rearranged into a defect-free grid.
-
-## ANIM-08-YB-FIFTH-FORCE
-
-* Scene: `Anim08YbFifthForce`
-* Files: `anim-08-yb-fifth-force.webm`, `anim-08-yb-fifth-force.mp4`, `anim-08-yb-fifth-force.png`
-* Assumption: King plot deviation is exaggerated for visibility and labeled as conceptual.
 
 ## ANIM-08-TIMING-SEQUENCE
 

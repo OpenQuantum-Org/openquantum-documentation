@@ -24,7 +24,7 @@ Couple the locked laser into a polarization-maintaining fiber, align the input p
 
 ### Reference Hardware and Targets
 
-The OpenQuantum reference platform's fiber coupler uses a two-lens pair (CM230 near the diode, CM240 near the fiber port — see the pre-lab's "Reference Optics" section for why two different focal lengths are used) feeding a 1&#215;3 fiber splitter. Reference coupling-efficiency targets: **~53.2% expected, &#8805;40% minimum acceptable**. Downstream, each of the three MOT beam arms needs **&#8805;3 mW after splitter losses** for a working MOT — use these as sanity checks on whether a given coupling result is workable, not just "better than before." The PM fiber connector's key must align to the polarization of the light entering it (vertical, in the reference build, matching the spectroscopy path) — a correct-looking mechanical connection with the key rotated 90&#176; off will still couple power while failing to maintain polarization.
+The OpenQuantum reference platform's fiber coupler uses a two-lens pair (CM230 near the diode, CM240 near the fiber port — see the "Reference Optics" section of the module background for why two different focal lengths are used) feeding a 1&#215;3 fiber splitter. Reference coupling-efficiency targets: **~53.2% expected, &#8805;40% minimum acceptable**. Downstream, each of the three MOT beam arms needs **&#8805;3 mW after splitter losses** for a working MOT — use these as sanity checks on whether a given coupling result is workable, not just "better than before." The PM fiber connector's key must align to the polarization of the light entering it (vertical, in the reference build, matching the spectroscopy path) — a correct-looking mechanical connection with the key rotated 90&#176; off will still couple power while failing to maintain polarization.
 
 ## Procedure
 
@@ -46,15 +46,20 @@ Set the detector or power meter at the fiber output. Start with low power. Adjus
 
 ### 4. Optimize Coupling
 
-Optimize angle and position iteratively. A common workflow is:
+Optimize by **walking the beam** between the two steering mirrors — see the module background for why adjusting one knob at a time stalls short of the peak. The procedure:
 
-1. Adjust horizontal and vertical steering for a local maximum.
-2. Adjust coupler translation for a local maximum.
-3. Revisit steering.
-4. Check that the input beam is still centered and not clipped.
-5. Repeat with smaller steps.
+1. Peak the coupled power using the second mirror alone, and note the value.
+2. Turn one axis of the first mirror slightly. The power drops.
+3. Recover the peak using the same axis of the second mirror.
+4. If the new peak is higher than the old one, keep walking that way; if lower, reverse direction.
+5. When that axis stops improving, switch to the other axis, and shrink the step size as you converge.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-04-HILL-CLIMB-COUPLING</code><span>Coupled power as a two-dimensional peak, with mirror and coupler adjustments climbing toward maximum transmission.</span></div>
+Check periodically that the beam is still centred on the coupling lens and not clipping. If the power plateaus well below target, stop walking and revisit collimation and waist position rather than turning the same knobs harder.
+
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-04-hill-climb-coupling.png" alt="Coupled power as a two-dimensional peak, with mirror and coupler adjustments climbing toward maximum transmission" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Coupled power as a two-dimensional peak, with mirror and coupler adjustments climbing toward maximum transmission.</figcaption>
+</figure>
 
 ### 5. Align To The PM Fiber Axis
 

@@ -439,36 +439,6 @@
     "webm": "/docs-assets/animations/anim-08-time-of-flight.webm",
     "thumbnail": "/docs-assets/animations/anim-08-time-of-flight.png"
   },
-  "ANIM-08-BEC-COOLING-PATH": {
-    "scene": "Anim08BecCoolingPath",
-    "slug": "anim-08-bec-cooling-path",
-    "title": "BEC cooling path",
-    "template": "bec_path",
-    "note": "Cooling path is conceptual, not a quantitative phase-space-density plot.",
-    "mp4": "/docs-assets/animations/anim-08-bec-cooling-path.mp4",
-    "webm": "/docs-assets/animations/anim-08-bec-cooling-path.webm",
-    "thumbnail": "/docs-assets/animations/anim-08-bec-cooling-path.png"
-  },
-  "ANIM-08-ATOM-ARRAYS": {
-    "scene": "Anim08AtomArrays",
-    "slug": "anim-08-atom-arrays",
-    "title": "Atom arrays",
-    "template": "atom_arrays",
-    "note": "Tweezers are loaded from a MOT and rearranged into a defect-free grid.",
-    "mp4": "/docs-assets/animations/anim-08-atom-arrays.mp4",
-    "webm": "/docs-assets/animations/anim-08-atom-arrays.webm",
-    "thumbnail": "/docs-assets/animations/anim-08-atom-arrays.png"
-  },
-  "ANIM-08-YB-FIFTH-FORCE": {
-    "scene": "Anim08YbFifthForce",
-    "slug": "anim-08-yb-fifth-force",
-    "title": "Yb isotope-shift nonlinearity",
-    "template": "yb_fifth_force",
-    "note": "King plot deviation is exaggerated for visibility and labeled as conceptual.",
-    "mp4": "/docs-assets/animations/anim-08-yb-fifth-force.mp4",
-    "webm": "/docs-assets/animations/anim-08-yb-fifth-force.webm",
-    "thumbnail": "/docs-assets/animations/anim-08-yb-fifth-force.png"
-  },
   "ANIM-08-TIMING-SEQUENCE": {
     "scene": "Anim08TimingSequence",
     "slug": "anim-08-timing-sequence",

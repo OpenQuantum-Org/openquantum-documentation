@@ -23,7 +23,7 @@ Generate a frequency-modulated absorption signal, demodulate it to produce a zer
 
 ### Reference Hardware
 
-On the OpenQuantum reference platform, this loop runs on a RedPitaya FPGA via the Linien locking software, and locks a microwave-generated sideband to the F=2 &#8594; F'=3 repump feature rather than the carrier directly (see the pre-lab's "Reference Implementation" section). Reference operating parameters, as a starting point rather than a fixed prescription: modulation frequency 3 MHz, modulation amplitude 0.6 Vpp, sweep speed 59 Hz, 1st-order filter 18000 Hz, 2nd-order filter 9000 Hz. Starting PID gains: P = 900, I = 30, D = 0 (a Ziegler&#8211;Nichols starting point, per Step 5 below) — tune from there using the loop's own noise-analysis tool.
+On the OpenQuantum reference platform, this loop runs on a RedPitaya FPGA via the Linien locking software, and locks a microwave-generated sideband to the F=2 &#8594; F'=3 repump feature rather than the carrier directly (see the "Reference Implementation" section of the module background). Reference operating parameters, as a starting point rather than a fixed prescription: modulation frequency 3 MHz, modulation amplitude 0.6 Vpp, sweep speed 59 Hz, 1st-order filter 18000 Hz, 2nd-order filter 9000 Hz. Starting PID gains: P = 900, I = 30, D = 0 (a Ziegler&#8211;Nichols starting point, per Step 5 below) — tune from there using the loop's own noise-analysis tool.
 
 ## Procedure
 
@@ -43,7 +43,10 @@ If a frequency scale was estimated in Module 2, compare the modulation-induced f
 
 Send the detector signal and reference into the lock-in. Adjust the time constant or low-pass filter so that the demodulated output is smooth but still responds during a scan. Tune the demodulation phase to maximize a clean dispersive shape around the chosen feature.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-03-PHASE-ROTATION</code><span>In-phase and quadrature signals rotating as demodulation phase changes, with the useful error slope highlighted.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-03-phase-rotation.png" alt="In-phase and quadrature signals rotating as demodulation phase changes, with the useful error slope highlighted" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>In-phase and quadrature signals rotating as demodulation phase changes, with the useful error slope highlighted.</figcaption>
+</figure>
 
 Record both in-phase and quadrature outputs if possible. A strong quadrature component can indicate phase error, residual amplitude modulation, or a delay in the detection chain. The selected phase should produce a steep zero crossing and minimal offset drift near the desired lock point.
 

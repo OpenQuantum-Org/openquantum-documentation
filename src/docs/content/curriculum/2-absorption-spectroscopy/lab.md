@@ -13,18 +13,38 @@ Build and observe rubidium saturated absorption spectroscopy. Students should se
 
 ## Apparatus
 
-* Tunable ECL from Module 1
+* Tunable DBR laser from Module 1
+* Optical isolator
 * Rubidium vapor cell and mount
 * Mirrors, irises, beam splitter or pickoff optics
 * Retro-reflection mirror for double-pass geometry
-* Half-wave plate and polarizing optics if used for pump-probe power control
+* Half-wave plate, polarizing beam splitter, and quarter-wave plate
 * Switchable-gain photodetector
 * Oscilloscope or data-acquisition device
 * Function generator or laser scan control, depending on hardware
 
-### Reference Hardware
+## Optical Setup
 
-The OpenQuantum reference platform uses this light path: **half-wave plate &#8594; polarizing beam splitter &#8594; quarter-wave plate &#8594; rubidium vapor cell &#8594; counter-propagating mirror &#8594; quarter-wave plate &#8594; photodetector**. The half-wave plate before the beam splitter sets the pump/probe power split — rotate for maximum power on the main beam path, then back off a few degrees until roughly 1 mW reaches the spectroscopy arm. Start the photodetector gain at its minimum setting; a railed (saturated) signal near the top of its range is a common early failure mode, not an alignment problem.
+The OpenQuantum reference platform uses the light path below: **laser &#8594; isolator &#8594; half-wave plate &#8594; polarizing beam splitter &#8594; quarter-wave plate &#8594; rubidium vapour cell &#8594; retro-reflecting mirror**, with the return beam picked off by the beam splitter and sent to the photodetector.
+
+<figure class="animation-figure">
+<img src="/docs-assets/images/sas-optical-setup.svg" alt="Saturated absorption spectroscopy optical setup: laser, optical isolator, half-wave plate, polarizing beam splitter, quarter-wave plate, rubidium vapour cell, retro-reflecting mirror, and photodetector on the beam splitter reflection port" style="width:100%;display:block;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>The saturated absorption beam path. The forward and retro-reflected passes overlap inside the cell to create the counter-propagating pump and probe.</figcaption>
+</figure>
+
+### What Each Component Does
+
+**Optical isolator — a one-way valve for light.** It transmits the forward beam with low loss and strongly attenuates anything travelling backward. This is not optional here: the retro-reflecting mirror at the end of the beam path sends light straight back along the input axis, aimed directly at the laser. Light fed back into a diode laser competes with the diode's own internal feedback (the DBR grating from Module 1), and the result is mode hops, broadened linewidth, or an output that will not sit still. The isolator makes the retro-reflection geometry safe to use.
+
+**Half-wave plate (HWP) — rotates linear polarization.** Light entering at an angle $$\theta$$ to the waveplate's fast axis leaves with its polarization rotated by $$2\theta$$. On its own that is not very useful; paired with the beam splitter that follows it, it becomes a continuously variable power splitter. Rotating the HWP changes how the beam's polarization projects onto the splitter's axes, and therefore how much power continues into the spectroscopy arm — power control with no change to the laser current, and no moving of any beam.
+
+**Polarizing beam splitter (PBS) — sorts light by polarization.** It transmits one linear polarization and reflects the orthogonal one. It does two separate jobs in this setup. With the HWP before it, it sets the pump/probe power split. More importantly, it is the mechanism that separates the returning beam from the outgoing one, so the return can be delivered to the detector rather than continuing back toward the laser.
+
+**Quarter-wave plate (QWP) — converts linear to circular polarization,** for light entering at 45° to its fast axis. The reason it sits between the PBS and the cell is a double-pass trick: the beam passes through it on the way out *and again* on the way back from the mirror, and two passes through a quarter-wave plate add up to one pass through a half-wave plate. The returning beam's linear polarization is therefore rotated by 90° relative to the outgoing beam. It arrives at the PBS orthogonal to what the PBS transmits, so the PBS reflects it — cleanly steering the return beam down to the photodetector.
+
+### Setting It Up
+
+Set the half-wave plate before the beam splitter to control the power split: rotate for maximum power on the main beam path, then back off a few degrees until roughly 1 mW reaches the spectroscopy arm. Start the photodetector gain at its minimum setting; a railed (saturated) signal near the top of its range is a common early failure mode, not an alignment problem.
 
 ## Procedure
 
@@ -46,7 +66,10 @@ Create the pump beam using the course hardware geometry. In a double-pass setup,
 
 Use two irises or alignment targets to make the return beam overlap the forward beam over distance, not just at one point. Beam overlap inside the cell is the core alignment requirement.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-02-DOUBLE-PASS-ALIGNMENT</code><span>Forward and retro-reflected beams through a vapor cell, showing good and bad overlap over the cell length.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-02-double-pass-alignment.png" alt="Forward and retro-reflected beams through a vapor cell, showing good and bad overlap over the cell length" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Forward and retro-reflected beams through a vapor cell, showing good and bad overlap over the cell length.</figcaption>
+</figure>
 
 If the setup uses a polarizing beam splitter or waveplate to separate pump and probe paths, record the polarization settings. If it uses a simple retro-reflection, record how the detector samples the probe and how unwanted reflected light is prevented from reaching the laser or detector.
 
@@ -66,7 +89,10 @@ Optimize one variable at a time. First recover broad absorption with the pump bl
 
 Save a trace with visible Doppler envelope and Doppler-free features. Label the scan direction, detector gain, approximate laser settings, pump condition, and any known transitions. If possible, record a comparison trace with the pump blocked so the saturated absorption features disappear.
 
-<div class="animation-placeholder"><strong>Animation placeholder</strong><code>ANIM-02-SIGNAL-BUILDUP</code><span>Broad absorption trace with narrow saturated absorption peaks appearing when the pump beam is enabled.</span></div>
+<figure class="animation-figure">
+<img src="/docs-assets/animations/anim-02-signal-buildup.png" alt="Broad absorption trace with narrow saturated absorption peaks appearing when the pump beam is enabled" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
+<figcaption>Broad absorption trace with narrow saturated absorption peaks appearing when the pump beam is enabled.</figcaption>
+</figure>
 
 ### 6. Estimate A Frequency Scale
 

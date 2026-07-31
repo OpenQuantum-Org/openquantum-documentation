@@ -33,7 +33,7 @@ Each institution should adapt this section to its own rules and approvals.
 
 ## Course Structure
 
-The curriculum is organized around one background reading unit and eight lab modules. Each module has a **Pre-Lab** page for conceptual preparation and a **Lab** page for experimental work.
+The curriculum is organized around one background reading unit and eight lab modules. Each module page carries the conceptual background and a set of review questions, with a **Lab** sub-page for the experimental work.
 
 | Unit | Topic | Primary outcome |
 | --- | --- | --- |
@@ -43,17 +43,17 @@ The curriculum is organized around one background reading unit and eight lab mod
 | 3 | FM Spectroscopy and Laser Locking | Generate an error signal and close a frequency lock |
 | 4 | Fiber Coupling and Polarization Control | Couple light into single-mode fiber and prepare defined polarization states |
 | 5 | Vacuum Chambers and UHV | Clean, assemble, bake, and pump a vacuum chamber |
-| 6 | Magneto-Optical Trapping | Combine red-detuned light and anti-Helmholtz fields to trap atoms |
-| 7 | Beam-Shaping and Polarization Control | Prepare the MOT beam geometry, waists, powers, and handedness |
+| 6 | Beam-Shaping and Polarization Control | Feed the beam-launch rig and prepare MOT beam geometry, waists, powers, and handedness |
+| 7 | Magneto-Optical Trapping | Combine red-detuned light and anti-Helmholtz fields to trap atoms |
 | 8 | Trapped Atom Experiments | Image the cloud and estimate temperature, atom number, and lifetime |
 
 ## Suggested Cadence
 
-A compact offering can run as eight long lab meetings plus pre-lab preparation. A semester offering can split each module into a discussion session, a supervised build session, and a checkout/debrief session.
+A compact offering can run as eight long lab meetings plus preparatory reading. A semester offering can split each module into a discussion session, a supervised build session, and a checkout/debrief session.
 
 For each module, instructors should assign:
 
-1. Pre-lab reading and concept questions.
+1. The module background reading and its review questions.
 2. A safety checkpoint before energized or open-beam work.
 3. A lab notebook entry with alignment sketches, instrument settings, raw data, and failure notes.
 4. A short checkout conversation before students move to the next module.
@@ -62,7 +62,7 @@ For each module, instructors should assign:
 
 TBD grading can be replaced by pass/fail competencies:
 
-* **Preparation:** students complete pre-lab questions and can explain the operating principle.
+* **Preparation:** students complete the review questions and can explain the operating principle.
 * **Execution:** students follow safe procedures and keep a useful lab notebook.
 * **Debugging:** students can identify likely causes of a failed signal or unstable subsystem.
 * **Communication:** students produce a final schematic, data plot, or operating checklist for the module.
