@@ -12,7 +12,7 @@ description: >-
 This course sits inside the broader field of AMO physics:
 
 * **A — Atomic:** the structure and dynamics of individual atoms — energy levels, quantum numbers, transitions. Most of this course is built on this pillar.
-* **M — Molecular:** how atoms bond and interact in molecules (molecular spectroscopy, cold chemistry). The third pillar of AMO physics, included here for context — this course does not cover molecular physics.
+* **M — Molecular:** how atoms bond and interact in molecules. The third pillar of AMO physics, included here for context, but this course does not cover it.
 * **O — Optical:** how light generates, probes, and controls atomic states — lasers, spectroscopy, feedback control. The other pillar this course is built on.
 
 ## 1. Electron-Photon Interaction
@@ -24,11 +24,11 @@ This course sits inside the broader field of AMO physics:
 <figcaption>The alkali metals (group 1) each have exactly one valence electron outside a closed-shell core — this is why rubidium's optical spectrum is tractable enough to build a teaching MOT around.</figcaption>
 </figure>
 
-An atom's chemistry — and, more importantly for this course, its optical spectrum — is set almost entirely by its valence electrons: the outermost, least-tightly-bound electrons in an incomplete shell. Rubidium sits in group 1 of the periodic table, the alkali metals: its electron configuration is [Kr] 5s¹, a closed, spherically symmetric core plus one lone valence electron. That single valence electron is why rubidium behaves, to a very good first approximation, like a scaled-up hydrogen atom: one electron, one dominant transition, a comparatively simple optical spectrum. This is precisely why alkali atoms — rubidium, cesium, sodium, potassium — are the workhorses of laser cooling: the physics is close enough to the textbook one-electron atom to be tractable, while still being a real, coolable, trappable atom.
+An atom's behaviour and chemistry is largely a function of its valence electrons: the outermost, least-tightly-bound electrons. Rubidium, the atom of interest in this course, sits in group 1 of the periodic table, the alkali metals. That single valence electron is why rubidium has a simple optical spectrum and behaves, to a very good first approximation, like a scaled-up hydrogen atom. This is precisely why alkali atoms are the workhorses of laser cooling: their physics is close enough to the textbook one-electron atom to be tractable, while still being a real, coolable, trappable atom.
 
 ### Quantized Energy Levels
 
-An atom can only absorb a photon if the photon's energy exactly matches the gap between two of the atom's allowed internal energy states. When that happens, an electron jumps from the lower state to the higher one — an excited state simply means one of the atom's electrons is sitting in a higher-energy orbital than it would occupy in the ground configuration. The same gap sets the energy of the photon released if the electron falls back down:
+An atom can only absorb a photon if the photon's energy exactly matches the gap between two of the atom's allowed internal energy states. When that happens, an electron from the valence shell jumps from the lower energy state to the higher energy one. This effect is temporary as the photon is re-released with the same energy when the electron falls back to the ground state:
 
 $$
 E_e - E_g = h \nu
@@ -38,7 +38,7 @@ where $$E_g$$ and $$E_e$$ are the ground and excited state energies, $$h$$ is Pl
 
 ### Quantum Numbers
 
-An atom's quantum state — and therefore its full level structure — can be described by a set of quantum numbers, where each one is restricted to a specific set of allowed values, not a free choice:
+An atom's state can be described by a set of quantum numbers. These each have a specific set of allowed values:
 
 | Symbol | Name | Allowed values |
 | --- | --- | --- |
@@ -52,14 +52,28 @@ An atom's quantum state — and therefore its full level structure — can be de
 | $$F$$ | Total atomic angular momentum ($$j + I$$) | $$F = \lvert j-I\rvert, ..., j+I$$ in integer steps — the origin of hyperfine structure |
 | $$m_F$$ | Magnetic sublevel | $$m_F = -F, ..., +F$$ ($$2F+1$$ sublevels per $$F$$ level) |
 
-The $$j=l\pm1/2$$ split is why rubidium has two D lines. Absorbing a photon promotes the valence electron from the $$l=0$$ ground orbital to an $$l=1$$ excited orbital ($$\Delta l = \pm1$$ for a single photon). Now orbiting, the electron generates its own magnetic field, which its spin then interacts with (spin-orbit coupling) — splitting the excited state into $$5P_{1/2}$$ and $$5P_{3/2}$$. Each is a separate line: **D1** ($$5S_{1/2}\to5P_{1/2}$$, 795 nm) and **D2** ($$5S_{1/2}\to5P_{3/2}$$, 780 nm). This course uses D2 exclusively — the $$F'=1..4$$ manifolds below belong to $$5P_{3/2}$$, not $$5P_{1/2}$$.
+The $$j=l\pm1/2$$ split is why rubidium has two D lines. Absorbing a photon promotes the valence electron from the $$l=0$$ ground orbital to an $$l=1$$ excited orbital ($$\Delta l = \pm1$$ for a single photon). If the photon was 795nm it will go into $$5P_{1/2}$$ excited state, vs 780nm photon $$5P_{3/2}$$. This course uses D2 exclusively — the $$F'=1..4$$ manifolds below belong to $$5P_{3/2}$$, not $$5P_{1/2}$$.
 
-Applying this to rubidium-85 directly: the ground state ($$5^2S_{1/2}$$, $$j=1/2$$) combined with $$I=5/2$$ gives $$F$$ ranging from $$|1/2-5/2|=2$$ to $$1/2+5/2=3$$ — exactly two allowed values. That is why the ground state splits into **two** hyperfine manifolds, $$F=2$$ and $$F=3$$, several gigahertz apart, rather than one. The excited state ($$5^2P_{3/2}$$, $$j=3/2$$) combined with the same $$I=5/2$$ gives four manifolds, $$F'=1,2,3,4$$ (the prime marks the excited state). A transition label like "F=3 &#8594; F'=4" simply names which ground manifold and which excited manifold a given laser addresses — it is the cycling transition this course locks to. "F=2 &#8594; F'=3" is the repump transition, addressing the *other* ground manifold.
+Applying this to rubidium-85 directly: the ground state ($$5^2S_{1/2}$$, $$j=1/2$$) combined with $$I=5/2$$ gives $$F$$ ranging from $$|1/2-5/2|=2$$ to $$1/2+5/2=3$$ — exactly two allowed values. That is why the ground state splits into **two** hyperfine manifolds, $$F=2$$ and $$F=3$$, several gigahertz apart, rather than one. The excited state ($$5^2P_{3/2}$$, $$j=3/2$$) combined with the same $$I=5/2$$ gives four manifolds, $$F'=1,2,3,4$$ (the prime marks the excited state). A transition label like "F=3 &#8594; F'=4" simply names which ground manifold and which excited manifold a given laser addresses — it is the cycling transition "cooling". Sometimes electrons can fall into other ground state: ethis course locks to. "F=2 &#8594; F'=3">  is the repump transition, addressing the *other* ground manifold.
 
 <figure class="animation-figure">
 <img src="/docs-assets/images/rb85-hyperfine-structure.png" alt="Rubidium-85 D2 hyperfine structure diagram showing the 5S1/2 ground state split into F=2 and F=3 manifolds and the 5P3/2 excited state split into F'=1 through F'=4 manifolds, with transition frequencies labeled" style="width:100%;display:block;border:1px solid var(--docs-line);border-radius:8px;background:#FFFAF3;"/>
 <figcaption>The rubidium-85 D2 hyperfine structure (Daniel Steck, rubidium-85 alkali data): two ground manifolds (F=2, F=3) from I=5/2 coupling to J=1/2, and four excited manifolds (F'=1 through F'=4) from I=5/2 coupling to J=3/2. "F=3 &#8594; F'=4" is the cycling transition; "F=2 &#8594; F'=3" is the repump transition.</figcaption>
 </figure>
+
+## Why Atoms Fall Into the Dark State
+
+   1. The Target: The cooling laser drives the $F=3 \rightarrow F'=4$ transition.
+   2. The Mistake: Due to off-resonant excitation, the laser occasionally pushes an atom into the nearby $F'=3$ state instead.
+   3. The Leakage: From $F'=3$, quantum selection rules allow the atom to decay into the $F=2$ ground state.
+   4. The Dark State: The $F=2$ state sits 3 GHz away. The cooling laser cannot reach it. The atom stops scattering photons and drops out of the cooling cycle.
+
+------------------------------
+## Why a Repump Laser is Needed
+
+   1. The Problem: Atoms leak into $F=2$ every ~1,000 cycles, emptying the trap within milliseconds.
+   2. The Fix: A repump laser is tuned specifically to the $F=2 \rightarrow F'=3$ transition.
+   3. The Return: It excites the lost atoms out of the dark state. From $F'=3$, they decay back into the $F=3$ cooling state to rejoin the process.
 
 ## 2. Momentum Transfer and Radiation Pressure
 
@@ -84,9 +98,7 @@ This force is small for one photon, but enormous on atomic scales when repeated 
 
 ## 3. Doppler Cooling
 
-Atoms in a room-temperature vapor move quickly. If an atom moves toward a laser beam, the light is Doppler shifted upward in the atom's frame. If it moves away, the light is shifted downward. With two counter-propagating red-detuned beams, an atom moving in either direction sees the beam opposing its motion shifted closer to resonance. It scatters more photons from the opposing beam and slows down.
-
-This velocity-dependent force is called optical molasses. It damps motion, but by itself it does not confine atoms to one place. A molasses can cool atoms, but it does not create a restoring force that pushes them back toward the center.
+Atoms in a room-temperature vapor move quickly. If an atom moves toward a laser beam, the light experienced by the atom has a higher freqency. This is reffered to as a Doppler shift. If it moves away, the light is shifted downward. This phenomena can be used to apply force on atoms. This velocity-dependent force is called optical molasses. It damps motion, but by itself it does not confine atoms to one place. A molasses can cool atoms, but it does not create a restoring force that pushes them back toward the center.
 
 <figure class="animation-figure">
 <img src="/docs-assets/animations/anim-00-doppler-cooling.png" alt="Optical molasses: an atom between two red-detuned counter-propagating beams, with the beam opposing its motion shifted closer to resonance and scattering more strongly" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
@@ -95,43 +107,7 @@ This velocity-dependent force is called optical molasses. It damps motion, but b
 
 ## 4. Molasses to a Trap
 
-Optical molasses cools atoms by damping their velocity, but nothing yet pushes a drifting atom back toward the center. A magneto-optical trap adds two more ingredients on top of Doppler cooling: a magnetic-field gradient and circularly polarized light.
-
-Anti-Helmholtz coils — two coils carrying current in opposite senses — create a quadrupole magnetic field: zero at the center, growing roughly linearly away from it in either direction. In a magnetic field, atomic energy levels shift by
-
-$$
-\Delta E \approx m_F g_F \mu_B B
-$$
-
-where $$m_F$$ labels a magnetic sublevel, $$g_F$$ is the Land&eacute; g-factor, and $$\mu_B$$ is the Bohr magneton. Combined with the position-dependent field of the quadrupole coils, this makes the atomic transition frequency itself position-dependent: an atom displaced from center is detuned differently for the beams along that axis.
-
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-06-zeeman-restoring-force.png" alt="Quadrupole magnetic field shifting sublevels so the atom scatters more from the beam pointing toward the field zero" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Quadrupole magnetic field shifting sublevels so the atom scatters more from the beam pointing toward the field zero.</figcaption>
-</figure>
-
-This is where circular polarization does its job. Atomic transitions obey angular-momentum selection rules: circularly polarized light drives transitions that change the magnetic quantum number $$m_F$$ in a specific direction, and that direction is defined relative to the beam's propagation axis, not some fixed lab convention. With the correct handedness on each beam, an atom displaced from center becomes more resonant with whichever beam points back toward the field zero — so it scatters more light from that beam and gets pushed back. Get the handedness wrong on any axis and the force reverses on that axis instead.
-
-The trap therefore combines:
-
-* velocity damping from Doppler cooling (optical molasses);
-* a position-dependent restoring force from Zeeman shifts in the quadrupole field;
-* optical selection rules from circular polarization, so each beam only pushes the "right" way;
-* enough optical power and beam size for a useful capture volume.
-
-Near the center of the trap, the combined force is often modeled qualitatively as a damped spring:
-
-$$
-F \approx -\kappa x - \alpha v
-$$
-
-where $$-\kappa x$$ is the magnetic restoring force and $$-\alpha v$$ is the Doppler-cooling damping force — except the "spring" is made from light scattering and Zeeman shifts, not a mechanical object.
-
-## From Thermal Vapor to Cold Atoms
-
-At room temperature, rubidium atoms move at hundreds of meters per second. A MOT captures only the low-velocity tail of that distribution and atoms that can be slowed within the beam volume. The capture process is therefore probabilistic: vapor pressure, beam size, intensity, detuning, magnetic-field gradient, and repump power all affect loading rate.
-
-Cooling does not violate energy conservation. The atom loses kinetic energy because laser photons are preferentially absorbed from the direction opposing motion, while spontaneous emission sends photons in random directions. The scattered light carries away energy and momentum. The final temperature is limited by recoil, linewidth, sub-Doppler mechanisms, magnetic fields, intensity imbalance, and technical noise.
+Optical molasses cools atoms by damping their velocity, but nothing yet pushes a drifting atom back toward the center. A magneto-optical trap adds two more ingredients on top of Doppler cooling: a magnetic-field gradient from a pair of anti-Helmholtz coils, and circularly polarized light. Together they make the scattering force position-dependent as well as velocity-dependent, so an atom displaced from center scatters more from whichever beam points back toward the middle and gets pushed home. Because a MOT only pulls in atoms slow enough to be caught within the beam volume, it captures just the low-velocity tail of the room-temperature vapor. Module 7 works through the full mechanism and the numbers behind it.
 
 ## What To Remember Before Lab
 

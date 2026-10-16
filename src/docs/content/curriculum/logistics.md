@@ -27,9 +27,7 @@ Each institution should adapt this section to its own rules and approvals.
 * Laser safety training must be completed before students operate diode lasers or view aligned beams. The 780 nm cooling beam is invisible and does not trigger the blink reflex — retinal damage can occur with no pain or warning. Never look into a fiber end-face or beam path, even at low power; use an IR viewer or camera to observe the beam, and block any unguided beams.
 * The laser diode is electrostatic-discharge sensitive and can be permanently damaged by a static shock. An ESD wrist strap is required whenever the diode is handled outside its mount.
 * Vacuum-system work must be supervised until students are cleared on glass, flange, bake-out, high-voltage, and pump safety. Vacuum-facing parts should only be handled with clean nitrile gloves, and parts that arrive pre-cleaned from the manufacturer should not be cleaned again — manual cleaning risks introducing contamination that the original process avoided. If contamination is suspected, the approved solvent sequence is Acetone (or Methanol) → IPA → DI water, 5 minutes of sonication per solvent.
-* High-current coil drivers should be treated as energized equipment even when the optical table appears idle.
-* Ion pump controllers and RF amplifiers in the locking signal chain should be treated as high-voltage/energized equipment; do not work on their wiring while powered.
-* Rubidium handling, if used, must follow institutional chemical hygiene procedures.
+* Ion pump controllers should be treated as high-voltage/energized equipment; do not work on their wiring while powered.
 
 ## Course Structure
 

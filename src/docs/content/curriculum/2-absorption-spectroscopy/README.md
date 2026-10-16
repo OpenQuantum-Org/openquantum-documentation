@@ -4,17 +4,6 @@ This module makes quantization visible. Module 0 introduced rubidium's energy le
 
 Students first observe broad absorption from a vapor cell, then build [saturated absorption spectroscopy](https://en.wikipedia.org/wiki/Saturated_absorption_spectroscopy) to reveal the Doppler-free features hidden inside the thermal envelope. The technique belongs to the Doppler-free laser spectroscopy work recognized by the [1981 Nobel Prize in Physics](https://www.nobelprize.org/prizes/physics/1981/summary/), awarded to Nicolaas Bloembergen and Arthur Schawlow: it lets a room-temperature vapor cell behave like a precise atomic frequency reference.
 
-## Learning Goals
-
-By the end of this section, students should be able to:
-
-* Explain why room-temperature atoms produce Doppler-broadened absorption lines.
-* Explain how counter-propagating pump and probe beams isolate the zero-velocity atomic class.
-* Recognize Doppler-free peaks and cross-over resonances in rubidium spectra.
-* Align pump and probe beams through a vapor cell with good spatial overlap.
-* Use a switchable-gain photodetector without saturating the electronics.
-* Record a spectroscopy trace that can be used as the frequency reference for later locking.
-
 ## Background
 
 A sealed glass cell containing rubidium metal is not empty. Even at room temperature some of the metal evaporates until the gas reaches its **vapor pressure** — for rubidium near 25 °C, of order $$10^{-7}$$ Torr, corresponding to roughly $$10^{10}$$ atoms per cm³. That is a thin gas by everyday standards, but over a few centimetres of path length it is more than enough to absorb a measurable fraction of a resonant laser beam.

@@ -4,17 +4,6 @@ This module turns spectroscopy into feedback. Students add a small frequency mod
 
 The practical idea is that an absorption peak is a good landmark, but feedback needs a signed error signal. The system must know not only that the laser is away from resonance, but which direction it should correct. FM spectroscopy and lock-in detection produce that signed signal while rejecting much of the low-frequency technical noise.
 
-## Learning Goals
-
-By the end of this section, students should be able to:
-
-* Explain why direct absorption is useful for finding a resonance but inconvenient for feedback.
-* Describe how current modulation or another actuator creates optical frequency sidebands.
-* Explain lock-in detection as mixing with a reference followed by low-pass filtering.
-* Derive the intuition that a small frequency dither measures the local slope of the absorption signal.
-* Tune demodulation phase to obtain a clean zero-crossing error signal.
-* Close a laser lock and diagnose gain sign, phase, offset, oscillation, and lock-point errors.
-
 ## Reference Hardware
 
 The OpenQuantum reference platform runs the feedback loop on a **RedPitaya FPGA board** using the open-source **Linien** locking software (modulation, demodulation, PID, and lock-point selection all run on the FPGA and are configured through the Linien GUI). The "Reference Implementation" section below works through how this platform locks to a microwave-generated sideband rather than the carrier directly — worth reading closely before the lab, since it changes what "the lock point" means in practice.

@@ -4,20 +4,6 @@ This is where the atoms are trapped. Every subsystem built so far now runs at on
 
 This page develops the theory — scattering forces, optical molasses, repumping, and capture velocity. The lab energizes the coils, releases rubidium into the chamber, and works through a systematic search for the first magneto-optical trap.
 
-## Learning Goals
-
-By the end of this section, students should be able to:
-
-* Explain the scattering force from repeated absorption and spontaneous emission.
-* Explain why red-detuned counter-propagating beams create optical molasses.
-* Explain how a quadrupole magnetic field and circular polarization produce a position-dependent restoring force, and why $$\nabla\cdot\vec{B}=0$$ forces the axial gradient to be twice the radial one.
-* Estimate capture velocity from beam diameter and scattering force, and explain why a MOT captures only the low-velocity tail of the vapour.
-* Explain the loading-rate/lifetime trade-off that sets the optimum dispenser current.
-* Describe the cooling and repump light requirements for rubidium-85, and explain why repump light is required to sustain the cooling cycle.
-* Start a rubidium dispenser safely while monitoring chamber pressure.
-* Search for a MOT systematically rather than by changing many parameters at once.
-* Diagnose a failed MOT against the five conditions that must hold simultaneously.
-
 ## From Scattering To Cooling
 
 Every absorbed photon transfers momentum $$\hbar k$$ to an atom. Spontaneous emission is random, so over many cycles the directional part of the force comes mainly from absorption. A near-resonant laser beam can therefore push atoms through radiation pressure.

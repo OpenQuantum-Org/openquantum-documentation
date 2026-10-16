@@ -4,20 +4,6 @@ This module covers the vacuum system that makes trapped atoms possible. Cold ato
 
 The lab focuses on assembling a vacuum chamber without damaging it or contaminating the inside. Students learn why roughing pumps, turbomolecular pumps, and ion pumps each occupy different pressure ranges, how rubidium dispensers provide vapor, and why bake-out is not an optional polish step but part of reaching useful pressure.
 
-## Learning Goals
-
-By the end of this section, students should be able to:
-
-* Name the vacuum regimes from atmosphere to UHV and connect pressure to number density, mean free path, and collision rate.
-* Use the Knudsen number to distinguish viscous, transitional, and molecular flow, and explain why molecular flow means gas no longer flows toward a pump.
-* Identify outgassing, leaks, virtual leaks, fingerprints, trapped solvents, and dust as practical vacuum problems.
-* Explain the mechanism of each pump — positive displacement, momentum transfer, and capture — and identify which flow regime each requires.
-* Explain why the three pumps must be used in sequence rather than any one of them alone.
-* Explain why an ion pump can maintain UHV without moving parts, and why that matters next to an optical table.
-* Describe how a rubidium chromate dispenser releases rubidium vapor.
-* Follow safe cleaning, handling, flange assembly, bake-out, and pumpdown practices.
-* Recognize actions that can crack viewports, damage knife edges, contaminate the chamber, or overload a pump.
-
 ## Why UHV Matters
 
 Laser-cooled atoms are cold because their center-of-mass motion has been reduced dramatically. A collision with a room-temperature background molecule transfers far more energy than the trap can tolerate. Even if the lasers and magnetic fields are perfect, background-gas collisions limit lifetime.

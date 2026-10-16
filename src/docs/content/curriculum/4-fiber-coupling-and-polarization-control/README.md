@@ -4,19 +4,6 @@ This module teaches students how to deliver clean light from the laser and spect
 
 Fiber coupling is both a practical skill and a conceptual bridge. A single-mode fiber accepts only one spatial mode, so it acts like a spatial filter. A polarization-maintaining fiber preserves a preferred linear polarization only when the input polarization is aligned to one of its principal axes. The lab therefore combines Gaussian mode matching, careful steering, polarization optics, and power budgeting.
 
-## Learning Goals
-
-By the end of this section, students should be able to:
-
-* Explain linear, circular, and elliptical polarization using electric-field components.
-* Predict how mirrors, half-wave plates, quarter-wave plates, and polarizing beam splitters affect polarization.
-* Explain how total internal reflection and the V-number determine whether a fiber is single-mode, and why a single-mode fiber acts as a spatial filter.
-* Explain how strain rods create the stress birefringence that defines a PM fiber's slow and fast axes.
-* Align input polarization to the PM fiber slow axis and measure polarization extinction.
-* Explain why fiber-coupling efficiency depends on mode overlap, angle, position, waist size, and wavefront curvature.
-* Explain why two steering mirrors are required to couple into a fiber, and why optimizing one knob at a time stalls on a ridge.
-* Couple light into a PM fiber using the beam-walking technique, without chasing false maxima.
-
 ## Why Fiber Coupling Is Hard
 
 A single-mode fiber only accepts light that matches its spatial mode. Good coupling requires the incoming beam to have the right position, angle, waist size, and wavefront curvature at the fiber face. A beam can look well aligned to the eye and still couple poorly because its mode is mismatched.

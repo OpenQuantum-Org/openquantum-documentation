@@ -4,19 +4,6 @@ This module builds the MOT optical system. Locked light from the previous module
 
 Compared with the earlier fiber module, this is less about getting light into a fiber and more about making sure light emerges from the launch system in the right geometry for atoms. Beam diameter, intensity, balance, overlap, polarization, and magnetic-field polarity all interact. The endpoint is a system that is optically ready to trap; the trapping itself is Module 7.
 
-## Learning Goals
-
-By the end of this section, students should be able to:
-
-* Couple locked light into the monolithic MOT beam-launch rig and verify the optical feed.
-* Calculate intensity and saturation parameter from beam power and waist.
-* Explain why MOT beams are expanded relative to small alignment beams.
-* Measure or estimate beam waists at the trapping region.
-* Produce circular polarization after the final optics and understand handedness relative to beam propagation.
-* Match circular polarization handedness to the anti-Helmholtz quadrupole-field polarity.
-* Verify the anti-Helmholtz coil configuration and record the polarity convention.
-* Identify practical integration risks: insufficient power, wrong fiber input, clipping, poor overlap, and unstable lock.
-
 ## Reference Hardware
 
 Two pieces of reference hardware belong in this integration step. First, an **optical isolator** — physically installed after spectroscopy/locking and before the beam is sent onward — protects the locked laser from back-reflections that would otherwise destabilize it; a dual-stage isolator on the reference platform targets roughly 60 dB of isolation. Second, the **control-box signal chain** ties the optical and electronic halves of the system together: photodetector output feeds a bias-tee, which splits into a DC path (slow absorption/offset signal) and an AC path (through an RF amplifier, carrying the modulation sidebands used for the error signal), with the resulting modulation output routed back to the laser board.

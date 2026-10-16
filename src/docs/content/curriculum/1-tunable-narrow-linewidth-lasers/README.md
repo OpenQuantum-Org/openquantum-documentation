@@ -1,27 +1,14 @@
 # 1 - Tunable, Narrow-Linewidth Lasers
 
-The laser is a Photodigm TO-8 DBR diode at 780 nm. A DBR has a Bragg grating built directly into the chip — no external cavity, no alignment, just current and temperature. That grating is what turns a normal noisy diode into something narrow and single-mode enough to address a rubidium transition. This module covers what current and temperature actually do to the output, and how to find a clean operating point before spectroscopy.
-
-The practical endpoint is a safely operating laser whose output can be routed into spectroscopy. The conceptual endpoint is more important: students should understand why a laser for a MOT is not just "a bright 780 nm diode." It must be close to an atomic transition, narrow enough to resolve useful structure, and stable enough that the rest of the experiment can be built around it.
-
-## Learning Goals
-
-By the end of this section, students should be able to:
-
-* Explain how stimulated emission, optical feedback, and a resonator produce narrowband light.
-* Explain how a DBR's built-in Bragg grating selects a single longitudinal mode and narrows the linewidth relative to a bare Fabry-Perot diode — and why that's functionally the same trick an external-cavity laser (ECL) uses (wavelength-selective feedback raising the effective cavity Q), even though the grating lives inside the chip instead of a free-space cavity.
-* Predict qualitatively how diode current and temperature affect output power and optical frequency.
-* Explain why frequency tuning can include smooth tuning regions and mode hops.
-* Operate the laser module safely and record a usable current-temperature tuning map.
-* Explain why narrow linewidth and tunability are prerequisites for saturated absorption, locking, and laser cooling.
+This module covers the laser diode that powers the whole experiment: what a laser actually needs to work, why an ordinary laser diode isn't narrow or stable enough for laser cooling on its own, and what makes the diode used in this course different. It also covers what current and temperature actually do to the output, and how to find a clean operating point before spectroscopy.
 
 ## Why This Matters
 
-A magneto-optical trap only works when the laser frequency is close to an atomic resonance and remains close while the experiment runs. A generic laser diode can produce plenty of optical power near 780 nm, but its free-running spectrum is usually too broad, too unstable, and too poorly controlled for laser cooling. Understanding why requires starting with what a laser actually is.
+A magneto-optical trap only works when the laser frequency is close to an atomic resonance and remains close while the experiment runs. A generic laser diode can produce plenty of optical power near 780 nm, but its free-running spectrum is usually too broad, too unstable, and too poorly controlled for laser cooling. Understanding what these things mean and why they matter require starting with what a laser actually is.
 
 ## What Is A Laser?
 
-**LASER** stands for **L**ight **A**mplification by **S**timulated **E**mission of **R**adiation. Every word is doing work: amplification happens in a gain medium, stimulated emission is the specific mechanism that makes the amplified light coherent (not just brighter), and radiation is the output beam.
+**LASER** stands for **L**ight **A**mplification by **S**timulated **E**mission of **R**adiation. Every word is doing work and this section will explain.
 
 Every laser, regardless of type, needs three ingredients:
 

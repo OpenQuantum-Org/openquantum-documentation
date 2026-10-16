@@ -2,18 +2,6 @@
 
 The final module turns the MOT into a measurement platform. Students use a camera to measure how the atom cloud changes when the trapping beams are shuttered. The main experiment estimates temperature from expansion or escape behavior after release. This module should leave students with a concrete analysis workflow: acquire images with controlled timing, fit them honestly, and quantify the uncertainty in the result.
 
-## Learning Goals
-
-By the end of this section, students should be able to:
-
-* Explain why cloud expansion after release carries temperature information.
-* Acquire camera images with repeatable timing relative to shutters and coils.
-* Extract cloud size, position, and intensity from images.
-* Linearize the expansion model and extract temperature from the slope of $$\sigma^2$$ versus $$t^2$$.
-* Propagate uncertainty from the fitted slope, the magnification calibration, and the timing offset into a stated uncertainty on temperature.
-* Identify common systematics — saturation, background offsets, exposure blur, residual field, clipped wings — and predict which direction each biases the result.
-* Use residuals and the fitted intercept to judge whether a fit should be trusted.
-
 ## From Trap To Measurement
 
 Once atoms are trapped, the experiment becomes a measurement platform. The MOT is not only an endpoint. It is a source of cold atoms that can be imaged, released, transferred, and cooled further.
