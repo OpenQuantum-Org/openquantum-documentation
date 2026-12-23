@@ -14,10 +14,7 @@ A camera records fluorescence or absorption from the atom cloud. The raw image i
 
 The cloud is often approximated by a Gaussian density distribution. The fitted width gives a measure of cloud size. Repeating the measurement after different release times gives expansion information.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-08-gaussian-fit.png" alt="Raw camera image, background subtraction, one-dimensional slice, Gaussian fit, and extracted cloud width" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Raw camera image, background subtraction, one-dimensional slice, Gaussian fit, and extracted cloud width.</figcaption>
-</figure>
+<docs-figure name="gaussian-fit" caption="Raw camera image, background subtraction, one-dimensional slice, Gaussian fit, and extracted cloud width."></docs-figure>
 
 A two-dimensional Gaussian fit often has the form
 
@@ -102,10 +99,7 @@ Do not accept a fitted number without looking at the fit.
 * **Compare against expectation.** A MOT temperature far above the Doppler limit suggests heating or a bad fit; far below it suggests residual confinement or clipping.
 * **Repeat the whole measurement.** Two independent datasets that disagree by more than their quoted uncertainties mean the uncertainty is underestimated — which is itself a result worth recording.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-08-time-of-flight.png" alt="Cold and hot atom clouds released from a trap, with different expansion rates and escape behavior" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Cold and hot atom clouds released from a trap, with different expansion rates and escape behavior.</figcaption>
-</figure>
+<time-of-flight-explorer></time-of-flight-explorer>
 
 The time variable should represent the actual free-expansion time, not merely the delay programmed into a computer. Mechanical shutters, AOMs, camera triggers, and coil drivers can all introduce delays. If the release timing is uncertain by a significant fraction of the expansion time, the temperature estimate will be biased.
 
@@ -115,7 +109,7 @@ The time variable should represent the actual free-expansion time, not merely th
 2. Why plot $$\sigma^2$$ against $$t^2$$ rather than fitting $$\sigma(t)$$ directly?
 3. Why can a single expansion image never yield a temperature?
 4. A 5% error in magnification produces what fractional error in temperature, and why?
-5. What timing signals must be recorded for a release-and-image experiment, and why does a fixed timing offset show up as a negative fitted intercept?
+5. What timing signals must be recorded for a release-and-image experiment, and why does a late release (atoms freed later than the programmed time) pull the fitted intercept down, and below zero for a small cloud?
 6. Why do most imaging systematics bias the temperature *upward* rather than in random directions?
 7. Your measured temperature is well below the Doppler limit. What should you check before believing it?
 8. What does structure in the fit residuals tell you that the fitted curve alone does not?

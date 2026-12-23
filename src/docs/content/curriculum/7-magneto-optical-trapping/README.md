@@ -8,17 +8,11 @@ This page develops the theory — scattering forces, optical molasses, repumping
 
 Every absorbed photon transfers momentum $$\hbar k$$ to an atom. Spontaneous emission is random, so over many cycles the directional part of the force comes mainly from absorption. A near-resonant laser beam can therefore push atoms through radiation pressure.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-06-scattering-force.png" alt="Atom repeatedly absorbing photons from a laser beam and emitting randomly, producing a net force" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Atom repeatedly absorbing photons from a laser beam and emitting randomly, producing a net force.</figcaption>
-</figure>
+<radiation-pressure-explorer></radiation-pressure-explorer>
 
 In optical molasses, two counter-propagating red-detuned beams create a velocity-dependent damping force. An atom moving toward one beam sees that beam Doppler shifted closer to resonance, scatters more from it, and slows down. This cools motion but does not by itself confine the atoms to a point.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-06-optical-molasses.png" alt="Moving atom between red-detuned beams preferentially scattering from the beam opposing its motion" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Moving atom between red-detuned beams preferentially scattering from the beam opposing its motion.</figcaption>
-</figure>
+<doppler-cooling-explorer></doppler-cooling-explorer>
 
 For low velocities, the molasses force can be approximated as
 
@@ -72,10 +66,7 @@ Rubidium-85 is not a perfect two-level atom. Cooling light drives atoms near the
 
 Without repump light, the MOT may be weak or vanish. With poor cooling detuning, the atoms may heat or fail to capture. With wrong polarization or field direction, the restoring force can point outward instead of inward.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-06-repump-cycle.png" alt="Cooling cycle with leakage into a dark hyperfine state and repump light returning atoms to the cycle" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Cooling cycle with leakage into a dark hyperfine state and repump light returning atoms to the cycle.</figcaption>
-</figure>
+<docs-figure name="repump-cycle" caption="Cooling cycle with leakage into a dark hyperfine state and repump light returning atoms to the cycle."></docs-figure>
 
 The cooling transition is approximately cycling, not perfectly closed. Off-resonant excitation and spontaneous decay can move population into the other ground hyperfine manifold. Repump light is therefore not an optional brightness enhancer; it maintains the scattering cycle required for force.
 
@@ -87,9 +78,9 @@ $$
 v_c \approx \sqrt{2\,a_\text{max}\,d}
 $$
 
-For $$a_\text{max} \approx 1.1\times10^5\ \text{m/s}^2$$ and a 1 cm beam, $$v_c \approx 50$$ m/s. Compare that with the most probable speed in room-temperature rubidium vapour, $$v_p = \sqrt{2k_BT/m} \approx 240$$ m/s. The MOT is fishing in the extreme low-velocity tail of the Maxwell–Boltzmann distribution, and the fraction of atoms below $$v_c$$ is well under one percent.
+For $$a_\text{max} \approx 1.1\times10^5\ \text{m/s}^2$$ and a 1 cm beam, $$v_c \approx 50$$ m/s. This is an upper bound: it assumes the atom scatters at the maximum rate all the way across, but it is only near resonance for part of the crossing, and a full simulation gives roughly half this. Compare that with the most probable speed in room-temperature rubidium vapour, $$v_p = \sqrt{2k_BT/m} \approx 240$$ m/s. The MOT is fishing in the extreme low-velocity tail of the Maxwell–Boltzmann distribution, and the fraction of atoms below $$v_c$$ is well under one percent.
 
-This is why beam diameter matters more than it first appears. Capture velocity grows only as $$\sqrt{d}$$, but the loading rate depends on the number of atoms in that slow tail, which for small $$v_c$$ scales as roughly $$v_c^4$$ — so the loading rate goes as $$d^2$$. Doubling the beam diameter is worth far more than doubling the intensity. It is also why the beam-expansion work in Module 6 is not cosmetic.
+This is why beam diameter matters more than it first appears. Capture velocity grows only as $$\sqrt{d}$$, but the loading rate is the flux of slow-tail atoms through the capture surface: the surface area grows as $$d^2$$, and for small $$v_c$$ the slow-tail flux grows as $$v_c^4 \propto d^2$$ — so the loading rate goes as roughly $$d^4$$. (The simulation below grows a little more slowly, because real capture velocity rises more slowly than $$\sqrt{d}$$, but the conclusion holds.) Doubling the beam diameter is worth far more than doubling the intensity. It is also why the beam-expansion work in Module 6 is not cosmetic.
 
 Detuning sits at the centre of a genuine trade-off. Larger red detuning increases capture velocity, because a faster atom can still be Doppler-shifted into resonance — a bigger net catches more of the tail. But the final temperature is set by the balance between Doppler cooling and the random-walk heating from spontaneous emission, which is minimized at $$\delta = -\Gamma/2$$ and gives the Doppler limit
 
@@ -99,10 +90,7 @@ $$
 
 for rubidium-85. So detuning far to the red loads more atoms but leaves them hotter, while detuning near $$-\Gamma/2$$ gives the coldest cloud but catches fewer atoms. The reference value of 10–14 MHz — roughly $$-2\Gamma$$ — sits deliberately on the loading side of that compromise, because for a first MOT a bright, easily visible cloud is worth more than a cold one. (Sub-Doppler mechanisms in real multi-level atoms routinely beat $$T_D$$, which is why measured MOT temperatures are often tens of microkelvin; Module 8 measures this directly.)
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-06-mot-loading.png" alt="Atoms from vapor entering the capture volume, slowing, and accumulating at the beam intersection and field zero" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Atoms from vapor entering the capture volume, slowing, and accumulating at the beam intersection and field zero.</figcaption>
-</figure>
+<mot-capture-explorer></mot-capture-explorer>
 
 The loading curve is often described by
 

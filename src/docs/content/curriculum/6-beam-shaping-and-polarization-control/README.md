@@ -28,10 +28,7 @@ where $$I_\text{sat}$$ is the saturation intensity for the transition. When $$s$
 
 For the rubidium-85 cycling transition (F=3 &#8594; F'=4) with &#963;&#8314; polarization, $$I_\text{sat} = 1.67\text{ mW/cm}^2$$ — use this as the reference value for the saturation-parameter calculation below. Note that only correctly circularly polarized light drives this force efficiently; if a beam has significant elliptical polarization, the *effective* intensity for cooling is lower than the measured power alone suggests.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-07-saturation-intensity.png" alt="Changing beam waist at fixed power changes intensity, saturation parameter, and approximate MOT capture behavior" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Changing beam waist at fixed power changes intensity, saturation parameter, and approximate MOT capture behavior.</figcaption>
-</figure>
+<saturation-calculator></saturation-calculator>
 
 For a Gaussian beam with power $$P$$ and 1/e^2 radius $$w$$, the peak intensity is
 
@@ -47,10 +44,7 @@ A Gaussian beam is described by its waist, divergence, and Rayleigh range. In th
 
 Beam-shaping optics, telescopes, and the monolithic launch geometry set the final beam size. Students should measure or estimate the waist rather than assume it from a lens label.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-07-beam-expander.png" alt="Two-lens telescope changing Gaussian beam diameter and divergence, with waist location indicated" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Two-lens telescope changing Gaussian beam diameter and divergence, with waist location indicated.</figcaption>
-</figure>
+<docs-figure name="beam-expander" caption="Two-lens telescope changing Gaussian beam diameter and divergence, with waist location indicated."></docs-figure>
 
 The Rayleigh range is
 
@@ -66,10 +60,7 @@ Circular polarization is required because the MOT force uses optical selection r
 
 Students should avoid saying "this is sigma plus" without also specifying the propagation direction and magnetic-field convention.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-07-circular-polarization-handedness.png" alt="Electric-field vector rotating relative to propagation direction, showing why handedness must be defined beam by beam" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Electric-field vector rotating relative to propagation direction, showing why handedness must be defined beam by beam.</figcaption>
-</figure>
+<docs-figure name="circular-handedness" caption="Electric-field vector rotating relative to propagation direction, showing why handedness must be defined beam by beam."></docs-figure>
 
 A practical circular-polarization check often uses a quarter-wave plate followed by a linear analyzer. If the beam is circular before the analyzer, rotating the analyzer should produce nearly constant transmitted power. Strong sinusoidal modulation indicates residual linear or elliptical polarization.
 
@@ -79,10 +70,7 @@ The anti-Helmholtz coils create a quadrupole magnetic field. Reversing the coil 
 
 This is one of the most important diagnostics in the course. A bright vapor fluorescence signal does not guarantee a trapping force. A real MOT should appear localized near the field zero and respond strongly to coil current, detuning, repump, and polarization.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-07-field-polarization-match.png" alt="Correct and incorrect combinations of quadrupole field polarity and beam circular polarization, showing restoring versus anti-restoring force" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Correct and incorrect combinations of quadrupole field polarity and beam circular polarization, showing restoring versus anti-restoring force.</figcaption>
-</figure>
+<polarity-match-explorer></polarity-match-explorer>
 
 The anti-Helmholtz field is approximately linear near the trap center:
 
@@ -90,13 +78,13 @@ $$
 B_i \approx b_i x_i,
 $$
 
-where $$b_i$$ is the field gradient along an axis. Maxwell's equation $$\nabla\cdot B=0$$ means the gradients along different axes are related. In a common coil geometry, the axial gradient is twice the radial gradient in magnitude with opposite sign. This matters when comparing trap stiffness along different directions.
+where $$b_i$$ is the field gradient along an axis. Maxwell's equation $$\nabla\cdot B=0$$ means the gradients along different axes are related. For any pair of coaxial coils the two radial gradients are equal by symmetry, so the axial gradient is always twice the radial gradient in magnitude, with opposite sign. This matters when comparing trap stiffness along different directions.
 
 ## Reference Coil Winding and Field Target
 
 The quadrupole coils themselves are wound, not purchased pre-made, and their spec has no other home in this curriculum, so it belongs here alongside field-polarity matching. Reference winding spec: **100 turns of 22 AWG polyimide-insulated magnet wire per coil**, wired in series in the anti-Helmholtz sense (conventional current, + &#8594; &#8722;, traveling counter-clockwise in both coils as viewed from the trapped atoms). Because the two coils must be as close to identical as possible, measure the DC resistance of each after winding — a mismatch greater than 200 m&#937; indicates a winding error, uneven turns, or a broken wire, and should be fixed before the coils are mounted.
 
-Reference field-gradient target: **10&#8211;15 G/cm**, achieved with roughly 1 A through the reference coil geometry. A simple field-direction check before trusting any beam-polarity result: a compass held near the cell center should show field lines converging toward the coil planes from both sides in the anti-Helmholtz condition; uniform, parallel field lines indicate the coils are wired Helmholtz instead, and will not trap.
+Reference field-gradient target: **10&#8211;15 G/cm**, achieved with roughly 1 A through the reference coil geometry. A simple field-direction check before trusting any beam-polarity result: move a small compass along the coil axis, through the cell center. In the anti-Helmholtz condition the field on the axis points toward the center from both sides (or away from it on both sides), so the needle reverses direction as it passes through the center. If the needle points the same way on both sides, the coils are wired Helmholtz instead, and will not trap.
 
 ## Review Questions
 

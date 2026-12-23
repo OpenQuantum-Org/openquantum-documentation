@@ -20,10 +20,7 @@ If the laser frequency is modulated sinusoidally, the optical field can be viewe
 
 In the lab this modulation may be applied through the laser current or another available actuator. Current modulation is convenient because it can be fast, but it also introduces amplitude modulation and can couple to diode power. The measured signal is therefore a real experimental object, not a perfect textbook derivative.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-03-sidebands.png" alt="Carrier and FM sidebands moving across an absorption line as the laser frequency is scanned" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Carrier and FM sidebands moving across an absorption line as the laser frequency is scanned.</figcaption>
-</figure>
+<docs-figure name="sidebands" caption="Carrier and FM sidebands moving across an absorption line as the laser frequency is scanned."></docs-figure>
 
 A frequency-modulated optical field can be written schematically as
 
@@ -41,10 +38,7 @@ A lock-in amplifier multiplies the detector signal by a reference at the modulat
 
 The demodulation phase matters. If the reference phase is wrong, useful signal can appear in the quadrature channel or be mixed with unwanted amplitude modulation. Phase tuning is therefore part of the experiment, not a cosmetic setting.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-03-lockin-mixing.png" alt="Detector signal multiplied by a reference, high-frequency term removed, and phase-sensitive output retained" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Detector signal multiplied by a reference, high-frequency term removed, and phase-sensitive output retained.</figcaption>
-</figure>
+<docs-figure name="lockin-mixing" caption="Detector signal multiplied by a reference, high-frequency term removed, and phase-sensitive output retained."></docs-figure>
 
 For a detector signal $$V(t)$$ and reference $$\cos(\omega_m t+\phi)$$, the lock-in forms a product and then averages over time. The averaging time is set by the time constant or low-pass filter. A longer time constant reduces noise but also slows the response. During a laser scan, too long a time constant can smear the signal and shift apparent zero crossings.
 
@@ -76,10 +70,7 @@ A feedback loop measures the error signal, filters or amplifies it, and sends a 
 
 Too little gain gives a weak lock that drifts away. Too much gain can oscillate. Too much offset locks to the wrong point. Too little capture range means the laser must be manually brought near the feature before the lock can engage.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-03-feedback-loop.png" alt="Laser, vapor cell, photodiode, lock-in, servo, and actuator with disturbances corrected by feedback" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Laser, vapor cell, photodiode, lock-in, servo, and actuator with disturbances corrected by feedback.</figcaption>
-</figure>
+<docs-figure name="feedback-loop" caption="Laser, vapor cell, photodiode, lock-in, servo, and actuator with disturbances corrected by feedback."></docs-figure>
 
 The servo can be understood as a filter between the error signal and the actuator. Proportional gain reacts to present error. Integral action corrects long-term offsets but can wind up if the laser is far from the lock. Derivative or lead compensation can improve stability in some loops but also amplifies noise if used carelessly. In this course, the important concept is loop sign and bandwidth: the correction must push the laser toward the zero crossing, and the loop must not try to correct faster than the actuator and measurement can respond.
 
@@ -184,6 +175,8 @@ $$
 $$
 
 The atomic transition frequency is fixed by nature, but $$\Omega_0$$ — the VCO's center frequency, set by the front-panel repump-frequency knob — is a free electronic parameter. Turning that knob changes $$\Omega_0$$, and the loop responds by re-settling the carrier at a new frequency, changing its detuning from the F=3 &#8594; F'=4 cycling transition without ever unlocking or re-finding a different atomic feature. This is the mechanism behind sweeping the repump-frequency knob to search for the correct cooling detuning during MOT acquisition (Module 7).
+
+<sideband-lock-explorer></sideband-lock-explorer>
 
 ## Review Questions
 

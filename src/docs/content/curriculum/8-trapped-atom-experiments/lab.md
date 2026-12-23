@@ -30,10 +30,7 @@ Record a MOT image at normal operating settings. Then record a background image 
 
 Create a sequence that loads the MOT, shutters the trapping beams or otherwise releases atoms, waits a controlled time, and captures an image. Record the timing diagram. Include shutter delays, camera trigger delay, exposure duration, and whether coils remain on or off during release.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-08-timing-sequence.png" alt="Load, shutter, release time, image pulse or exposure, and camera readout shown on synchronized timing traces" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Load, shutter, release time, image pulse or exposure, and camera readout shown on synchronized timing traces.</figcaption>
-</figure>
+<docs-figure name="timing-sequence" caption="Load, shutter, release time, image pulse or exposure, and camera readout shown on synchronized timing traces."></docs-figure>
 
 If the system uses mechanical shutters, measure or use a known shutter delay. If it uses AOMs, record RF turn-off timing. If coils are switched, record whether eddy currents or driver decay times are relevant. The sequence should specify both commanded times and best estimates of physical times at the atoms.
 
@@ -45,10 +42,7 @@ Acquire images for several release times. Include repeated shots at the same del
 
 Subtract the background from each image. Fit the cloud with a two-dimensional Gaussian or take one-dimensional slices if that is the local analysis workflow. Extract width, center position, and integrated signal. If measuring escape behavior, define the region of interest and track how signal leaves that region after release.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-08-fit-workflow.png" alt="Raw image to background subtraction to Gaussian fit to sigma squared versus release time squared" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Raw image to background subtraction to Gaussian fit to sigma squared versus release time squared.</figcaption>
-</figure>
+<time-of-flight-explorer></time-of-flight-explorer>
 
 Convert fitted widths from pixels to meters using the imaging magnification or calibration target. If magnification is unknown, report the measurement in camera units and state that the temperature cannot yet be absolute. Avoid saturated images because saturation clips the peak and biases the fitted width.
 

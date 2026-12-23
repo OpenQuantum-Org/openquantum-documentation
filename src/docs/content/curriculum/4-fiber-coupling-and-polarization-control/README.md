@@ -10,10 +10,7 @@ A single-mode fiber only accepts light that matches its spatial mode. Good coupl
 
 Polarization-maintaining fiber adds another requirement: the input polarization must align to a principal axis of the fiber. If it does not, light enters both axes and the output polarization can drift or beat as environmental conditions change.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-04-gaussian-mode-match.png" alt="Incoming Gaussian mode changing waist size and position until it overlaps the PM fiber mode" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Incoming Gaussian mode changing waist size and position until it overlaps the PM fiber mode.</figcaption>
-</figure>
+<docs-figure name="gaussian-mode-match" caption="Incoming Gaussian mode changing waist size and position until it overlaps the PM fiber mode."></docs-figure>
 
 ## How a Single-Mode Fiber Works
 
@@ -65,10 +62,7 @@ Mirrors can change the handedness convention for circular polarization because h
 
 A polarizing beam splitter transmits one linear polarization and reflects the orthogonal one. With a half-wave plate before a PBS, students can build a variable power splitter: rotating the waveplate changes how much power goes into each PBS output.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-04-pbs-waveplate-power.png" alt="Half-wave plate rotating polarization before a PBS and smoothly changing transmitted and reflected powers" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Half-wave plate rotating polarization before a PBS and smoothly changing transmitted and reflected powers.</figcaption>
-</figure>
+<docs-figure name="pbs-waveplate-power" caption="Half-wave plate rotating polarization before a PBS and smoothly changing transmitted and reflected powers."></docs-figure>
 
 For an ideal PBS, the transmitted power follows a Malus-law dependence on the angle between the input polarization and the PBS axis:
 
@@ -108,10 +102,7 @@ A 1° launch error still couples 99.97% of the power, so nothing looks wrong on 
 
 To align to the slow axis, students prepare linear polarization, rotate it while monitoring output through an analyzer, and maximize the extinction ratio. Some fibers or connectors mark the axis; those marks are helpful, but measurement is still the authority.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-04-pm-fiber-axes.png" alt="Input polarization projected onto slow and fast fiber axes, showing pure-axis launch versus mixed-axis launch" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Input polarization projected onto slow and fast fiber axes, showing pure-axis launch versus mixed-axis launch.</figcaption>
-</figure>
+<docs-figure name="pm-fiber-axes" caption="Input polarization projected onto slow and fast fiber axes, showing pure-axis launch versus mixed-axis launch."></docs-figure>
 
 The extinction ratio is commonly expressed as
 
@@ -132,10 +123,7 @@ The coupling efficiency can be understood as an overlap integral between the inc
 * polarization alignment for PM fiber;
 * cleanliness of optics and connector faces.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-04-fiber-alignment-parameters.png" alt="Position, angle, waist size, and waist location errors each reducing coupling efficiency" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Position, angle, waist size, and waist location errors each reducing coupling efficiency.</figcaption>
-</figure>
+<docs-figure name="fiber-alignment-parameters" caption="Position, angle, waist size, and waist location errors each reducing coupling efficiency."></docs-figure>
 
 For two perfectly aligned Gaussian modes, coupling is high when the waist sizes and waist locations match. Lateral offset, angular tilt, and wavefront curvature mismatch all reduce overlap. This is why a fiber coupler often has both steering mirrors upstream and fine translation at the coupler. Upstream mirrors primarily control beam position and angle; lenses control waist size and location.
 
@@ -147,10 +135,7 @@ A steering mirror on a kinematic mount has exactly two: tilt about horizontal an
 
 One mirror is provably not enough, and the reason is geometric. Tilting a single mirror pivots the beam about a fixed point on its surface, so it changes position and angle at the fiber **together**, in a fixed ratio set by the distance to the coupler. There is no tilt of one mirror that moves the beam sideways without also tipping it. To reach an arbitrary (position, angle) pair you need two pivot points separated along the beam — then the near mirror's tilt is felt mostly as an angle change at the fiber, the far mirror's mostly as a position change, and their combination spans the full space.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-04-hill-climb-coupling.png" alt="Coupled power as a two-dimensional peak, with mirror and coupler adjustments climbing toward maximum transmission" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Coupled power as a two-dimensional peak, with mirror and coupler adjustments climbing toward maximum transmission.</figcaption>
-</figure>
+<beam-walking-explorer></beam-walking-explorer>
 
 ### Why Optimizing One Knob at a Time Fails
 
@@ -186,7 +171,7 @@ $$
 
 CM230 uses a **short** focal length (on the order of 4.5 mm) specifically because two things need to be true at once: the lens numerical aperture must satisfy $$\text{NA}_\text{lens} \geq \sin\theta_\text{half-angle}$$ to capture the wide-angle wings of the beam without clipping them, and the resulting collimated beam diameter, $$D \approx 2f\tan\theta$$, needs to stay small enough for downstream 1" optics. A longer focal length would fail both constraints.
 
-**Focusing into the fiber (CM240).** The second lens works with an already-collimated, lower-divergence beam and focuses it down to match the fiber's acceptance — a PM fiber near 780 nm has a much lower NA (roughly 0.12) and a small mode-field diameter than the raw diode output. For a collimated beam of waist $$w$$ through a lens of focal length $$f$$, the resulting focus is approximately
+**Focusing into the fiber (CM240).** The second lens works with an already-collimated, lower-divergence beam and focuses it down to match the fiber's acceptance — a PM fiber near 780 nm has a much lower NA (roughly 0.12) and a smaller mode-field diameter than the raw diode output. For a collimated beam of waist $$w$$ through a lens of focal length $$f$$, the resulting focus is approximately
 
 $$
 w_0' \approx \frac{f\lambda}{\pi w}
@@ -204,13 +189,13 @@ $$
 
 In practice this reduces to two knobs matching the two lenses' jobs: **mode-size matching** (waist vs. mode-field diameter, set by CM240's focal length) and **angular/lateral alignment** (set by the steering mirrors before the coupler) — which is why the lab's optimization procedure is iterative rather than a single calculation: "the number should always be going up."
 
-**Sanity check.** Because both lenses operate near their own focal-length working distance, the pair behaves like a simple beam expander, with focal-length ratio setting the magnification between the near-diode and near-fiber beam sizes:
+**Sanity check.** Together the two lenses image the diode's emitting spot onto the fiber face, magnified by the ratio of their focal lengths:
 
 $$
 M \approx \frac{f_{\text{CM240}}}{f_{\text{CM230}}} \approx \frac{8.0\text{ mm}}{4.5\text{ mm}} \approx 1.8\times
 $$
 
-The beam should look visibly larger and less divergent after CM240 than right after CM230 — a quick visual check that both lenses are doing their intended job.
+The diode's mode is elliptical, roughly 0.5 µm × 1.5 µm in radius (Module 1), so its image at the fiber is roughly 0.9 µm × 2.7 µm, against a fiber mode radius of about 2.5 µm. The long axis matches well; the short axis is undersized. For Gaussian profiles the overlap factorizes by axis, $$\eta = \eta_x \eta_y$$ with $$\eta_i = \left(\frac{2 w_i w_f}{w_i^2 + w_f^2}\right)$$, which gives about 64% here before any aberration, misalignment, or reflection loss. That ceiling is why the reference target of roughly 53% coupling is a good result rather than a poor one.
 
 *(The focal lengths and NAs above are reference values for the C230/C240 aspheric lens family; confirm the exact part suffix on your BOM, since it sets coating and mount but not the core focal length or NA.)*
 

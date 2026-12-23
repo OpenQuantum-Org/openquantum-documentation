@@ -16,10 +16,7 @@ Every laser, regardless of type, needs three ingredients:
 * An **optical cavity** — reflective boundaries that send light back through the gain medium repeatedly, so amplification builds up over many passes instead of just one.
 * A way to **couple light out** — one boundary of the cavity is only partially reflective, leaking a usable beam.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-01-lasing-chain.png" alt="Stimulated emission, resonator feedback, and the buildup of directional narrowband light" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Stimulated emission, resonator feedback, and the buildup of directional narrowband light.</figcaption>
-</figure>
+<docs-figure name="lasing-chain" caption="Stimulated emission, resonator feedback, and the buildup of directional narrowband light."></docs-figure>
 
 Here's how those three ingredients show up in the actual diode used in this course, not some unrelated textbook laser:
 
@@ -184,10 +181,7 @@ The net result is roughly a megahertz or better, versus tens of megahertz for a 
 
 Linewidth matters here because rubidium transitions are narrow. The natural linewidth of the D2 transition is only a few megahertz. Laser cooling does not require an infinitely narrow laser, but it does require the laser frequency to be well controlled on the scale of atomic linewidths and detunings — which a DBR at ~1 MHz satisfies, and a bare Fabry–Perot diode does not.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-01-internal-ecl-feedback.png" alt="DBR diode showing gain chip, internal Bragg-grating wavelength-selective feedback, output beam, and narrowed spectrum" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Internal wavelength-selective feedback in a DBR diode: the on-chip Bragg grating narrows the output spectrum, the same role an external cavity's grating plays in an ECL.</figcaption>
-</figure>
+<docs-figure name="dbr-feedback" caption="Internal wavelength-selective feedback in a DBR diode: the on-chip Bragg grating narrows the output spectrum, the same role an external cavity's grating plays in an ECL."></docs-figure>
 
 ## Cavity Modes and Feedback Selection
 
@@ -201,10 +195,7 @@ But three things move independently as you tune, and they do not move together:
 
 Clean single-mode operation happens when all three overlap: a cavity mode sits inside the grating's reflection band, near enough the gain peak to win. Because they tune at different rates, they eventually walk out of alignment — at which point a neighbouring mode becomes the favoured one and the laser hops. That is the underlying reason the tuning behaviour in the next two sections is piecewise-continuous rather than smooth.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-01-mode-competition.png" alt="Gain envelope, cavity modes, and feedback peak moving relative to each other until a different mode wins" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Gain envelope, cavity modes, and feedback peak moving relative to each other until a different mode wins.</figcaption>
-</figure>
+<dbr-mode-explorer></dbr-mode-explorer>
 
 ## Current Tuning
 
@@ -227,11 +218,6 @@ Temperature also shifts the gain curve. If the gain maximum moves away from the 
 The laser does not tune smoothly forever. As current or temperature changes, the preferred cavity mode can jump. This is called a mode hop. On a wavemeter, spectrometer, or spectroscopy signal, a mode hop appears as a sudden discontinuity rather than a smooth drift.
 
 For later modules, students should learn to identify stable operating regions. A good operating point is not merely "near 780 nm"; it is a point where the laser can be scanned across spectroscopy features and then held near a chosen transition.
-
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-01-current-temp-tuning.png" alt="Frequency and power response to current and temperature, including smooth tuning regions and a mode hop" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Frequency and power response to current and temperature, including smooth tuning regions and a mode hop.</figcaption>
-</figure>
 
 ## What The Next Module Needs
 

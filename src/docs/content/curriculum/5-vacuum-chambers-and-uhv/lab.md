@@ -53,10 +53,7 @@ For copper-gasket seals, the knife edges deform the gasket to make a metal seal.
 
 Begin with roughing according to the local pump procedure. Bring the turbo online only when pressure and pump conditions are appropriate. Watch pressure trends rather than single readings. A pressure that stalls, rises unexpectedly, or responds strongly to touching a flange may indicate a leak, virtual leak, or outgassing source.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-05-pumpdown-curve.png" alt="Pressure versus time showing roughing, turbo crossover, high-vacuum pumping, bake-out response, and ion-pump operation" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Pressure versus time showing roughing, turbo crossover, high-vacuum pumping, bake-out response, and ion-pump operation.</figcaption>
-</figure>
+<docs-figure name="pumpdown-curve" caption="Pressure versus time showing roughing, turbo crossover, high-vacuum pumping, bake-out response, and ion-pump operation."></docs-figure>
 
 If the system allows a rate-of-rise test, isolate the chamber from active pumping only under instructor supervision and record how pressure changes with time. A fast linear rise may indicate a leak or large gas load. A decreasing slope can indicate outgassing that is gradually depleting. Do not isolate pumps or close valves unless the procedure explicitly permits it.
 

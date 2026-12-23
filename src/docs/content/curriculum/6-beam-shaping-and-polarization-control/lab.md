@@ -51,10 +51,7 @@ A reference dual-stage isolator should achieve roughly 60 dB. Inserting or adjus
 
 Connect or align the PM fiber output to the monolithic launch input. Use the prescribed alignment controls only. Optimize coupled power into the launch rig without changing the upstream laser lock. If the rig has multiple outputs, measure each output power and note imbalance.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-06-monolithic-launch-feed.png" alt="Locked laser through PM fiber into a monolithic MOT beam launch, splitting into the MOT beam outputs" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Locked laser through PM fiber into a monolithic MOT beam launch, splitting into the MOT beam outputs.</figcaption>
-</figure>
+<docs-figure name="launch-feed" caption="Locked laser through PM fiber into a monolithic MOT beam launch, splitting into the MOT beam outputs."></docs-figure>
 
 If the launch rig depends on input polarization, rotate only the approved upstream polarization control and watch the output distribution. A change in input polarization can change splitting ratios, fiber axis coupling, or downstream circular polarization preparation. Record the input setting that gives the intended output balance.
 
@@ -72,10 +69,7 @@ Convert total optical power into approximate per-beam power. The MOT force depen
 
 Measure beam diameter near the trap region using the approved method. If direct measurement at the trap center is not possible, measure at accessible planes and propagate the estimate. Calculate intensity and saturation parameter for each beam.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-07-beam-waist-measurement.png" alt="Camera or knife-edge beam measurement producing a Gaussian fit and waist estimate near the trap region" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Camera or knife-edge beam measurement producing a Gaussian fit and waist estimate near the trap region.</figcaption>
-</figure>
+<docs-figure name="beam-waist-measurement" caption="Camera or knife-edge beam measurement producing a Gaussian fit and waist estimate near the trap region."></docs-figure>
 
 Record the definition used by the measurement tool. A camera fit may report Gaussian sigma, 1/e^2 radius, or full width at half maximum. Convert consistently before calculating intensity. If using a camera, subtract background and avoid saturated pixels.
 
@@ -87,10 +81,7 @@ Adjust launch input, split ratios, or allowed controls so the counter-propagatin
 
 Set circular polarization for each beam according to the launch-rig procedure. Use an analyzer method where available. Record the waveplate or control settings. Remember that handedness is defined along each beam's propagation direction.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-07-polarization-checkout.png" alt="Analyzer measurement distinguishing linear, elliptical, and circular polarization after the final optics" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Analyzer measurement distinguishing linear, elliptical, and circular polarization after the final optics.</figcaption>
-</figure>
+<docs-figure name="polarization-checkout" caption="Analyzer measurement distinguishing linear, elliptical, and circular polarization after the final optics."></docs-figure>
 
 If the beam is retro-reflected, account for the effect of reflection and any double pass through a waveplate. The polarization state at the atoms may differ from the state measured before the retro mirror if the geometry is not treated carefully.
 
@@ -98,7 +89,7 @@ If the beam is retro-reflected, account for the effect of reflection and any dou
 
 Energize the anti-Helmholtz coils within approved limits. Confirm current direction and field polarity using the local convention. Record coil current, polarity convention, and cooling-beam handedness together — these values cannot be interpreted independently, since it is their *combination* that determines whether the force points inward or outward.
 
-Reference target: a gradient of 10&#8211;15 G/cm, from roughly 1 A through the reference coil geometry (100 turns of 22 AWG wire per coil, wired in series, resistance-matched to within 200 m&#937; — see the module background). Verify the anti-Helmholtz condition before moving on: a compass held near the cell center should show field lines converging toward the coil planes from both sides. Uniform, parallel field lines mean the coils are effectively wired Helmholtz and will not trap regardless of any other setting.
+Reference target: a gradient of 10&#8211;15 G/cm, from roughly 1 A through the reference coil geometry (100 turns of 22 AWG wire per coil, wired in series, resistance-matched to within 200 m&#937; — see the module background). Verify the anti-Helmholtz condition before moving on: move a small compass along the coil axis, through the cell center. The needle should reverse direction as it passes through the center. If it points the same way on both sides, the coils are effectively wired Helmholtz and will not trap regardless of any other setting.
 
 ### 10. Readiness Checklist
 

@@ -16,7 +16,23 @@ import {
   type DocNavNode,
   type DocPage,
 } from './docsData'
-import { ErrorSignalExplorer, PidServoSimulator } from './InteractivePlots'
+import {
+  BeamWalkingExplorer,
+  DbrModeExplorer,
+  DopplerCoolingExplorer,
+  ErrorSignalExplorer,
+  MotCaptureExplorer,
+  PidServoSimulator,
+  PolarityMatchExplorer,
+  RadiationPressureExplorer,
+  SaturatedAbsorptionExplorer,
+  SaturationCalculator,
+  SidebandLockExplorer,
+  TimeOfFlightExplorer,
+  VacuumPressureExplorer,
+  Rb85LevelTree,
+} from './InteractivePlots'
+import { DocsFigure } from './StaticFigures'
 import './docs.css'
 
 const docsBasePath = () => ''
@@ -279,6 +295,20 @@ export default function DocsApp() {
     // <error-signal-explorer></error-signal-explorer>
     'error-signal-explorer': () => <ErrorSignalExplorer />,
     'pid-servo-simulator': () => <PidServoSimulator />,
+    'radiation-pressure-explorer': () => <RadiationPressureExplorer />,
+    'doppler-cooling-explorer': () => <DopplerCoolingExplorer />,
+    'rb85-level-tree': () => <Rb85LevelTree />,
+    'mot-capture-explorer': () => <MotCaptureExplorer />,
+    'saturated-absorption-explorer': () => <SaturatedAbsorptionExplorer />,
+    'beam-walking-explorer': () => <BeamWalkingExplorer />,
+    'time-of-flight-explorer': () => <TimeOfFlightExplorer />,
+    'saturation-calculator': () => <SaturationCalculator />,
+    'polarity-match-explorer': () => <PolarityMatchExplorer />,
+    'dbr-mode-explorer': () => <DbrModeExplorer />,
+    'vacuum-pressure-explorer': () => <VacuumPressureExplorer />,
+    'sideband-lock-explorer': () => <SidebandLockExplorer />,
+    // Static figures: <docs-figure name="..." caption="..."></docs-figure>
+    'docs-figure': ({ name, caption }: { name?: string; caption?: string }) => <DocsFigure name={name} caption={caption} />,
   } as Components
 
   return (

@@ -10,11 +10,6 @@ Laser-cooled atoms are cold because their center-of-mass motion has been reduced
 
 Ultrahigh vacuum reduces the background gas density enough that atoms can remain trapped long enough to observe, cool, image, and measure them. Vacuum quality is therefore not just an engineering preference. It is part of the atom-trapping physics.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-05-collision-lifetime.png" alt="Cold atom cloud surviving longer as background gas density decreases from poor vacuum to UHV" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Cold atom cloud surviving longer as background gas density decreases from poor vacuum to UHV.</figcaption>
-</figure>
-
 ## Pressure Ranges
 
 Vacuum is not one condition but a span of roughly fifteen orders of magnitude, and the physics changes qualitatively along the way. The conventional divisions:
@@ -27,12 +22,9 @@ Vacuum is not one condition but a span of roughly fifteen orders of magnitude, a
 | High vacuum (HV) | 10⁻³ – 10⁻⁸ | 10¹³ – 10⁸ | ~50 m at 10⁻⁶ Torr |
 | Ultra-high vacuum (UHV) | 10⁻⁸ – 10⁻¹² | 10⁸ – 10⁴ | ~500 km at 10⁻¹⁰ Torr |
 
-This apparatus operates in UHV, below 10⁻¹⁰ Torr. Note what that means physically: there are still a few million molecules per cubic centimetre — "vacuum" never means empty — but a given molecule would travel roughly the distance from London to Vienna before hitting another one.
+This apparatus operates in UHV, below 10⁻¹⁰ Torr. Note what that means physically: there are still a few million molecules per cubic centimetre — "vacuum" never means empty — but a given molecule would travel roughly the distance from London to Edinburgh before hitting another one.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-05-vacuum-ranges.png" alt="Pressure axis from atmosphere to UHV with particle density and mean free path changing by orders of magnitude" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Pressure axis from atmosphere to UHV with particle density and mean free path changing by orders of magnitude.</figcaption>
-</figure>
+<vacuum-pressure-explorer></vacuum-pressure-explorer>
 
 For an ideal gas, number density is
 
@@ -80,10 +72,7 @@ Two practical consequences follow immediately. First, conductance becomes a pure
 
 Three pumps, three mechanisms, three regimes. Each hands off to the next.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-05-pumping-stages.png" alt="Roughing pump, turbo pump, and ion pump taking over at different pressure ranges during pumpdown" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Roughing pump, turbo pump, and ion pump taking over at different pressure ranges during pumpdown.</figcaption>
-</figure>
+<docs-figure name="pumping-stages" caption="Roughing pump, turbo pump, and ion pump taking over at different pressure ranges during pumpdown."></docs-figure>
 
 ### 1. Roughing Pump — Positive Displacement (760 → 10⁻³ Torr)
 
@@ -127,10 +116,7 @@ Pump speed is not the only limitation at any stage. Conductance through tubes, v
 
 Ion pumps use high voltage. Treat the pump and controller as energized equipment, and follow local lockout and discharge procedures before touching any pump electrical connection.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-05-ion-pump.png" alt="Electrons ionize gas, ions accelerate into cathodes, titanium sputters, and residual gas is buried or gettered" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Electrons ionize gas, ions accelerate into cathodes, titanium sputters, and residual gas is buried or gettered.</figcaption>
-</figure>
+<docs-figure name="ion-pump" caption="Electrons ionize gas, ions accelerate into cathodes, titanium sputters, and residual gas is buried or gettered."></docs-figure>
 
 ## Rubidium Dispensers
 
@@ -146,10 +132,7 @@ Vacuum chambers are limited not only by leaks but also by outgassing. Water, sol
 
 Bake-out must be controlled. Temperature gradients can stress viewports. Components have maximum bake temperatures. Cables, magnets, seals, and dispensers may impose limits.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-05-outgassing-bakeout.png" alt="Water and contaminants leaving chamber walls during bake-out, with pressure response and pump removal" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Water and contaminants leaving chamber walls during bake-out, with pressure response and pump removal.</figcaption>
-</figure>
+<docs-figure name="outgassing-bakeout" caption="Water and contaminants leaving chamber walls during bake-out, with pressure response and pump removal."></docs-figure>
 
 Two different problems can look similar on a pressure gauge: a real leak and outgassing. A real leak admits new gas from outside the chamber. Outgassing releases molecules already on or in chamber materials. Bake-out helps with outgassing but does not fix a bad seal. A leak check, rate-of-rise test, or response to local probing may be needed to distinguish them.
 

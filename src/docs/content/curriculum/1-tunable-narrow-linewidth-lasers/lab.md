@@ -52,10 +52,7 @@ If a wavemeter or spectrometer is available, plot optical frequency against curr
 
 Choose a safe current and step the temperature across the approved range. Allow the module to settle at each setpoint before recording. Temperature tuning may take minutes, so record timestamps. A useful tuning map includes both the final settled value and notes about drift during settling.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-01-tuning-map.png" alt="Current-temperature grid showing stable tuning regions, mode hops, and a chosen spectroscopy starting point" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Current-temperature grid showing stable tuning regions, mode hops, and a chosen spectroscopy starting point.</figcaption>
-</figure>
+<docs-figure name="tuning-map" caption="Current-temperature grid showing stable tuning regions, mode hops, and a chosen spectroscopy starting point."></docs-figure>
 
 For each temperature point, record whether the power and wavelength are still changing after the controller reaches its setpoint. This separates controller stability from optical stability. If the laser is later used for locking, long thermal drift will appear as a slowly moving lock point or a servo output that walks toward its rail.
 

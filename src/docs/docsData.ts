@@ -38,7 +38,8 @@ const normalizeDocPath = (path: string) =>
     .replace(/\\/g, '/')
     .replace(/\/+/g, '/')
 
-const stripFrontmatter = (content: string) => content.replace(/^---\n[\s\S]*?\n---\n?/, '')
+// \r?\n: git's autocrlf checks out CRLF on Windows, which must not leak the YAML onto the page.
+const stripFrontmatter = (content: string) => content.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '')
 
 export const normalizeSegments = (path: string) => {
   const output: string[] = []

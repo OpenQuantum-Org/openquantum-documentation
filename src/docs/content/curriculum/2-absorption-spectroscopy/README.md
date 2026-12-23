@@ -46,10 +46,7 @@ $$
 
 where $$I_0$$ is incident intensity, $$I$$ is transmitted intensity, $$\alpha$$ is the absorption coefficient, and $$L$$ is the path length through the vapor. In practice, $$\alpha$$ depends strongly on laser frequency.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-02-absorption-beer-lambert.png" alt="Laser through vapor cell with transmitted intensity dipping as the scan crosses resonance" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Laser through vapor cell with transmitted intensity dipping as the scan crosses resonance.</figcaption>
-</figure>
+<docs-figure name="beer-lambert" caption="Laser through vapor cell with transmitted intensity dipping as the scan crosses resonance."></docs-figure>
 
 ## Doppler Broadening
 
@@ -59,10 +56,7 @@ Sweep the laser across a transition and set it to a frequency that is *off* reso
 
 The result is that the absorption dip is **broad**: its width reflects the spread of thermal velocities in the cell, not anything about how sharp the atomic transition actually is. This is Doppler broadening, and for rubidium at room temperature it is about 500 MHz wide.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-02-line-broadening.png" alt="Narrow natural line broadening into a thermal Doppler envelope with velocity classes labeled" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Narrow natural line broadening into a thermal Doppler envelope with velocity classes labeled.</figcaption>
-</figure>
+<docs-figure name="line-broadening" caption="Narrow natural line broadening into a thermal Doppler envelope with velocity classes labeled."></docs-figure>
 
 That 500 MHz should be compared with two other numbers. The natural linewidth of the rubidium D2 transition — the width the atom would show if it were standing still — is only about 6 MHz. And the excited-state hyperfine manifolds ($$F' = 1$$ through $$F' = 4$$, from the Module 0 level diagram) are separated by roughly 30 to 120 MHz.
 
@@ -80,10 +74,7 @@ On the detector this appears as a narrow spike of increased transmission sitting
 
 This is also why beam overlap matters so much. If the two passes do not overlap inside the vapour cell, they never address the same atoms, the saturation effect never happens, and the narrow peaks vanish — leaving only the broad Doppler background.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-02-pump-probe-velocity-classes.png" alt="Counter-propagating pump and probe beams addressing velocity classes, with the zero-velocity class shared at resonance" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Counter-propagating pump and probe beams addressing velocity classes, with the zero-velocity class shared at resonance.</figcaption>
-</figure>
+<saturated-absorption-explorer></saturated-absorption-explorer>
 
 The probe should generally be weaker than the pump. If the probe itself strongly saturates the transition, it can distort the interpretation and reduce contrast. The pump should be strong enough to change the population of the addressed atoms, but excessive pump power can power-broaden features and add optical pumping complications.
 
@@ -99,12 +90,8 @@ A useful alignment test is to place two irises separated by a long distance and 
 
 ## Cross-Over Resonances
 
-Rubidium has multiple hyperfine transitions close enough that saturated absorption also produces cross-over resonances. A cross-over occurs when atoms moving at a particular velocity see the pump resonant with one transition and the probe resonant with another. These features appear between true transitions. They are not mistakes; they are expected parts of alkali saturated absorption spectra.
+Rubidium has multiple hyperfine transitions close enough that saturated absorption also produces cross-over resonances. A cross-over occurs when atoms moving at a particular velocity see the pump resonant with one transition and the probe resonant with another. These features appear between true transitions. They are not mistakes; they are expected parts of alkali saturated absorption spectra. In the explorer above, set the laser to −60.4 MHz: the probe on F'=3 and the pump on F'=4 address the same moving atoms, and the crossover between them is one of the largest features in the spectrum.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-02-crossover-resonances.png" alt="Two nearby transitions and a moving velocity class creating a cross-over resonance halfway between them" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Two nearby transitions and a moving velocity class creating a cross-over resonance halfway between them.</figcaption>
-</figure>
 
 ## Reading A Saturated Absorption Trace
 

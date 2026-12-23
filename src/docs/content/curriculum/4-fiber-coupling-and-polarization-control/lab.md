@@ -56,11 +56,6 @@ Optimize by **walking the beam** between the two steering mirrors — see the mo
 
 Check periodically that the beam is still centred on the coupling lens and not clipping. If the power plateaus well below target, stop walking and revisit collimation and waist position rather than turning the same knobs harder.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-04-hill-climb-coupling.png" alt="Coupled power as a two-dimensional peak, with mirror and coupler adjustments climbing toward maximum transmission" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Coupled power as a two-dimensional peak, with mirror and coupler adjustments climbing toward maximum transmission.</figcaption>
-</figure>
-
 ### 5. Align To The PM Fiber Axis
 
 Place a linear analyzer after the fiber. Rotate the input half-wave plate and observe the output polarization extinction. The goal is high extinction when analyzing along orthogonal axes, indicating that most light is launched into one PM axis. Record the waveplate angle that gives best extinction and whether that axis is believed to be the slow axis.

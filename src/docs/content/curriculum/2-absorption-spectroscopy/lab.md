@@ -66,10 +66,7 @@ Create the pump beam using the course hardware geometry. In a double-pass setup,
 
 Use two irises or alignment targets to make the return beam overlap the forward beam over distance, not just at one point. Beam overlap inside the cell is the core alignment requirement.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-02-double-pass-alignment.png" alt="Forward and retro-reflected beams through a vapor cell, showing good and bad overlap over the cell length" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Forward and retro-reflected beams through a vapor cell, showing good and bad overlap over the cell length.</figcaption>
-</figure>
+<docs-figure name="double-pass-alignment" caption="Forward and retro-reflected beams through a vapor cell, showing good and bad overlap over the cell length."></docs-figure>
 
 If the setup uses a polarizing beam splitter or waveplate to separate pump and probe paths, record the polarization settings. If it uses a simple retro-reflection, record how the detector samples the probe and how unwanted reflected light is prevented from reaching the laser or detector.
 
@@ -89,16 +86,13 @@ Optimize one variable at a time. First recover broad absorption with the pump bl
 
 Save a trace with visible Doppler envelope and Doppler-free features. Label the scan direction, detector gain, approximate laser settings, pump condition, and any known transitions. If possible, record a comparison trace with the pump blocked so the saturated absorption features disappear.
 
-<figure class="animation-figure">
-<img src="/docs-assets/animations/anim-02-signal-buildup.png" alt="Broad absorption trace with narrow saturated absorption peaks appearing when the pump beam is enabled" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--docs-line);border-radius:8px;background:#181818;"/>
-<figcaption>Broad absorption trace with narrow saturated absorption peaks appearing when the pump beam is enabled.</figcaption>
-</figure>
+<docs-figure name="signal-buildup" caption="Broad absorption trace with narrow saturated absorption peaks appearing when the pump beam is enabled."></docs-figure>
 
 ### 6. Estimate A Frequency Scale
 
 If the trace contains identifiable hyperfine or cross-over features, use known frequency spacings supplied by the instructor to estimate the scan's frequency axis. This does not require a perfect calibration. A rough megahertz-per-volt or megahertz-per-sample scale is enough to help choose modulation depth and lock point in Module 3.
 
-On the reference platform (rubidium-85), the cooling cycling transition F=3 &#8594; F'=4 is the third peak from the left within the rubidium-85 group — a useful anchor for identifying which feature is which before attempting to lock in Module 3.
+On the reference platform (rubidium-85), the cooling cycling transition F=3 &#8594; F'=4 is the highest-frequency feature in the rubidium-85 F=3 group. In order of increasing frequency the group runs F'=2, cross-over, F'=3, cross-over, cross-over, F'=4, with the F'=3/F'=4 cross-over 60 MHz below F'=4. Whether that puts F'=4 at the left or right end of the group depends on which way the scan runs, so establish the scan direction first: across the whole D2 line the four Doppler groups appear, in order of increasing frequency, as rubidium-87 F=2, rubidium-85 F=3, rubidium-85 F=2, and rubidium-87 F=1. This is a useful anchor for identifying which feature is which before attempting to lock in Module 3.
 
 ## Deliverables
 

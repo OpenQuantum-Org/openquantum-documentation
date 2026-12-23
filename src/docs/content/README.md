@@ -35,7 +35,7 @@ If you are reading through a blueprint and its purpose does not make sense to yo
 
 Our curriculum is nominally designed around a 12-week course for academic institutions; however, it is also intended for hobbyists, graduate researchers, and entrepreneurs. It can be read out of order and contains many practical details that are typically only passed down through word-of-mouth within R1 labs. The curriculum is also broken down into three main components, discussing:
 
-1. Lasers, optics, control systems, and interferometry
+1. Lasers, optics, spectroscopy, and control systems
 2. Establishing and maintaining ultrahigh vacuum (UHV)
 3. Magneto-optical trapping and atomic physics
 
