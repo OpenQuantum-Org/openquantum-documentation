@@ -10,7 +10,6 @@
 
 ## Curriculum
 
-* [Course Logistics](curriculum/logistics.md)
 * [0 - Introduction to AMO Physics](curriculum/0-introduction-to-atomic-physics.md)
 * [1 - Tunable, Narrow-Linewidth Lasers](curriculum/1-tunable-narrow-linewidth-lasers/README.md)
   * [Lab](curriculum/1-tunable-narrow-linewidth-lasers/lab.md)
